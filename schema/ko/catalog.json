@@ -1,0 +1,1028 @@
+[
+  {
+    "id": 1,
+    "kanji": "東風解凍",
+    "romaji": "Harukaze kōri wo toku",
+    "english": "East wind melts the ice",
+    "sekkiId": 1,
+    "sekkiKanji": "立春",
+    "sekkiRomaji": "Risshun",
+    "majorSeason": "spring",
+    "phenomena": [
+      "east wind",
+      "ice melt"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 2,
+    "kanji": "黄鶯睍睆",
+    "romaji": "Uguisu naku",
+    "english": "Bush warblers start singing",
+    "sekkiId": 1,
+    "sekkiKanji": "立春",
+    "sekkiRomaji": "Risshun",
+    "majorSeason": "spring",
+    "phenomena": [
+      "warbler song"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 3,
+    "kanji": "魚上氷",
+    "romaji": "Uo kōri wo izuru",
+    "english": "Fish emerge from under ice",
+    "sekkiId": 1,
+    "sekkiKanji": "立春",
+    "sekkiRomaji": "Risshun",
+    "majorSeason": "spring",
+    "phenomena": [
+      "fish",
+      "ice"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 4,
+    "kanji": "土脉潤起",
+    "romaji": "Tsuchi no shō uruoi okoru",
+    "english": "Rain moistens the soil",
+    "sekkiId": 2,
+    "sekkiKanji": "雨水",
+    "sekkiRomaji": "Usui",
+    "majorSeason": "spring",
+    "phenomena": [
+      "rain",
+      "soil"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 5,
+    "kanji": "霞始靆",
+    "romaji": "Kasumi hajimete tanabiku",
+    "english": "Spring haze lingers in the mountains",
+    "sekkiId": 2,
+    "sekkiKanji": "雨水",
+    "sekkiRomaji": "Usui",
+    "majorSeason": "spring",
+    "phenomena": [
+      "haze",
+      "mist"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 6,
+    "kanji": "草木萌動",
+    "romaji": "Sōmoku mebae izuru",
+    "english": "Grass and trees begin to sprout",
+    "sekkiId": 2,
+    "sekkiKanji": "雨水",
+    "sekkiRomaji": "Usui",
+    "majorSeason": "spring",
+    "phenomena": [
+      "sprouting",
+      "buds"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 7,
+    "kanji": "蟄虫啓戸",
+    "romaji": "Mushi kisu o izuru",
+    "english": "Hibernating insects emerge",
+    "sekkiId": 3,
+    "sekkiKanji": "啓蟄",
+    "sekkiRomaji": "Keichitsu",
+    "majorSeason": "spring",
+    "phenomena": [
+      "insects",
+      "awakening"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 8,
+    "kanji": "桃始開",
+    "romaji": "U no hana saku",
+    "english": "Peach blossoms begin to bloom",
+    "sekkiId": 3,
+    "sekkiKanji": "啓蟄",
+    "sekkiRomaji": "Keichitsu",
+    "majorSeason": "spring",
+    "phenomena": [
+      "peach blossom"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 9,
+    "kanji": "雷乃発声",
+    "romaji": "Kaminari sunawachi koe o hassu",
+    "english": "First thunder rumbles",
+    "sekkiId": 3,
+    "sekkiKanji": "啓蟄",
+    "sekkiRomaji": "Keichitsu",
+    "majorSeason": "spring",
+    "phenomena": [
+      "thunder"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 10,
+    "kanji": "玄鳥至",
+    "romaji": "Tsubame kitaru",
+    "english": "Swallows return",
+    "sekkiId": 4,
+    "sekkiKanji": "春分",
+    "sekkiRomaji": "Shunbun",
+    "majorSeason": "spring",
+    "phenomena": [
+      "swallows",
+      "migration"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 11,
+    "kanji": "鴻雁北",
+    "romaji": "Kōgan kitaru",
+    "english": "Wild geese fly north",
+    "sekkiId": 4,
+    "sekkiKanji": "春分",
+    "sekkiRomaji": "Shunbun",
+    "majorSeason": "spring",
+    "phenomena": [
+      "geese",
+      "migration"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 12,
+    "kanji": "虹始見",
+    "romaji": "Niji hajimete arawaru",
+    "english": "First rainbows appear",
+    "sekkiId": 4,
+    "sekkiKanji": "春分",
+    "sekkiRomaji": "Shunbun",
+    "majorSeason": "spring",
+    "phenomena": [
+      "rainbow"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 13,
+    "kanji": "葭始生",
+    "romaji": "Ashi hajimete shōzu",
+    "english": "Reeds begin to sprout",
+    "sekkiId": 5,
+    "sekkiKanji": "清明",
+    "sekkiRomaji": "Seimei",
+    "majorSeason": "spring",
+    "phenomena": [
+      "reeds"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 14,
+    "kanji": "霜止出苗",
+    "romaji": "Shimo yamite nae izuru",
+    "english": "Last frost; rice seedlings appear",
+    "sekkiId": 5,
+    "sekkiKanji": "清明",
+    "sekkiRomaji": "Seimei",
+    "majorSeason": "spring",
+    "phenomena": [
+      "frost",
+      "seedlings"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 15,
+    "kanji": "牡丹華",
+    "romaji": "Botan hana saku",
+    "english": "Peonies bloom",
+    "sekkiId": 5,
+    "sekkiKanji": "清明",
+    "sekkiRomaji": "Seimei",
+    "majorSeason": "spring",
+    "phenomena": [
+      "peony"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 16,
+    "kanji": "萍始生",
+    "romaji": "Uki ha hajimete shōzu",
+    "english": "Duckweed sprouts on ponds",
+    "sekkiId": 6,
+    "sekkiKanji": "穀雨",
+    "sekkiRomaji": "Kokuu",
+    "majorSeason": "spring",
+    "phenomena": [
+      "duckweed"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 17,
+    "kanji": "鳴鸠伏其羽",
+    "romaji": "Hototogisu naku",
+    "english": "Cuckoos call from the hills",
+    "sekkiId": 6,
+    "sekkiKanji": "穀雨",
+    "sekkiRomaji": "Kokuu",
+    "majorSeason": "spring",
+    "phenomena": [
+      "cuckoo"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 18,
+    "kanji": "戴勝降于桑",
+    "romaji": "Kiji naku",
+    "english": "Lesser coucal arrives in mulberry trees",
+    "sekkiId": 6,
+    "sekkiKanji": "穀雨",
+    "sekkiRomaji": "Kokuu",
+    "majorSeason": "spring",
+    "phenomena": [
+      "coucal"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 19,
+    "kanji": "蝼蛄鸣",
+    "romaji": "Rōkai naku",
+    "english": "Mole crickets chirp",
+    "sekkiId": 7,
+    "sekkiKanji": "立夏",
+    "sekkiRomaji": "Rikka",
+    "majorSeason": "summer",
+    "phenomena": [
+      "cricket"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 20,
+    "kanji": "蚯蚓出",
+    "romaji": "Mimizu ideru",
+    "english": "Earthworms emerge",
+    "sekkiId": 7,
+    "sekkiKanji": "立夏",
+    "sekkiRomaji": "Rikka",
+    "majorSeason": "summer",
+    "phenomena": [
+      "earthworm"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 21,
+    "kanji": "王瓜生",
+    "romaji": "Urī shōzu",
+    "english": "Snakesgourd vines sprout",
+    "sekkiId": 7,
+    "sekkiKanji": "立夏",
+    "sekkiRomaji": "Rikka",
+    "majorSeason": "summer",
+    "phenomena": [
+      "vines"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 22,
+    "kanji": "苦菜秀",
+    "romaji": "Nigana hajimete saku",
+    "english": "Bitter greens flourish",
+    "sekkiId": 8,
+    "sekkiKanji": "小満",
+    "sekkiRomaji": "Shōman",
+    "majorSeason": "summer",
+    "phenomena": [
+      "greens"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 23,
+    "kanji": "靡草死",
+    "romaji": "Hōkiboshi shōzu",
+    "english": "False hemp withers",
+    "sekkiId": 8,
+    "sekkiKanji": "小満",
+    "sekkiRomaji": "Shōman",
+    "majorSeason": "summer",
+    "phenomena": [
+      "withering"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 24,
+    "kanji": "麦秋至",
+    "romaji": "Mugi no toki itaru",
+    "english": "Wheat ripens",
+    "sekkiId": 8,
+    "sekkiKanji": "小満",
+    "sekkiRomaji": "Shōman",
+    "majorSeason": "summer",
+    "phenomena": [
+      "wheat",
+      "harvest"
+    ],
+    "energyDefault": "harvest"
+  },
+  {
+    "id": 25,
+    "kanji": "螳螂生",
+    "romaji": "Kamakiri shōzu",
+    "english": "Praying mantises hatch",
+    "sekkiId": 9,
+    "sekkiKanji": "芒種",
+    "sekkiRomaji": "Bōshu",
+    "majorSeason": "summer",
+    "phenomena": [
+      "mantis"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 26,
+    "kanji": "腐草為螢",
+    "romaji": "Kusaretaru kusa hotaru to naru",
+    "english": "Rotten grass becomes fireflies",
+    "sekkiId": 9,
+    "sekkiKanji": "芒種",
+    "sekkiRomaji": "Bōshu",
+    "majorSeason": "summer",
+    "phenomena": [
+      "fireflies"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 27,
+    "kanji": "反舌無",
+    "romaji": "Mozu naku",
+    "english": "Japanese robin sings",
+    "sekkiId": 9,
+    "sekkiKanji": "芒種",
+    "sekkiRomaji": "Bōshu",
+    "majorSeason": "summer",
+    "phenomena": [
+      "robin"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 28,
+    "kanji": "蝉始鸣",
+    "romaji": "Semi hajimete naku",
+    "english": "Cicadas begin to sing",
+    "sekkiId": 10,
+    "sekkiKanji": "夏至",
+    "sekkiRomaji": "Geshi",
+    "majorSeason": "summer",
+    "phenomena": [
+      "cicada"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 29,
+    "kanji": "半夏生",
+    "romaji": "Hangeshō shōzu",
+    "english": "Crow-dipper sprouts",
+    "sekkiId": 10,
+    "sekkiKanji": "夏至",
+    "sekkiRomaji": "Geshi",
+    "majorSeason": "summer",
+    "phenomena": [
+      "crow-dipper"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 30,
+    "kanji": "温風至",
+    "romaji": "Natsukaze itaru",
+    "english": "Warm winds blow",
+    "sekkiId": 10,
+    "sekkiKanji": "夏至",
+    "sekkiRomaji": "Geshi",
+    "majorSeason": "summer",
+    "phenomena": [
+      "warm wind"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 31,
+    "kanji": "小暑至",
+    "romaji": "Shōsho itaru",
+    "english": "Lesser heat arrives",
+    "sekkiId": 11,
+    "sekkiKanji": "小暑",
+    "sekkiRomaji": "Shōsho",
+    "majorSeason": "summer",
+    "phenomena": [
+      "heat"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 32,
+    "kanji": "蓮始開",
+    "romaji": "Hasu hajimete hiraku",
+    "english": "Lotus flowers begin to open",
+    "sekkiId": 11,
+    "sekkiKanji": "小暑",
+    "sekkiRomaji": "Shōsho",
+    "majorSeason": "summer",
+    "phenomena": [
+      "lotus"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 33,
+    "kanji": "鷹乃学習",
+    "romaji": "Taka wa sunawachi waza o narau",
+    "english": "Hawks learn to fly",
+    "sekkiId": 11,
+    "sekkiKanji": "小暑",
+    "sekkiRomaji": "Shōsho",
+    "majorSeason": "summer",
+    "phenomena": [
+      "hawks"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 34,
+    "kanji": "桐始結花",
+    "romaji": "Kiri hajimete hana o musubu",
+    "english": "Paulownia trees bloom",
+    "sekkiId": 12,
+    "sekkiKanji": "大暑",
+    "sekkiRomaji": "Taisho",
+    "majorSeason": "summer",
+    "phenomena": [
+      "paulownia"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 35,
+    "kanji": "土潤溽暑",
+    "romaji": "Tsuchi utō mushi atsushi",
+    "english": "Earth is damp; air is humid",
+    "sekkiId": 12,
+    "sekkiKanji": "大暑",
+    "sekkiRomaji": "Taisho",
+    "majorSeason": "summer",
+    "phenomena": [
+      "humidity"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 36,
+    "kanji": "大雨時行",
+    "romaji": "Taiu tokidoki furu",
+    "english": "Heavy rains fall",
+    "sekkiId": 12,
+    "sekkiKanji": "大暑",
+    "sekkiRomaji": "Taisho",
+    "majorSeason": "summer",
+    "phenomena": [
+      "heavy rain"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 37,
+    "kanji": "涼風至",
+    "romaji": "Suzukaze itaru",
+    "english": "Cool winds arrive",
+    "sekkiId": 13,
+    "sekkiKanji": "立秋",
+    "sekkiRomaji": "Risshū",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "cool wind"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 38,
+    "kanji": "寒蝉鳴",
+    "romaji": "Higurashi naku",
+    "english": "Evening cicadas sing",
+    "sekkiId": 13,
+    "sekkiKanji": "立秋",
+    "sekkiRomaji": "Risshū",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "cicada"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 39,
+    "kanji": "蒙霧升降",
+    "romaji": "Fukai kiri matō",
+    "english": "Thick fog descends",
+    "sekkiId": 13,
+    "sekkiKanji": "立秋",
+    "sekkiRomaji": "Risshū",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "fog"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 40,
+    "kanji": "綿柎開",
+    "romaji": "Wata no hana shibe hiraku",
+    "english": "Cotton flowers bloom",
+    "sekkiId": 14,
+    "sekkiKanji": "処暑",
+    "sekkiRomaji": "Shosho",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "cotton"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 41,
+    "kanji": "天地始粛",
+    "romaji": "Tenchi hajimete samushi",
+    "english": "Heat begins to subside",
+    "sekkiId": 14,
+    "sekkiKanji": "処暑",
+    "sekkiRomaji": "Shosho",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "cooling"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 42,
+    "kanji": "禾乃登",
+    "romaji": "Kokumotsu sunawachi minoru",
+    "english": "Grains ripen",
+    "sekkiId": 14,
+    "sekkiKanji": "処暑",
+    "sekkiRomaji": "Shosho",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "grain",
+      "harvest"
+    ],
+    "energyDefault": "harvest"
+  },
+  {
+    "id": 43,
+    "kanji": "草露白",
+    "romaji": "Kusa no tsuyu shiroshi",
+    "english": "White dew on grass",
+    "sekkiId": 15,
+    "sekkiKanji": "白露",
+    "sekkiRomaji": "Hakuro",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "dew"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 44,
+    "kanji": "鶺鴒鳴",
+    "romaji": "Sekirei naku",
+    "english": "Wagtails sing",
+    "sekkiId": 15,
+    "sekkiKanji": "白露",
+    "sekkiRomaji": "Hakuro",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "wagtail"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 45,
+    "kanji": "玄鳥去",
+    "romaji": "Tsubame saru",
+    "english": "Swallows depart",
+    "sekkiId": 15,
+    "sekkiKanji": "白露",
+    "sekkiRomaji": "Hakuro",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "swallows",
+      "departure"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 46,
+    "kanji": "雷乃収声",
+    "romaji": "Kaminari sunawachi koe o osamu",
+    "english": "Thunder ceases",
+    "sekkiId": 16,
+    "sekkiKanji": "秋分",
+    "sekkiRomaji": "Shūbun",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "thunder ends"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 47,
+    "kanji": "蟄虫坏戸",
+    "romaji": "Mushi kisu o tojiru",
+    "english": "Insects close their doors",
+    "sekkiId": 16,
+    "sekkiKanji": "秋分",
+    "sekkiRomaji": "Shūbun",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "insects",
+      "hibernation"
+    ],
+    "energyDefault": "rest"
+  },
+  {
+    "id": 48,
+    "kanji": "水始涸",
+    "romaji": "Mizu hajimete karuru",
+    "english": "Water in fields begins to dry",
+    "sekkiId": 16,
+    "sekkiKanji": "秋分",
+    "sekkiRomaji": "Shūbun",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "drying"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 49,
+    "kanji": "鴻雁来",
+    "romaji": "Kōgan kitaru",
+    "english": "Wild geese return",
+    "sekkiId": 17,
+    "sekkiKanji": "寒露",
+    "sekkiRomaji": "Kanro",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "geese"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 50,
+    "kanji": "菊花開",
+    "romaji": "Kiku no hana hiraku",
+    "english": "Chrysanthemums bloom",
+    "sekkiId": 17,
+    "sekkiKanji": "寒露",
+    "sekkiRomaji": "Kanro",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "chrysanthemum"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 51,
+    "kanji": "蟋蟀在戸",
+    "romaji": "Kirigirisu to ni ari",
+    "english": "Crickets chirp at the door",
+    "sekkiId": 17,
+    "sekkiKanji": "寒露",
+    "sekkiRomaji": "Kanro",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "cricket"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 52,
+    "kanji": "霜始降",
+    "romaji": "Shimo hajimete furu",
+    "english": "First frost falls",
+    "sekkiId": 18,
+    "sekkiKanji": "霜降",
+    "sekkiRomaji": "Sōkō",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "frost"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 53,
+    "kanji": "霎時施",
+    "romaji": "Kosame tokidoki furu",
+    "english": "Light rains fall briefly",
+    "sekkiId": 18,
+    "sekkiKanji": "霜降",
+    "sekkiRomaji": "Sōkō",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "drizzle"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 54,
+    "kanji": "楓蔦黄",
+    "romaji": "Momiji tsuta kibamu",
+    "english": "Maple and ivy turn yellow and red",
+    "sekkiId": 18,
+    "sekkiKanji": "霜降",
+    "sekkiRomaji": "Sōkō",
+    "majorSeason": "autumn",
+    "phenomena": [
+      "maple",
+      "foliage"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 55,
+    "kanji": "山茶始開",
+    "romaji": "Tsubaki hajimete hiraku",
+    "english": "Camellias bloom",
+    "sekkiId": 19,
+    "sekkiKanji": "立冬",
+    "sekkiRomaji": "Rittō",
+    "majorSeason": "winter",
+    "phenomena": [
+      "camellia"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 56,
+    "kanji": "地始凍",
+    "romaji": "Chi hajimete kōru",
+    "english": "Ground begins to freeze",
+    "sekkiId": 19,
+    "sekkiKanji": "立冬",
+    "sekkiRomaji": "Rittō",
+    "majorSeason": "winter",
+    "phenomena": [
+      "freeze"
+    ],
+    "energyDefault": "rest"
+  },
+  {
+    "id": 57,
+    "kanji": "金盞香",
+    "romaji": "Kin senka saku",
+    "english": "Daphne flowers bloom",
+    "sekkiId": 19,
+    "sekkiKanji": "立冬",
+    "sekkiRomaji": "Rittō",
+    "majorSeason": "winter",
+    "phenomena": [
+      "daphne"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 58,
+    "kanji": "虹蔵不見",
+    "romaji": "Niji kakurete mizaru",
+    "english": "Rainbows hide away",
+    "sekkiId": 20,
+    "sekkiKanji": "小雪",
+    "sekkiRomaji": "Shōsetsu",
+    "majorSeason": "winter",
+    "phenomena": [
+      "rainbow"
+    ],
+    "energyDefault": "rest"
+  },
+  {
+    "id": 59,
+    "kanji": "朔風払葉",
+    "romaji": "Kitakaze konoha o harau",
+    "english": "North wind strips the leaves",
+    "sekkiId": 20,
+    "sekkiKanji": "小雪",
+    "sekkiRomaji": "Shōsetsu",
+    "majorSeason": "winter",
+    "phenomena": [
+      "north wind",
+      "leaves"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 60,
+    "kanji": "橘始黄",
+    "romaji": "Tachibana hajimete kibomu",
+    "english": "Oranges turn yellow",
+    "sekkiId": 20,
+    "sekkiKanji": "小雪",
+    "sekkiRomaji": "Shōsetsu",
+    "majorSeason": "winter",
+    "phenomena": [
+      "citrus"
+    ],
+    "energyDefault": "harvest"
+  },
+  {
+    "id": 61,
+    "kanji": "閉塞成冬",
+    "romaji": "Sora samuku fuyu to naru",
+    "english": "Sky cold; winter sets in",
+    "sekkiId": 21,
+    "sekkiKanji": "大雪",
+    "sekkiRomaji": "Taisetsu",
+    "majorSeason": "winter",
+    "phenomena": [
+      "winter onset"
+    ],
+    "energyDefault": "rest"
+  },
+  {
+    "id": 62,
+    "kanji": "熊蟄穴",
+    "romaji": "Kuma ana ni komoru",
+    "english": "Bears retreat to their dens",
+    "sekkiId": 21,
+    "sekkiKanji": "大雪",
+    "sekkiRomaji": "Taisetsu",
+    "majorSeason": "winter",
+    "phenomena": [
+      "bears",
+      "hibernation"
+    ],
+    "energyDefault": "rest"
+  },
+  {
+    "id": 63,
+    "kanji": "鱖魚群",
+    "romaji": "Sake no uo muragaru",
+    "english": "Salmon gather",
+    "sekkiId": 21,
+    "sekkiKanji": "大雪",
+    "sekkiRomaji": "Taisetsu",
+    "majorSeason": "winter",
+    "phenomena": [
+      "salmon"
+    ],
+    "energyDefault": "harvest"
+  },
+  {
+    "id": 64,
+    "kanji": "乃東生",
+    "romaji": "Natsukarekusa shōzu",
+    "english": "Self-heal sprouts",
+    "sekkiId": 22,
+    "sekkiKanji": "冬至",
+    "sekkiRomaji": "Tōji",
+    "majorSeason": "winter",
+    "phenomena": [
+      "self-heal"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 65,
+    "kanji": "麋角解",
+    "romaji": "Oōshika no tsuno otsuru",
+    "english": "Deer shed their antlers",
+    "sekkiId": 22,
+    "sekkiKanji": "冬至",
+    "sekkiRomaji": "Tōji",
+    "majorSeason": "winter",
+    "phenomena": [
+      "deer"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 66,
+    "kanji": "雪下出麦",
+    "romaji": "Yuki watarite mugi nobiru",
+    "english": "Wheat sprouts under snow",
+    "sekkiId": 22,
+    "sekkiKanji": "冬至",
+    "sekkiRomaji": "Tōji",
+    "majorSeason": "winter",
+    "phenomena": [
+      "wheat",
+      "snow"
+    ],
+    "energyDefault": "wait"
+  },
+  {
+    "id": 67,
+    "kanji": "芹乃栄",
+    "romaji": "Seri sunawachi sakau",
+    "english": "Parsley flourishes",
+    "sekkiId": 23,
+    "sekkiKanji": "小寒",
+    "sekkiRomaji": "Shōkan",
+    "majorSeason": "winter",
+    "phenomena": [
+      "parsley"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 68,
+    "kanji": "水泉動",
+    "romaji": "Shimizu atataka wo fukumu",
+    "english": "Springs grow warm",
+    "sekkiId": 23,
+    "sekkiKanji": "小寒",
+    "sekkiRomaji": "Shōkan",
+    "majorSeason": "winter",
+    "phenomena": [
+      "springs"
+    ],
+    "energyDefault": "turn"
+  },
+  {
+    "id": 69,
+    "kanji": "雉始雊",
+    "romaji": "Kiji hajimete naku",
+    "english": "Pheasants begin to call",
+    "sekkiId": 23,
+    "sekkiKanji": "小寒",
+    "sekkiRomaji": "Shōkan",
+    "majorSeason": "winter",
+    "phenomena": [
+      "pheasant"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 70,
+    "kanji": "款冬華",
+    "romaji": "Fuki no hana saku",
+    "english": "Butterbur flowers bloom",
+    "sekkiId": 24,
+    "sekkiKanji": "大寒",
+    "sekkiRomaji": "Daikan",
+    "majorSeason": "winter",
+    "phenomena": [
+      "butterbur"
+    ],
+    "energyDefault": "build"
+  },
+  {
+    "id": 71,
+    "kanji": "水沢腹堅",
+    "romaji": "Sawamizu kōri tsumeru",
+    "english": "Streams freeze solid",
+    "sekkiId": 24,
+    "sekkiKanji": "大寒",
+    "sekkiRomaji": "Daikan",
+    "majorSeason": "winter",
+    "phenomena": [
+      "ice",
+      "streams"
+    ],
+    "energyDefault": "rest"
+  },
+  {
+    "id": 72,
+    "kanji": "鶏始乳",
+    "romaji": "Niwatori hajimete toya ni tsuku",
+    "english": "Hens begin laying again",
+    "sekkiId": 24,
+    "sekkiKanji": "大寒",
+    "sekkiRomaji": "Daikan",
+    "majorSeason": "winter",
+    "phenomena": [
+      "hens"
+    ],
+    "energyDefault": "build"
+  }
+]

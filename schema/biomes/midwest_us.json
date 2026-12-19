@@ -1,0 +1,10 @@
+{
+  "id": "midwest_us",
+  "name": "US Midwest",
+  "bounds": { "minLat": 39, "maxLat": 44, "minLon": -91, "maxLon": -86 },
+  "ko": {
+    "1": { "phenomena": ["lake ice thins"], "localWeatherCue": "Bitter wind, longer days" },
+    "14": { "phenomena": ["tulip and crabapple"], "localFlora": ["crabapple", "redbud"], "localFauna": ["red-winged blackbird"] },
+    "49": { "phenomena": ["first frost"], "localFlora": ["maple peak"], "localWeatherCue": "Lake-effect clouds" }
+  }
+}

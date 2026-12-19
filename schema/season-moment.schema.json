@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tiny-seasons.dev/schema/season-moment.json",
+  "title": "SeasonMoment",
+  "type": "object",
+  "required": ["date", "location", "ko", "local", "vibe"],
+  "properties": {
+    "date": { "type": "string", "format": "date" },
+    "location": {
+      "type": "object",
+      "required": ["lat", "lon"],
+      "properties": {
+        "lat": { "type": "number" },
+        "lon": { "type": "number" },
+        "label": { "type": "string" }
+      }
+    },
+    "ko": {
+      "type": "object",
+      "required": ["id", "kanji", "romaji", "english", "sekki", "majorSeason", "startDate", "endDate"],
+      "properties": {
+        "id": { "type": "integer", "minimum": 1, "maximum": 72 },
+        "kanji": { "type": "string" },
+        "romaji": { "type": "string" },
+        "english": { "type": "string" },
+        "sekki": {
+          "type": "object",
+          "properties": {
+            "kanji": { "type": "string" },
+            "romaji": { "type": "string" }
+          }
+        },
+        "majorSeason": { "enum": ["spring", "summer", "autumn", "winter"] },
+        "startDate": { "type": "string", "format": "date" },
+        "endDate": { "type": "string", "format": "date" }
+      }
+    },
+    "local": {
+      "type": "object",
+      "required": ["phenomena"],
+      "properties": {
+        "phenomena": { "type": "array", "items": { "type": "string" } },
+        "biome": { "type": "string" },
+        "dateOffsetDays": { "type": "integer" }
+      }
+    },
+    "region": {
+      "type": "object",
+      "description": "Region-native season, present when the biome has a region catalog",
+      "required": ["id", "name", "seasonName", "startDate", "endDate", "reviewed"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "seasonName": { "type": "string" },
+        "startDate": { "type": "string", "format": "date" },
+        "endDate": { "type": "string", "format": "date" },
+        "reviewed": { "type": "boolean" }
+      }
+    },
+    "vibe": {
+      "type": "object",
+      "required": ["headline", "body", "energy"],
+      "properties": {
+        "headline": { "type": "string" },
+        "body": { "type": "string" },
+        "energy": { "enum": ["rest", "build", "harvest", "turn", "wait"] }
+      }
+    },
+    "weather": {
+      "type": "object",
+      "properties": {
+        "summary": { "type": "string" },
+        "tempC": { "type": "number" },
+        "precipMm": { "type": "number" },
+        "sensorId": { "type": "string" },
+        "provenance": { "type": "string" },
+        "historicalNote": { "type": "string" }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "imageUrl": { "type": "string", "format": "uri" },
+        "imagePrompt": { "type": "string" },
+        "arenaBlockId": { "type": "string" }
+      }
+    }
+  }
+}

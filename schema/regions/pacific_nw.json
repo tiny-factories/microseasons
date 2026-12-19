@@ -1,0 +1,457 @@
+{
+  "id": "pacific_nw",
+  "name": "Pacific Northwest",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-fable-5-draft",
+  "reviewed": false,
+  "notes": "Lowland maritime Cascadia: Willamette Valley, Portland, Seattle, Puget Sound, and Vancouver BC, with occasional reaches into the Gorge, coast, and Cascade high country.",
+  "seasons": {
+    "1": {
+      "name": "Chinook winds soften the frost",
+      "phenomena": ["mild south wind", "thawing ground", "swollen creeks"],
+      "flora": ["Oregon beaked moss"],
+      "weatherCue": "Mild, wet, and blustery",
+      "energy": "turn"
+    },
+    "2": {
+      "name": "Anna's hummingbirds dive at first light",
+      "phenomena": ["display dives", "early birdsong"],
+      "flora": ["sweet box"],
+      "fauna": ["Anna's hummingbird", "song sparrow"],
+      "energy": "build"
+    },
+    "3": {
+      "name": "Steelhead climb the rain-swollen rivers",
+      "phenomena": ["winter steelhead run", "high green water"],
+      "fauna": ["winter steelhead", "American dipper"],
+      "weatherCue": "Rivers run high and green",
+      "energy": "turn"
+    },
+    "4": {
+      "name": "Rain steeps the hazel orchards",
+      "phenomena": ["steady rain", "catkin pollen", "field mud"],
+      "flora": ["hazelnut", "red alder"],
+      "weatherCue": "Alder pollen rides the wet wind",
+      "energy": "build"
+    },
+    "5": {
+      "name": "Indian plum wakes the gray woods",
+      "phenomena": ["first understory bloom", "false spring sunbreaks"],
+      "flora": ["Indian plum"],
+      "fauna": ["bushtit"],
+      "weatherCue": "A teasing week of sun",
+      "energy": "build"
+    },
+    "6": {
+      "name": "Skunk cabbage flares in the swamps",
+      "phenomena": ["yellow spathes", "nettles sprouting"],
+      "flora": ["western skunk cabbage", "stinging nettle"],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Chorus frogs ring the wet evenings",
+      "phenomena": ["frog chorus", "mason bees emerging"],
+      "fauna": ["Pacific chorus frog", "orchard mason bee"],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Rufous hummingbirds find the currant bloom",
+      "phenomena": ["currant bloom", "hummingbird return"],
+      "flora": ["red-flowering currant"],
+      "fauna": ["rufous hummingbird"],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Hail squalls chase the equinox sun",
+      "phenomena": ["sun then hail", "gusty showers"],
+      "flora": ["daffodil"],
+      "weatherCue": "Four seasons before lunch",
+      "energy": "turn"
+    },
+    "10": {
+      "name": "Violet-green swallows skim the rivers",
+      "phenomena": ["swallow return", "insect hatches over water"],
+      "fauna": ["violet-green swallow", "tree swallow"],
+      "energy": "build"
+    },
+    "11": {
+      "name": "Snow geese rise from the Skagit",
+      "phenomena": ["northbound skeins", "delta staging"],
+      "fauna": ["snow goose", "trumpeter swan"],
+      "energy": "build"
+    },
+    "12": {
+      "name": "Cherry petals drift along the waterfront",
+      "phenomena": ["street trees in bloom", "petal fall"],
+      "flora": ["flowering cherry", "Oregon grape"],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Trilliums open in the fir shade",
+      "phenomena": ["trillium bloom", "understory greening"],
+      "flora": ["western trillium", "sword fern fiddleheads"],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Last frost silvers the vineyard rows",
+      "phenomena": ["late frost risk", "bud break"],
+      "flora": ["wine grape"],
+      "weatherCue": "Frost fans hum before dawn",
+      "energy": "turn",
+      "dateOffsetDays": 7
+    },
+    "15": {
+      "name": "Bigleaf maples dangle green blossoms",
+      "phenomena": ["maple flower clusters", "bee hum"],
+      "flora": ["bigleaf maple"],
+      "fauna": ["yellow-faced bumble bee"],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Pear bloom whitens Hood River orchards",
+      "phenomena": ["orchard bloom", "snowpeak backdrop"],
+      "flora": ["pear", "apple"],
+      "energy": "build"
+    },
+    "17": {
+      "name": "Camas turns the prairies blue",
+      "phenomena": ["camas bloom", "oak leaf-out"],
+      "flora": ["common camas", "Oregon white oak"],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Western tanagers flare through the firs",
+      "phenomena": ["songbird arrivals", "dawn chorus swells"],
+      "fauna": ["western tanager", "black-headed grosbeak"],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Pacific dogwood stars the forest edge",
+      "phenomena": ["dogwood bloom", "lilac scent in yards"],
+      "flora": ["Pacific dogwood", "lilac"],
+      "energy": "build"
+    },
+    "20": {
+      "name": "Garden soil warms for planting out",
+      "phenomena": ["warming beds", "earthworms rising"],
+      "flora": ["tomato starts"],
+      "fauna": ["earthworm"],
+      "weatherCue": "Tomatoes wait for Mother's Day",
+      "energy": "build"
+    },
+    "21": {
+      "name": "Salmonberries ripen along creek banks",
+      "phenomena": ["first wild fruit", "thimbleberry bloom"],
+      "flora": ["salmonberry", "thimbleberry"],
+      "energy": "harvest"
+    },
+    "22": {
+      "name": "Swainson's thrushes spiral through dusk",
+      "phenomena": ["spiraling song", "long green evenings"],
+      "fauna": ["Swainson's thrush"],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Grass seed heads bow in the valley",
+      "phenomena": ["ryegrass heading", "pollen haze"],
+      "flora": ["perennial ryegrass", "tall fescue"],
+      "weatherCue": "Hay fever's opening act",
+      "energy": "wait"
+    },
+    "24": {
+      "name": "Hood strawberries redden the farm stands",
+      "phenomena": ["first strawberries", "u-pick fields open"],
+      "flora": ["Hood strawberry"],
+      "energy": "harvest"
+    },
+    "25": {
+      "name": "Dragonflies patrol the warming sloughs",
+      "phenomena": ["dragonfly hatches", "pond life quickens"],
+      "fauna": ["eight-spotted skimmer", "common green darner"],
+      "energy": "build"
+    },
+    "26": {
+      "name": "June gloom grays the mornings",
+      "phenomena": ["marine layer", "cool drizzle"],
+      "weatherCue": "Gray until two, then maybe sun",
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Roses spill over Portland fences",
+      "phenomena": ["peak rose bloom", "festival season"],
+      "flora": ["rose", "mock orange"],
+      "energy": "build"
+    },
+    "28": {
+      "name": "Solstice light lingers past ten",
+      "phenomena": ["longest days", "late twilight"],
+      "fauna": ["common nighthawk"],
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Raspberries weigh the u-pick rows",
+      "phenomena": ["caneberry harvest", "warm evenings"],
+      "flora": ["red raspberry"],
+      "energy": "harvest"
+    },
+    "30": {
+      "name": "Marine clouds lose their morning grip",
+      "phenomena": ["thinning overcast", "trails drying out"],
+      "energy": "wait"
+    },
+    "31": {
+      "name": "Summer switches on after the Fourth",
+      "phenomena": ["dry season begins", "reliable sun"],
+      "weatherCue": "Rain quits until October",
+      "energy": "turn"
+    },
+    "32": {
+      "name": "Avalanche lilies chase the melting snow",
+      "phenomena": ["subalpine melt-out", "meadow bloom"],
+      "flora": ["avalanche lily", "glacier lily"],
+      "energy": "build"
+    },
+    "33": {
+      "name": "Young ospreys test the river air",
+      "phenomena": ["raptors fledging", "low clear rivers"],
+      "fauna": ["osprey"],
+      "energy": "build"
+    },
+    "34": {
+      "name": "Marionberries sag on the trellis",
+      "phenomena": ["caneberry peak", "jam kitchens humming"],
+      "flora": ["marionberry"],
+      "energy": "harvest"
+    },
+    "35": {
+      "name": "Lawns brown and rivers run low",
+      "phenomena": ["long dry stretch", "low streamflows"],
+      "weatherCue": "Water the tomatoes at dusk",
+      "energy": "wait"
+    },
+    "36": {
+      "name": "Heat shimmers over the dry valley",
+      "phenomena": ["heat waves", "warm nights"],
+      "weatherCue": "Fans sell out by noon",
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Fire lookouts watch the ridgelines",
+      "phenomena": ["high fire danger", "red flag warnings"],
+      "energy": "wait"
+    },
+    "38": {
+      "name": "Blackberries stain the roadside thickets",
+      "phenomena": ["blackberry glut", "wasp season"],
+      "flora": ["Himalayan blackberry"],
+      "fauna": ["yellowjacket"],
+      "energy": "harvest"
+    },
+    "39": {
+      "name": "Smoke haze filters the high sun",
+      "phenomena": ["wildfire smoke", "red sunsets"],
+      "weatherCue": "Check the air index first",
+      "energy": "wait"
+    },
+    "40": {
+      "name": "Tomatoes finally blush in the gardens",
+      "phenomena": ["gardens ripening", "sweet corn stands"],
+      "flora": ["tomato", "sweet corn"],
+      "energy": "harvest"
+    },
+    "41": {
+      "name": "Cool marine air returns at night",
+      "phenomena": ["cooler nights", "heavy morning dew"],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Hop harvest scents the valley air",
+      "phenomena": ["hop picking", "grain trucks on backroads"],
+      "flora": ["hops"],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "Vaux's swifts funnel into the chimney",
+      "phenomena": ["roosting swifts", "september dusk crowds"],
+      "fauna": ["Vaux's swift"],
+      "energy": "turn"
+    },
+    "44": {
+      "name": "First rain lays the summer dust",
+      "phenomena": ["petrichor", "cooling soil"],
+      "weatherCue": "That smell means fall",
+      "energy": "turn"
+    },
+    "45": {
+      "name": "Swallows gather and slip south",
+      "phenomena": ["staging flocks", "emptying skies"],
+      "fauna": ["barn swallow", "violet-green swallow"],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Fall chinook nose into home rivers",
+      "phenomena": ["salmon staging", "equinox tides"],
+      "fauna": ["chinook salmon", "harbor seal"],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Woolly bears cross the cooling roads",
+      "phenomena": ["caterpillar crossings", "webs on every fence"],
+      "fauna": ["woolly bear caterpillar", "cross orbweaver"],
+      "energy": "rest"
+    },
+    "48": {
+      "name": "Soaking rains wake the mosses",
+      "phenomena": ["rains return", "moss greening"],
+      "flora": ["Oregon beaked moss"],
+      "weatherCue": "The long wet begins",
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Cackling geese pour into the valley",
+      "phenomena": ["wintering flocks arrive", "field gleaning"],
+      "fauna": ["cackling goose", "sandhill crane"],
+      "energy": "build"
+    },
+    "50": {
+      "name": "Chanterelles push through the fir duff",
+      "phenomena": ["mushroom flush", "dripping forest"],
+      "flora": ["golden chanterelle", "lobster mushroom"],
+      "energy": "harvest"
+    },
+    "51": {
+      "name": "Varied thrushes drop to the lowlands",
+      "phenomena": ["altitudinal migrants", "first woodsmoke"],
+      "fauna": ["varied thrush", "golden-crowned sparrow"],
+      "energy": "wait"
+    },
+    "52": {
+      "name": "First frost sugars the pumpkin fields",
+      "phenomena": ["first valley frost", "clear cold dawns"],
+      "flora": ["pumpkin"],
+      "energy": "turn",
+      "dateOffsetDays": 10
+    },
+    "53": {
+      "name": "An atmospheric river takes aim",
+      "phenomena": ["storm train", "flood watch"],
+      "weatherCue": "Two inches by Friday",
+      "energy": "wait"
+    },
+    "54": {
+      "name": "Bigleaf maples burn gold in rain",
+      "phenomena": ["peak color", "leaf fall"],
+      "flora": ["bigleaf maple", "vine maple"],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Coho ride the freshets upstream",
+      "phenomena": ["coho run", "creek spawning"],
+      "fauna": ["coho salmon"],
+      "energy": "harvest"
+    },
+    "56": {
+      "name": "Wet leaves plaster the sidewalks",
+      "phenomena": ["leaf drop", "clogged storm drains"],
+      "weatherCue": "Rake between showers",
+      "energy": "rest"
+    },
+    "57": {
+      "name": "Gales batter the outer coast",
+      "phenomena": ["storm surf", "wind advisories"],
+      "fauna": ["surf scoter"],
+      "energy": "wait"
+    },
+    "58": {
+      "name": "Valley fog refuses to lift",
+      "phenomena": ["inversion fog", "short gray days"],
+      "weatherCue": "Sun above 1,500 feet",
+      "energy": "rest"
+    },
+    "59": {
+      "name": "East wind rakes the Gorge",
+      "phenomena": ["gorge east wind", "stripped branches"],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Sword ferns hold the winter green",
+      "phenomena": ["evergreen understory", "bare alders"],
+      "flora": ["sword fern", "salal"],
+      "energy": "wait"
+    },
+    "61": {
+      "name": "Snow level drops to the passes",
+      "phenomena": ["pass snow", "chain requirements"],
+      "weatherCue": "Carry chains over the passes",
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Black bears settle into den sleep",
+      "phenomena": ["denning bears", "quiet forests"],
+      "fauna": ["black bear"],
+      "energy": "rest"
+    },
+    "63": {
+      "name": "Chum salmon crowd the tide creeks",
+      "phenomena": ["chum run", "spawned carcasses feeding gulls"],
+      "fauna": ["chum salmon", "glaucous-winged gull"],
+      "energy": "harvest"
+    },
+    "64": {
+      "name": "Licorice ferns green the wet cliffs",
+      "phenomena": ["winter ferns unfurl", "deep dark afternoons"],
+      "flora": ["licorice fern"],
+      "energy": "build"
+    },
+    "65": {
+      "name": "Solstice rain, then the light returns",
+      "phenomena": ["longest night", "quiet turning"],
+      "weatherCue": "Sunset gains a minute soon",
+      "energy": "turn"
+    },
+    "66": {
+      "name": "Garlic waits under sodden mulch",
+      "phenomena": ["dormant beds", "saturated soil"],
+      "flora": ["garlic"],
+      "energy": "wait"
+    },
+    "67": {
+      "name": "Ice storms glaze the Gorge towns",
+      "phenomena": ["freezing rain", "silver thaw"],
+      "weatherCue": "Stay home when it glazes",
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Bald eagles gather on the Skagit",
+      "phenomena": ["eagle congregations", "carcass flats"],
+      "fauna": ["bald eagle"],
+      "energy": "build"
+    },
+    "69": {
+      "name": "Great horned owls duet in darkness",
+      "phenomena": ["owl courtship", "frosty still nights"],
+      "fauna": ["great horned owl"],
+      "energy": "build"
+    },
+    "70": {
+      "name": "Witch hazel scents the cold gardens",
+      "phenomena": ["winter bloom", "pale low sun"],
+      "flora": ["witch hazel", "hellebore"],
+      "energy": "build"
+    },
+    "71": {
+      "name": "Arctic air silvers the still puddles",
+      "phenomena": ["cold snap", "rare lowland snow"],
+      "weatherCue": "Bridges ice first",
+      "energy": "rest"
+    },
+    "72": {
+      "name": "Snowdrops rise as towhees sing",
+      "phenomena": ["first snowdrops", "lengthening light"],
+      "flora": ["snowdrop"],
+      "fauna": ["spotted towhee"],
+      "energy": "build"
+    }
+  }
+}

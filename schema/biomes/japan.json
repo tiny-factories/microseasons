@@ -1,0 +1,10 @@
+{
+  "id": "japan",
+  "name": "Japan",
+  "bounds": { "minLat": 24, "maxLat": 46, "minLon": 122, "maxLon": 154 },
+  "ko": {
+    "1": { "phenomena": ["east wind", "ice melt"], "localWeatherCue": "Coastal winds soften" },
+    "14": { "phenomena": ["cherry blossom"], "localFlora": ["Somei Yoshino cherry"], "localFauna": ["uguisu warbler"] },
+    "15": { "phenomena": ["cherry peak"], "localFlora": ["cherry trees"], "localWeatherCue": "Hanami weather" }
+  }
+}

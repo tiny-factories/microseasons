@@ -1,0 +1,10 @@
+{
+  "id": "southern_africa",
+  "name": "Southern Africa",
+  "bounds": { "minLat": -35, "maxLat": -22, "minLon": 16, "maxLon": 33 },
+  "ko": {
+    "1": { "phenomena": ["highveld thunderstorms"], "localWeatherCue": "Late summer lightning" },
+    "14": { "phenomena": ["jacaranda bloom"], "localFlora": ["jacaranda"], "localFauna": ["hadeda ibis calls"] },
+    "49": { "phenomena": ["first frost on high ground"], "localWeatherCue": "Dry winter gold" }
+  }
+}

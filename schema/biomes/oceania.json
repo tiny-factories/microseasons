@@ -1,0 +1,10 @@
+{
+  "id": "oceania",
+  "name": "Oceania",
+  "bounds": { "minLat": -40, "maxLat": -10, "minLon": 140, "maxLon": 180 },
+  "ko": {
+    "1": { "phenomena": ["wattle bloom"], "localFlora": ["golden wattle", "bottlebrush"], "localFauna": ["kookaburra calls"] },
+    "14": { "phenomena": ["wildflower season"], "localFlora": ["waratah", "banksia"], "localWeatherCue": "Mild autumn days" },
+    "33": { "phenomena": ["dry heat"], "localWeatherCue": "Bushfire watch season" }
+  }
+}

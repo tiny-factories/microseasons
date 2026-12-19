@@ -1,0 +1,10 @@
+{
+  "id": "northwest_europe",
+  "name": "Northwest Europe",
+  "bounds": { "minLat": 48, "maxLat": 58, "minLon": -8, "maxLon": 8 },
+  "ko": {
+    "1": { "phenomena": ["snowdrops push through"], "localFlora": ["snowdrop", "crocus"], "localWeatherCue": "Grey skies, mild air" },
+    "14": { "phenomena": ["bluebell woods"], "localFlora": ["bluebell", "wild garlic"], "localFauna": ["blackbird dawn chorus"] },
+    "49": { "phenomena": ["leaf fall peak"], "localFlora": ["oak and beech color"], "localWeatherCue": "Atlantic drizzle" }
+  }
+}

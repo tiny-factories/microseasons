@@ -1,0 +1,10 @@
+{
+  "id": "pacific_coast_arid",
+  "name": "Pacific coast arid",
+  "bounds": { "minLat": -14, "maxLat": -10, "minLon": -78, "maxLon": -76 },
+  "ko": {
+    "1": { "phenomena": ["garúa fog lifts"], "localWeatherCue": "Grey coastal mist" },
+    "14": { "phenomena": ["desert blooms after fog"], "localFlora": ["lomas flowers"], "localFauna": ["seabirds nest"] },
+    "33": { "phenomena": ["coastal garúa season"], "localWeatherCue": "Cool Pacific drizzle" }
+  }
+}

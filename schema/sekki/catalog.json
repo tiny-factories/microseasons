@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "kanji": "立春",
+    "romaji": "Risshun",
+    "english": "Beginning of Spring",
+    "majorSeason": "spring"
+  },
+  {
+    "id": 2,
+    "kanji": "雨水",
+    "romaji": "Usui",
+    "english": "Rainwater",
+    "majorSeason": "spring"
+  },
+  {
+    "id": 3,
+    "kanji": "啓蟄",
+    "romaji": "Keichitsu",
+    "english": "Insects Awaken",
+    "majorSeason": "spring"
+  },
+  {
+    "id": 4,
+    "kanji": "春分",
+    "romaji": "Shunbun",
+    "english": "Spring Equinox",
+    "majorSeason": "spring"
+  },
+  {
+    "id": 5,
+    "kanji": "清明",
+    "romaji": "Seimei",
+    "english": "Clear and Bright",
+    "majorSeason": "spring"
+  },
+  {
+    "id": 6,
+    "kanji": "穀雨",
+    "romaji": "Kokuu",
+    "english": "Grain Rains",
+    "majorSeason": "spring"
+  },
+  {
+    "id": 7,
+    "kanji": "立夏",
+    "romaji": "Rikka",
+    "english": "Beginning of Summer",
+    "majorSeason": "summer"
+  },
+  {
+    "id": 8,
+    "kanji": "小満",
+    "romaji": "Shōman",
+    "english": "Lesser Fullness",
+    "majorSeason": "summer"
+  },
+  {
+    "id": 9,
+    "kanji": "芒種",
+    "romaji": "Bōshu",
+    "english": "Grain in Ear",
+    "majorSeason": "summer"
+  },
+  {
+    "id": 10,
+    "kanji": "夏至",
+    "romaji": "Geshi",
+    "english": "Summer Solstice",
+    "majorSeason": "summer"
+  },
+  {
+    "id": 11,
+    "kanji": "小暑",
+    "romaji": "Shōsho",
+    "english": "Lesser Heat",
+    "majorSeason": "summer"
+  },
+  {
+    "id": 12,
+    "kanji": "大暑",
+    "romaji": "Taisho",
+    "english": "Greater Heat",
+    "majorSeason": "summer"
+  },
+  {
+    "id": 13,
+    "kanji": "立秋",
+    "romaji": "Risshū",
+    "english": "Beginning of Autumn",
+    "majorSeason": "autumn"
+  },
+  {
+    "id": 14,
+    "kanji": "処暑",
+    "romaji": "Shosho",
+    "english": "End of Heat",
+    "majorSeason": "autumn"
+  },
+  {
+    "id": 15,
+    "kanji": "白露",
+    "romaji": "Hakuro",
+    "english": "White Dew",
+    "majorSeason": "autumn"
+  },
+  {
+    "id": 16,
+    "kanji": "秋分",
+    "romaji": "Shūbun",
+    "english": "Autumn Equinox",
+    "majorSeason": "autumn"
+  },
+  {
+    "id": 17,
+    "kanji": "寒露",
+    "romaji": "Kanro",
+    "english": "Cold Dew",
+    "majorSeason": "autumn"
+  },
+  {
+    "id": 18,
+    "kanji": "霜降",
+    "romaji": "Sōkō",
+    "english": "Frost Descent",
+    "majorSeason": "autumn"
+  },
+  {
+    "id": 19,
+    "kanji": "立冬",
+    "romaji": "Rittō",
+    "english": "Beginning of Winter",
+    "majorSeason": "winter"
+  },
+  {
+    "id": 20,
+    "kanji": "小雪",
+    "romaji": "Shōsetsu",
+    "english": "Lesser Snow",
+    "majorSeason": "winter"
+  },
+  {
+    "id": 21,
+    "kanji": "大雪",
+    "romaji": "Taisetsu",
+    "english": "Greater Snow",
+    "majorSeason": "winter"
+  },
+  {
+    "id": 22,
+    "kanji": "冬至",
+    "romaji": "Tōji",
+    "english": "Winter Solstice",
+    "majorSeason": "winter"
+  },
+  {
+    "id": 23,
+    "kanji": "小寒",
+    "romaji": "Shōkan",
+    "english": "Lesser Cold",
+    "majorSeason": "winter"
+  },
+  {
+    "id": 24,
+    "kanji": "大寒",
+    "romaji": "Daikan",
+    "english": "Greater Cold",
+    "majorSeason": "winter"
+  }
+]

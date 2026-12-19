@@ -1,0 +1,10 @@
+{
+  "id": "continental",
+  "name": "Continental",
+  "bounds": { "minLat": 50, "maxLat": 60, "minLon": 30, "maxLon": 45 },
+  "ko": {
+    "1": { "phenomena": ["river ice breaks"], "localWeatherCue": "Late frost, bright sun" },
+    "14": { "phenomena": ["birch catkins"], "localFlora": ["birch", "lilac"], "localFauna": ["rooks return"] },
+    "49": { "phenomena": ["first hard frost"], "localWeatherCue": "Short golden days" }
+  }
+}

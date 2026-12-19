@@ -1,0 +1,25 @@
+{
+  "name": "@tiny-seasons/cli",
+  "version": "0.1.0",
+  "description": "Tiny Seasons command line client",
+  "type": "module",
+  "bin": {
+    "ts": "./dist/index.js"
+  },
+  "files": ["dist", "ts.mjs", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@tiny-seasons/core": "file:../core",
+    "@tiny-seasons/arena-publisher": "file:../arena-publisher"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mediterranean",
+  "name": "Mediterranean",
+  "bounds": { "minLat": 35, "maxLat": 45, "minLon": -5, "maxLon": 20 },
+  "ko": {
+    "1": { "phenomena": ["almond bloom"], "localFlora": ["almond trees"], "localWeatherCue": "Mild Atlantic breeze" },
+    "14": { "phenomena": ["wildflower carpet"], "localFlora": ["poppies", "rosemary"], "localFauna": ["swallows return"] },
+    "33": { "phenomena": ["dry heat"], "localWeatherCue": "Sierra wind" },
+    "49": { "phenomena": ["olive harvest"], "localFlora": ["olive", "grape"], "localWeatherCue": "First mistral hints" }
+  }
+}
