@@ -1,29 +1,15 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
+import { cacheHeaders, errorResponse, parseSeasonQuery } from "@/lib/season-request";
 import { getSeasonMoment } from "@/lib/season-service";
 
-export async function GET(request: NextRequest) {
-  const { searchParams } = request.nextUrl;
-  const date = searchParams.get("date") ?? undefined;
-  const place = searchParams.get("place") ?? undefined;
-  const city = searchParams.get("city") ?? undefined;
-  const lat = searchParams.get("lat");
-  const lon = searchParams.get("lon");
-  const phenology = searchParams.get("phenology") === "true";
-  const noWeather = searchParams.get("weather") === "false";
+/** Leaves room for a first-time almanac to finish after the response is sent. */
+export const maxDuration = 300;
 
+export async function GET(request: NextRequest) {
   try {
-    const moment = await getSeasonMoment({
-      date,
-      place,
-      city,
-      lat: lat != null ? Number(lat) : undefined,
-      lon: lon != null ? Number(lon) : undefined,
-      includeWeather: !noWeather,
-      usePhenology: phenology,
-    });
-    return NextResponse.json(moment);
+    const moment = await getSeasonMoment(parseSeasonQuery(request));
+    return NextResponse.json(moment, { headers: cacheHeaders(moment.location.source, moment.almanac.status) });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "Unknown error";
-    return NextResponse.json({ error: message }, { status: 400 });
+    return errorResponse(error);
   }
 }

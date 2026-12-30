@@ -1,0 +1,11 @@
+{
+  "id": "sonoran_mojave",
+  "name": "Sonoran and Mojave deserts",
+  "bounds": {
+    "minLat": 31,
+    "maxLat": 37,
+    "minLon": -116.5,
+    "maxLon": -109
+  },
+  "ko": {}
+}

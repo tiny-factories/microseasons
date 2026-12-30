@@ -84,8 +84,13 @@ export function listCitiesByContinent(): Record<Continent, City[]> {
 }
 
 export function findCity(query: string): City | null {
-  const key = normalizeKey(query);
-  return buildLookup().get(key) ?? null;
+  const exact = buildLookup().get(normalizeKey(query));
+  if (exact) return exact;
+  // "Portland, United States" is a metro; "Portland, Maine" is not.
+  const [name = "", country, ...rest] = query.split(",");
+  if (country == null || rest.length) return null;
+  const city = buildLookup().get(normalizeKey(name));
+  return city && normalizeKey(city.country) === normalizeKey(country) ? city : null;
 }
 
 export function resolveCity(query: string): City {

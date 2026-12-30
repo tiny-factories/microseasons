@@ -9,3 +9,8 @@ dist/
 .vercel
 products/core/schema/
 *.tsbuildinfo
+.claude/settings.local.json
+products/macos/build/
+products/macos/*.xcodeproj/
+products/macos/*/Info.plist
+products/macos/*/*.entitlements

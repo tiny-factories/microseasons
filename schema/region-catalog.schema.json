@@ -41,6 +41,10 @@
             "flora": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
             "fauna": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
             "weatherCue": { "type": "string" },
+            "notice": {
+              "type": "string",
+              "description": "One sentence on what to look, listen or smell for"
+            },
             "energy": { "enum": ["rest", "build", "harvest", "turn", "wait"] },
             "dateOffsetDays": {
               "type": "integer",

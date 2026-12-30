@@ -40,12 +40,20 @@ Tell anyone, anywhere, which ~5-day natural moment they’re in — starting fro
 
 **Success:** Portland cherry-bloom kō shifts later vs Tokyo.
 
+### Phase 3.5 — Seasons everywhere ✅
+
+- Almanacs written by Claude for any major metro, once, on first request
+- A year of seasons and weather for the 50 largest metros
+- Public `/api/v1`, web page with a year you can scrub through
+- New tab extension for Chrome, Firefox and Safari; macOS menu bar app and widget
+
+**Next:** a hosted almanac store, local readers to review the drafts, store listings and signing.
+
 ### Phase 4 — Child apps
 
 - Bluesky bot (daily post)
 - Web/macOS screensaver
 - iOS widget
-- Public web: “what season is it where you are?”
 
 ## Open questions
 

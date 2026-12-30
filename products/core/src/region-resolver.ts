@@ -43,6 +43,24 @@ function windowsForYear(catalog: RegionCatalog, year: number): Window[] {
 }
 
 /**
+ * The catalog that describes a place: its metro almanac, else its biome's
+ * draft. A biome can span the equator (Perth is "mediterranean"); a catalog
+ * can't, so one from the other hemisphere is ignored.
+ */
+export function selectCatalog(
+  biomeId: string,
+  lat: number,
+  almanac?: RegionCatalog
+): RegionCatalog | null {
+  if (almanac) return almanac;
+  const catalog = loadRegionCatalog(biomeId);
+  if (!catalog) return null;
+  const mismatched =
+    (catalog.hemisphere === "north" && lat < 0) || (catalog.hemisphere === "south" && lat > 0);
+  return mismatched ? null : catalog;
+}
+
+/**
  * Resolve a date against a region's 72 shifted season windows.
  *
  * Offsets can create gaps and overlaps between neighboring windows, so a
@@ -50,11 +68,11 @@ function windowsForYear(catalog: RegionCatalog, year: number): Window[] {
  * or before the query date is the current one.
  */
 export function resolveRegionSeason(
-  regionId: string,
+  region: string | RegionCatalog,
   dateInput: string | Date,
   year?: number
 ): ResolvedRegionSeason | null {
-  const catalog = loadRegionCatalog(regionId);
+  const catalog = typeof region === "string" ? loadRegionCatalog(region) : region;
   if (!catalog) return null;
 
   const date = toIsoDate(dateInput);

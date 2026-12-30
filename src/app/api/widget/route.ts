@@ -1,25 +1,15 @@
-import { getSeasonMoment } from "@/lib/season-service";
+import { NextResponse, type NextRequest } from "next/server";
+import { cacheHeaders, errorResponse, parseSeasonQuery } from "@/lib/season-request";
+import { getSeasonMoment, toGlance } from "@/lib/season-service";
 
-/** Compact payload for iOS WidgetKit / glance surfaces */
-export async function GET(request: Request) {
-  const { searchParams } = new URL(request.url);
-  const lat = Number(searchParams.get("lat") ?? "35.6762");
-  const lon = Number(searchParams.get("lon") ?? "139.6503");
+export const maxDuration = 300;
 
-  const moment = await getSeasonMoment({ lat, lon, includeWeather: true });
-
-  return Response.json({
-    kanji: moment.ko.kanji,
-    romaji: moment.ko.romaji,
-    english: moment.ko.english,
-    headline: moment.vibe.headline,
-    energy: moment.vibe.energy,
-    majorSeason: moment.ko.majorSeason,
-    koId: moment.ko.id,
-    koTotal: 72,
-    startDate: moment.ko.startDate,
-    endDate: moment.ko.endDate,
-    weather: moment.weather?.summary ?? null,
-    tempC: moment.weather?.tempC ?? null,
-  });
+/** Compact payload for the browser extension, menu bar app and widgets. */
+export async function GET(request: NextRequest) {
+  try {
+    const moment = await getSeasonMoment(parseSeasonQuery(request));
+    return NextResponse.json(toGlance(moment), { headers: cacheHeaders(moment.location.source, moment.almanac.status) });
+  } catch (error) {
+    return errorResponse(error);
+  }
 }

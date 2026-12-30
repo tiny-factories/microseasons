@@ -1,0 +1,11 @@
+{
+  "name": "@tiny-seasons/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:safari": "scripts/safari.sh",
+    "test": "node --test test/*.test.mjs"
+  }
+}

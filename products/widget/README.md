@@ -7,7 +7,7 @@ WidgetKit shell for Tiny Seasons — glanceable kō + weather (Not Boring–styl
 Widget calls:
 
 ```
-GET /api/season?lat={lat}&lon={lon}&weather=true
+GET /api/v1/widget?lat={lat}&lon={lon}
 ```
 
 Display fields:

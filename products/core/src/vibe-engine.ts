@@ -1,5 +1,5 @@
 import type { LocalizedKo } from "./localizer.js";
-import type { Energy, KoCatalogEntry, SeasonMoment } from "./types.js";
+import type { Energy, KoCatalogEntry, RegionSeasonEntry, SeasonMoment } from "./types.js";
 
 const ENERGY_HEADLINES: Record<Energy, string[]> = {
   turn: [
@@ -40,23 +40,34 @@ function weatherClause(
 ): string {
   if (weather?.tempC != null) {
     const cue = local?.localWeatherCue ? ` ${local.localWeatherCue}.` : "";
-    return ` Out there: ${weather.summary} (${Math.round(weather.tempC)}°C).${cue}`;
+    return ` Out there: ${weather.summary}.${cue}`;
   }
   if (weather?.summary) return ` Out there: ${weather.summary}.`;
   return "";
+}
+
+/** What to look for: the written notice, or the season's phenomena when there is none. */
+export function seasonNotice(season: RegionSeasonEntry): string {
+  return season.notice ?? `Around now: ${season.phenomena.join(", ")}.`;
 }
 
 export class VibeEngine {
   generate(
     ko: KoCatalogEntry,
     local: LocalizedKo,
-    weather?: SeasonMoment["weather"]
+    weather?: SeasonMoment["weather"],
+    region?: RegionSeasonEntry
   ): SeasonMoment["vibe"] {
-    const energy = ko.energyDefault;
+    const energy = region?.energy ?? ko.energyDefault;
     const headline = pickHeadline(energy, ko.id);
     const phenomenon = local.phenomena[0] ?? ko.english.toLowerCase();
     const flora = local.localFlora?.[0];
     const fauna = local.localFauna?.[0];
+
+    if (region) {
+      const notice = seasonNotice(region);
+      return { headline, body: notice + weatherClause(weather, local), energy };
+    }
 
     let body = `We are in ${ko.romaji} — ${ko.english.toLowerCase()}.`;
     if (flora || fauna) {

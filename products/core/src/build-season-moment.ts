@@ -3,13 +3,19 @@ import { JAPAN_DEFAULT } from "./data.js";
 import { localizer, detectBiome } from "./localizer.js";
 import { createPhenologyEngine } from "./phenology-engine.js";
 import { PlanetaryClient } from "./planetary-client.js";
-import { resolveRegionSeason } from "./region-resolver.js";
+import { OpenMeteoClient, WeatherChain, type WeatherProvider } from "./open-meteo.js";
+import { localMajorSeason, seasonArt, seasonPalette } from "./local-season.js";
+import { resolveRegionSeason, selectCatalog } from "./region-resolver.js";
 import { seasonResolver } from "./resolver.js";
-import type { LocationSource, ResolveOptions, SeasonMoment } from "./types.js";
+import type { LocationSource, RegionCatalog, ResolveOptions, SeasonMoment } from "./types.js";
 import { vibeEngine } from "./vibe-engine.js";
 
 export interface BuildSeasonMomentOptions extends ResolveOptions {
   planetary?: PlanetaryClient;
+  /** Defaults to Planetary when it has a key, then Open-Meteo. */
+  weatherProvider?: WeatherProvider;
+  /** Metro almanac; takes precedence over the biome's region catalog. */
+  almanac?: RegionCatalog;
   usePhenology?: boolean;
   locationSource?: LocationSource;
 }
@@ -38,6 +44,9 @@ export async function buildSeasonMoment(
       apiBase: process.env.PLANETARY_API_BASE,
     });
 
+  const weatherProvider =
+    options.weatherProvider ?? new WeatherChain([planetary, new OpenMeteoClient()]);
+
   let effectiveDate = date;
   let dateOffsetDays: number | undefined;
   let historicalNote: string | undefined;
@@ -59,15 +68,17 @@ export async function buildSeasonMoment(
   const biomeId = options.biome ?? detectBiome(lat, lon);
   const localized = localizer.localize(entry, lat, lon, biomeId);
 
-  // A region-native catalog takes precedence over kō translation when one
+  // A metro almanac or region-native catalog takes precedence over kō translation when one
   // exists for this biome; the kō block still reports Japan's calendar.
-  const regionSeason = resolveRegionSeason(biomeId, effectiveDate, options.year);
+  const catalog = selectCatalog(biomeId, lat, options.almanac);
+  const regionSeason = catalog ? resolveRegionSeason(catalog, effectiveDate, options.year) : null;
   let region: SeasonMoment["region"];
   if (regionSeason) {
     region = {
       id: regionSeason.catalog.id,
       name: regionSeason.catalog.name,
       seasonName: regionSeason.entry.name,
+      ...(regionSeason.entry.notice ? { notice: regionSeason.entry.notice } : {}),
       startDate: regionSeason.startDate,
       endDate: regionSeason.endDate,
       reviewed: regionSeason.catalog.reviewed,
@@ -79,18 +90,18 @@ export async function buildSeasonMoment(
   }
 
   let weather: SeasonMoment["weather"] | undefined;
-  if (options.includeWeather !== false && planetary.enabled) {
-    weather = await planetary.getWeatherForLocation(lat, lon);
+  if (options.includeWeather !== false && weatherProvider.enabled) {
+    weather = await weatherProvider.getWeatherForLocation(lat, lon);
     if (weather && historicalNote) {
       weather = { ...weather, historicalNote };
     }
   }
 
-  const vibe = vibeEngine.generate(entry, localized, weather);
+  const vibe = vibeEngine.generate(entry, localized, weather, regionSeason?.entry);
 
   return {
     date,
-    location: { lat, lon, label },
+    location: { lat, lon, label, source: options.locationSource },
     ko: {
       id: entry.id,
       kanji: entry.kanji,
@@ -105,7 +116,10 @@ export async function buildSeasonMoment(
       phenomena: localized.phenomena,
       biome: localized.biome,
       dateOffsetDays,
+      majorSeason: localMajorSeason(entry.majorSeason, lat),
     },
+    palette: seasonPalette(entry.id, lat),
+    art: seasonArt(entry.id, lat),
     ...(region ? { region } : {}),
     vibe,
     weather,

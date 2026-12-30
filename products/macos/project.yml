@@ -1,0 +1,54 @@
+name: TinySeasons
+options:
+  bundleIdPrefix: space.tinyfactories
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    # Override for release: xcodebuild … TINY_SEASONS_API=https://your-host
+    TINY_SEASONS_API: "http://localhost:3172"
+targets:
+  TinySeasons:
+    type: application
+    platform: macOS
+    sources: [App, Shared]
+    dependencies:
+      - target: TinySeasonsWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: space.tinyfactories.tiny-seasons
+        PRODUCT_NAME: Tiny Seasons
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/Info.plist
+      properties:
+        LSUIElement: true
+        TinySeasonsAPI: $(TINY_SEASONS_API)
+        NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
+    entitlements:
+      path: App/TinySeasons.entitlements
+      properties: &sandbox
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+  TinySeasonsWidget:
+    type: app-extension
+    platform: macOS
+    sources: [Widget, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: space.tinyfactories.tiny-seasons.widget
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Tiny Seasons
+        TinySeasonsAPI: $(TINY_SEASONS_API)
+        NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
+        NSExtension: { NSExtensionPointIdentifier: com.apple.widgetkit-extension }
+    entitlements:
+      path: Widget/Widget.entitlements
+      properties: *sandbox

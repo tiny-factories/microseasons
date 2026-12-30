@@ -1,3 +1,5 @@
+import type { SeasonArt, SeasonPalette } from "./local-season.js";
+
 export type MajorSeason = "spring" | "summer" | "autumn" | "winter";
 export type Energy = "rest" | "build" | "harvest" | "turn" | "wait";
 
@@ -12,6 +14,14 @@ export interface KoCatalogEntry {
   majorSeason: MajorSeason;
   phenomena: string[];
   energyDefault: Energy;
+}
+
+export interface SekkiCatalogEntry {
+  id: number;
+  kanji: string;
+  romaji: string;
+  english: string;
+  majorSeason: MajorSeason;
 }
 
 export interface KoDateRange {
@@ -38,11 +48,18 @@ export interface SeasonMoment {
     phenomena: string[];
     biome?: string;
     dateOffsetDays?: number;
+    /** Season where you are; null in the tropics, where the four seasons don't apply. */
+    majorSeason: MajorSeason | null;
   };
+  palette: SeasonPalette;
+  /** Key of an ink drawing in public/art. */
+  art: SeasonArt;
   region?: {
     id: string;
     name: string;
     seasonName: string;
+    /** One sentence on what to look, listen or smell for. */
+    notice?: string;
     startDate: string;
     endDate: string;
     reviewed: boolean;
@@ -54,6 +71,7 @@ export interface SeasonMoment {
   };
   weather?: {
     summary: string;
+    condition?: string;
     tempC?: number;
     precipMm?: number;
     sensorId?: string;
@@ -83,6 +101,7 @@ export interface RegionSeasonEntry {
   flora?: string[];
   fauna?: string[];
   weatherCue?: string;
+  notice?: string;
   energy: Energy;
   dateOffsetDays?: number;
 }

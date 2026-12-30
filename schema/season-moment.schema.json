@@ -3,7 +3,7 @@
   "$id": "https://tiny-seasons.dev/schema/season-moment.json",
   "title": "SeasonMoment",
   "type": "object",
-  "required": ["date", "location", "ko", "local", "vibe"],
+  "required": ["date", "location", "ko", "local", "palette", "art", "vibe"],
   "properties": {
     "date": { "type": "string", "format": "date" },
     "location": {
@@ -12,7 +12,8 @@
       "properties": {
         "lat": { "type": "number" },
         "lon": { "type": "number" },
-        "label": { "type": "string" }
+        "label": { "type": "string" },
+        "source": { "enum": ["params", "ip", "default"] }
       }
     },
     "ko": {
@@ -37,26 +38,41 @@
     },
     "local": {
       "type": "object",
-      "required": ["phenomena"],
+      "required": ["phenomena", "majorSeason"],
       "properties": {
         "phenomena": { "type": "array", "items": { "type": "string" } },
         "biome": { "type": "string" },
-        "dateOffsetDays": { "type": "integer" }
+        "dateOffsetDays": { "type": "integer" },
+        "majorSeason": {
+          "description": "Season at this location; null in the tropics",
+          "enum": ["spring", "summer", "autumn", "winter", null]
+        }
+      }
+    },
+    "palette": {
+      "type": "object",
+      "description": "Hex colors for this slot, shared by every surface",
+      "required": ["light", "dark"],
+      "properties": {
+        "light": { "$ref": "#/$defs/swatch" },
+        "dark": { "$ref": "#/$defs/swatch" }
       }
     },
     "region": {
       "type": "object",
-      "description": "Region-native season, present when the biome has a region catalog",
+      "description": "Local season, present when the metro has an almanac or its biome has a region catalog",
       "required": ["id", "name", "seasonName", "startDate", "endDate", "reviewed"],
       "properties": {
         "id": { "type": "string" },
         "name": { "type": "string" },
         "seasonName": { "type": "string" },
+        "notice": { "type": "string" },
         "startDate": { "type": "string", "format": "date" },
         "endDate": { "type": "string", "format": "date" },
         "reviewed": { "type": "boolean" }
       }
     },
+    "art": { "enum": ["hill", "figure", "reeds", "fish", "tree"] },
     "vibe": {
       "type": "object",
       "required": ["headline", "body", "energy"],
@@ -70,6 +86,7 @@
       "type": "object",
       "properties": {
         "summary": { "type": "string" },
+        "condition": { "type": "string" },
         "tempC": { "type": "number" },
         "precipMm": { "type": "number" },
         "sensorId": { "type": "string" },
@@ -83,6 +100,17 @@
         "imageUrl": { "type": "string", "format": "uri" },
         "imagePrompt": { "type": "string" },
         "arenaBlockId": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "swatch": {
+      "type": "object",
+      "required": ["bg", "ink", "accent"],
+      "properties": {
+        "bg": { "type": "string" },
+        "ink": { "type": "string" },
+        "accent": { "type": "string" }
       }
     }
   }

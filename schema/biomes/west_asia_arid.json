@@ -1,0 +1,11 @@
+{
+  "id": "west_asia_arid",
+  "name": "Arid West Asia",
+  "bounds": {
+    "minLat": 12,
+    "maxLat": 34,
+    "minLon": 42,
+    "maxLon": 60
+  },
+  "ko": {}
+}

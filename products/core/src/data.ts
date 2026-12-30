@@ -6,6 +6,7 @@ import type {
   KoCatalogEntry,
   KoDateRange,
   RegionCatalog,
+  SekkiCatalogEntry,
 } from "./types.js";
 import { resolveCity } from "./cities.js";
 import { computeKoDates } from "./solar-terms.js";
@@ -24,6 +25,12 @@ export function loadKoCatalog(): KoCatalogEntry[] {
     catalogCache = readJson<KoCatalogEntry[]>("ko/catalog.json");
   }
   return catalogCache;
+}
+
+let sekkiCache: SekkiCatalogEntry[] | null = null;
+export function loadSekkiCatalog(): SekkiCatalogEntry[] {
+  sekkiCache ??= readJson<SekkiCatalogEntry[]>("sekki/catalog.json");
+  return sekkiCache;
 }
 
 /**
