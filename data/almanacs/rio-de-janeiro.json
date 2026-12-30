@@ -1,0 +1,833 @@
+{
+  "id": "rio-de-janeiro",
+  "name": "Rio de Janeiro",
+  "hemisphere": "south",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:49:47.969Z",
+  "seasons": {
+    "1": {
+      "name": "Night heat clings to the granite",
+      "notice": "Touch a rock face or stone wall after dark; it still gives back the day's sun.",
+      "phenomena": [
+        "hot nights",
+        "thunder over the hills"
+      ],
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Jamelão fruit stains the pavements violet",
+      "notice": "Look down for dark splashes, then up for small purple black fruit on a big tree.",
+      "phenomena": [
+        "jamelão harvest",
+        "fierce sun"
+      ],
+      "flora": [
+        "jamelão"
+      ],
+      "fauna": [
+        "bats"
+      ],
+      "energy": "harvest"
+    },
+    "3": {
+      "name": "Frigatebirds hang above the bay",
+      "notice": "Look up for huge black birds with crooked wings and forked tails, barely moving.",
+      "phenomena": [
+        "sea thermals",
+        "hot haze"
+      ],
+      "fauna": [
+        "magnificent frigatebird"
+      ],
+      "energy": "rest"
+    },
+    "4": {
+      "name": "Storms pour off the Tijuca slopes",
+      "notice": "Watch grey curtains slide down from the forest, then hear the storm drains fill.",
+      "phenomena": [
+        "evening storm",
+        "running streams"
+      ],
+      "energy": "turn"
+    },
+    "5": {
+      "name": "Jackfruit splits on the forest floor",
+      "notice": "Follow the heavy banana smell on a Tijuca trail to a huge broken yellow fruit.",
+      "phenomena": [
+        "jackfruit harvest",
+        "steamy shade"
+      ],
+      "flora": [
+        "jackfruit"
+      ],
+      "fauna": [
+        "agouti"
+      ],
+      "energy": "harvest"
+    },
+    "6": {
+      "name": "Quaresmeiras purple the forest edges",
+      "notice": "Look at the slopes below Corcovado for rounded crowns of deep violet among the green.",
+      "phenomena": [
+        "quaresmeira bloom",
+        "moist heat"
+      ],
+      "flora": [
+        "quaresmeira"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Blue morphos float along the trails",
+      "notice": "Look down a shady forest path for a flash of blue that keeps switching off.",
+      "phenomena": [
+        "butterfly flight",
+        "filtered sun"
+      ],
+      "fauna": [
+        "blue morpho"
+      ],
+      "energy": "build"
+    },
+    "8": {
+      "name": "Late summer rain steams off asphalt",
+      "notice": "Look at the road after a shower, when sun returns and white vapour curls up.",
+      "phenomena": [
+        "showers",
+        "steaming streets"
+      ],
+      "energy": "turn"
+    },
+    "9": {
+      "name": "The sea reaches its gentlest warmth",
+      "notice": "Wade in at Copacabana and notice you no longer gasp as you did in January.",
+      "phenomena": [
+        "warm sea",
+        "small waves"
+      ],
+      "energy": "rest"
+    },
+    "10": {
+      "name": "Fallen almond leaves glow red on sand",
+      "notice": "Look beneath the beach almonds for large leathery leaves turning scarlet before they drop.",
+      "phenomena": [
+        "leaf colour",
+        "soft evenings"
+      ],
+      "flora": [
+        "beach almond"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Paineiras bloom pink around the lagoon",
+      "notice": "Look near the Lagoa and Flamengo for thorny trunks with wide pink flowers above.",
+      "phenomena": [
+        "paineira bloom",
+        "clear mornings"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "energy": "build"
+    },
+    "12": {
+      "name": "A front turns the wind southwest",
+      "notice": "Feel the sudden cool gust and watch sand skip along the beach before the rain.",
+      "phenomena": [
+        "southwest wind",
+        "blowing sand"
+      ],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Swells break hard against Leblon",
+      "notice": "Listen from the seafront for a deep thud, then look for spray over the wall.",
+      "phenomena": [
+        "ressaca surf",
+        "salt spray"
+      ],
+      "energy": "wait"
+    },
+    "14": {
+      "name": "Hummingbirds fight over the pink crowns",
+      "notice": "Watch a flowering paineira long enough and one small bird will chase off all others.",
+      "phenomena": [
+        "nectar feeding",
+        "mild showers"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "fauna": [
+        "swallow tailed hummingbird"
+      ],
+      "energy": "build"
+    },
+    "15": {
+      "name": "Autumn air sharpens Sugarloaf's edges",
+      "notice": "Look across the bay in the morning, when every crack in the granite shows.",
+      "phenomena": [
+        "dry clear air",
+        "lower sun"
+      ],
+      "energy": "rest"
+    },
+    "16": {
+      "name": "Cool evenings return to the seafront",
+      "notice": "Notice the first light jackets on the promenade after the sun goes behind Dois Irmãos.",
+      "phenomena": [
+        "cool breeze",
+        "early dusk"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Persimmons soften on the fruit barrows",
+      "notice": "Look for glowing orange fruit from the hills behind the city, too soft to stack.",
+      "phenomena": [
+        "persimmon harvest",
+        "warm afternoons"
+      ],
+      "flora": [
+        "persimmon"
+      ],
+      "energy": "harvest"
+    },
+    "18": {
+      "name": "The ocean turns glass green",
+      "notice": "Look down from Arpoador rock for the sandy bottom, clear through calm water.",
+      "phenomena": [
+        "clear water",
+        "gentle swell"
+      ],
+      "energy": "rest"
+    },
+    "19": {
+      "name": "Vultures spiral up the warm cliffs",
+      "notice": "Look beside Pedra da Gávea around noon for black birds circling with the hang gliders.",
+      "phenomena": [
+        "rising air",
+        "blue skies"
+      ],
+      "fauna": [
+        "black vulture"
+      ],
+      "energy": "rest"
+    },
+    "20": {
+      "name": "Marmosets whistle from the street trees",
+      "notice": "Listen for thin, birdlike whistles in Urca or Jardim Botânico, then look for ringed tails.",
+      "phenomena": [
+        "clear mornings",
+        "dry leaves"
+      ],
+      "fauna": [
+        "common marmoset"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Morning mist lies over Guanabara Bay",
+      "notice": "Look toward Niterói at sunrise for hilltops and ship masts standing in white.",
+      "phenomena": [
+        "bay mist",
+        "cool dawns"
+      ],
+      "energy": "rest"
+    },
+    "22": {
+      "name": "Rough seas push sand onto pavements",
+      "notice": "Look at the promenade after a storm swell for drifts, foam and stranded weed.",
+      "phenomena": [
+        "storm surf",
+        "cold front"
+      ],
+      "energy": "turn"
+    },
+    "23": {
+      "name": "Mullet shoals pass along the coast",
+      "notice": "Watch the fishers at Copacabana's south end scanning the water for a dark patch.",
+      "phenomena": [
+        "mullet run",
+        "cooler sea"
+      ],
+      "fauna": [
+        "mullet"
+      ],
+      "energy": "harvest"
+    },
+    "24": {
+      "name": "The sun drops early behind the hills",
+      "notice": "Notice beaches falling into mountain shade soon after four, though the sky stays bright.",
+      "phenomena": [
+        "early shade",
+        "short days"
+      ],
+      "energy": "turn"
+    },
+    "25": {
+      "name": "Mandarins scent the weekend street markets",
+      "notice": "Smell for fresh peel among the stalls, where vendors hand out segments to passersby.",
+      "phenomena": [
+        "mandarin harvest",
+        "mild sun"
+      ],
+      "flora": [
+        "mandarin"
+      ],
+      "energy": "harvest"
+    },
+    "26": {
+      "name": "Ipês open purple on bare branches",
+      "notice": "Look along the Aterro do Flamengo for leafless crowns packed with purple trumpets.",
+      "phenomena": [
+        "purple ipê bloom",
+        "light rain"
+      ],
+      "flora": [
+        "purple ipê"
+      ],
+      "energy": "build"
+    },
+    "27": {
+      "name": "Whales blow beyond the Cagarras Islands",
+      "notice": "Look out from high rock on calm days for a puff of white on the horizon.",
+      "phenomena": [
+        "whale migration",
+        "calm sea"
+      ],
+      "fauna": [
+        "humpback whale"
+      ],
+      "energy": "turn"
+    },
+    "28": {
+      "name": "Winter light slants through palm trunks",
+      "notice": "Look along the imperial palms at the Jardim Botânico, striped with long shadow at noon.",
+      "phenomena": [
+        "solstice light",
+        "mild air"
+      ],
+      "flora": [
+        "imperial palm"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Low sun gilds the granite domes",
+      "notice": "Watch the western faces of the hills glow orange in the last ten minutes of day.",
+      "phenomena": [
+        "golden light",
+        "clear evenings"
+      ],
+      "energy": "rest"
+    },
+    "30": {
+      "name": "A cold front empties the beaches",
+      "notice": "Notice gulls and pigeons owning the sand while people walk past in coats.",
+      "phenomena": [
+        "grey sea",
+        "cool rain"
+      ],
+      "fauna": [
+        "kelp gull"
+      ],
+      "energy": "rest"
+    },
+    "31": {
+      "name": "Coral trees flower without their leaves",
+      "notice": "Look for thin, curved red flowers at the ends of spiny bare branches.",
+      "phenomena": [
+        "mulungu bloom",
+        "cool mornings"
+      ],
+      "flora": [
+        "mulungu"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "32": {
+      "name": "Wet southerlies bring cloud to Corcovado",
+      "notice": "Look up for the statue; cloud often swallows it from the shoulders first.",
+      "phenomena": [
+        "hill cloud",
+        "southerly wind"
+      ],
+      "energy": "wait"
+    },
+    "33": {
+      "name": "Blue rainless days crown the winter",
+      "notice": "Climb anything high today, because the view reaches the Serra dos Órgãos.",
+      "phenomena": [
+        "dry sunshine",
+        "long views"
+      ],
+      "energy": "rest"
+    },
+    "34": {
+      "name": "Terns dive along the winter surf",
+      "notice": "Look just past the breakers for slim white birds folding their wings and dropping.",
+      "phenomena": [
+        "winter seabirds",
+        "cool water"
+      ],
+      "fauna": [
+        "South American tern"
+      ],
+      "energy": "build"
+    },
+    "35": {
+      "name": "Beach almonds shed their last red leaves",
+      "notice": "Look for bare, tiered branches along the seafront and big leaves scraping the promenade.",
+      "phenomena": [
+        "leaf fall",
+        "dry breeze"
+      ],
+      "flora": [
+        "beach almond"
+      ],
+      "energy": "turn"
+    },
+    "36": {
+      "name": "Lost penguins wash onto southern beaches",
+      "notice": "If you see a small penguin resting, keep dogs away and call the rescue service.",
+      "phenomena": [
+        "cold currents",
+        "clear days"
+      ],
+      "fauna": [
+        "Magellanic penguin"
+      ],
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Rain softens the dusty forest trails",
+      "notice": "Smell the leaf litter on a Tijuca path after the first good shower in weeks.",
+      "phenomena": [
+        "winter rain",
+        "damp leaf smell"
+      ],
+      "energy": "turn"
+    },
+    "38": {
+      "name": "Capybaras graze beside the Lagoa",
+      "notice": "Look on the grass by the lagoon at dusk for large brown animals, unbothered by joggers.",
+      "phenomena": [
+        "cool evenings",
+        "calm water"
+      ],
+      "fauna": [
+        "capybara"
+      ],
+      "energy": "rest"
+    },
+    "39": {
+      "name": "Yellow ipês flare on the hillsides",
+      "notice": "Look up at the green slopes for one crown of pure yellow, visible for miles.",
+      "phenomena": [
+        "yellow ipê bloom",
+        "dry warmth"
+      ],
+      "flora": [
+        "yellow ipê"
+      ],
+      "energy": "build"
+    },
+    "40": {
+      "name": "Thrushes start singing before the light",
+      "notice": "Listen for flute notes from a dark courtyard tree while the streetlights are still on.",
+      "phenomena": [
+        "dawn song",
+        "soft rain"
+      ],
+      "fauna": [
+        "rufous bellied thrush"
+      ],
+      "energy": "build"
+    },
+    "41": {
+      "name": "New leaves shine on the almonds",
+      "notice": "Look at the seafront trees for bright green rosettes standing up like candles.",
+      "phenomena": [
+        "leaf out",
+        "mixed weather"
+      ],
+      "flora": [
+        "beach almond"
+      ],
+      "energy": "build"
+    },
+    "42": {
+      "name": "Yellow flowers line the forest roads",
+      "notice": "Look on the asphalt below a tall ipê for fresh trumpets the wind brought down.",
+      "phenomena": [
+        "petal fall",
+        "mild days"
+      ],
+      "flora": [
+        "yellow ipê"
+      ],
+      "energy": "turn"
+    },
+    "43": {
+      "name": "Mulberries ripen over the back walls",
+      "notice": "Look for children with purple fingers, or birds dropping dark juice on parked cars.",
+      "phenomena": [
+        "mulberry harvest",
+        "spring showers"
+      ],
+      "flora": [
+        "mulberry"
+      ],
+      "fauna": [
+        "birds"
+      ],
+      "energy": "harvest"
+    },
+    "44": {
+      "name": "Sapucaias flush pink with new leaves",
+      "notice": "Look for whole crowns the colour of roses at Quinta da Boa Vista; these are leaves.",
+      "phenomena": [
+        "leaf flush",
+        "changeable sky"
+      ],
+      "flora": [
+        "sapucaia"
+      ],
+      "energy": "build"
+    },
+    "45": {
+      "name": "Brazilwood opens fragrant yellow flowers",
+      "notice": "Look in the Jardim Botânico for yellow blooms with one red petal, sweetly scented.",
+      "phenomena": [
+        "brazilwood bloom",
+        "warm sun"
+      ],
+      "flora": [
+        "brazilwood"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "46": {
+      "name": "Tanagers carry grass to their nests",
+      "notice": "Watch for pale blue birds with trailing stems in their beaks around palms and eaves.",
+      "phenomena": [
+        "nest building",
+        "mild air"
+      ],
+      "fauna": [
+        "sayaca tanager"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "Termites swarm around the kiosk lights",
+      "notice": "Look at beach lamps on still, humid evenings for winged insects and hunting geckos.",
+      "phenomena": [
+        "termite swarm",
+        "muggy evening"
+      ],
+      "fauna": [
+        "winged termites",
+        "gecko"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Pitangas redden in the dune scrub",
+      "notice": "Look among the sandy bushes at Prainha or Grumari for small ribbed fruit.",
+      "phenomena": [
+        "pitanga harvest",
+        "light showers"
+      ],
+      "flora": [
+        "pitanga"
+      ],
+      "energy": "harvest"
+    },
+    "49": {
+      "name": "Cloud drapes the peaks for days",
+      "notice": "Notice drops falling from forest leaves long after the shower itself has ended.",
+      "phenomena": [
+        "orographic cloud",
+        "dripping forest"
+      ],
+      "energy": "wait"
+    },
+    "50": {
+      "name": "Cannonball blossoms crowd the bare trunks",
+      "notice": "Look at trunk height for waxy red and pink flowers with a rich, strange perfume.",
+      "phenomena": [
+        "cannonball tree bloom",
+        "warm days"
+      ],
+      "flora": [
+        "cannonball tree"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Steady spring rain greys the shore",
+      "notice": "Listen to rain on broad leaves, and look for waterfalls streaking the bare granite.",
+      "phenomena": [
+        "steady rain",
+        "rock waterfalls"
+      ],
+      "energy": "rest"
+    },
+    "52": {
+      "name": "Frogs call from the forest streams",
+      "notice": "Listen after dark at the edge of Tijuca for clicks and whistles near the water.",
+      "phenomena": [
+        "frog chorus",
+        "wet nights"
+      ],
+      "fauna": [
+        "treefrogs"
+      ],
+      "energy": "build"
+    },
+    "53": {
+      "name": "Bromeliads brim with fresh rainwater",
+      "notice": "Look into the cup of a big bromeliad for insects, tadpoles and reflected sky.",
+      "phenomena": [
+        "full bromeliads",
+        "soft light"
+      ],
+      "flora": [
+        "bromeliad"
+      ],
+      "fauna": [
+        "treefrogs"
+      ],
+      "energy": "build"
+    },
+    "54": {
+      "name": "The first cicada tests the heat",
+      "notice": "Listen on a hot afternoon for a rising buzz that breaks off after a few seconds.",
+      "phenomena": [
+        "first cicadas",
+        "warm showers"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Jabuticabas shine black on bare bark",
+      "notice": "Look for fruit sold in bags by the roadside, best eaten the day it is picked.",
+      "phenomena": [
+        "jabuticaba harvest",
+        "frequent showers"
+      ],
+      "flora": [
+        "jabuticaba"
+      ],
+      "energy": "harvest"
+    },
+    "56": {
+      "name": "Flamboyants redden the squares",
+      "notice": "Look for the first scarlet clusters on wide, low crowns at Paquetá and Flamengo.",
+      "phenomena": [
+        "first flamboyant bloom",
+        "warm rain"
+      ],
+      "flora": [
+        "flamboyant"
+      ],
+      "energy": "turn"
+    },
+    "57": {
+      "name": "Cicadas scream until nightfall",
+      "notice": "Walk beneath the trees of Santa Teresa at five and notice voices being raised.",
+      "phenomena": [
+        "cicada chorus",
+        "humid heat"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Warm rain greens the bare rock",
+      "notice": "Look at the granite faces, where moss and small plants brighten in the wet streaks.",
+      "phenomena": [
+        "frequent rain",
+        "wet granite"
+      ],
+      "flora": [
+        "moss",
+        "bromeliad"
+      ],
+      "energy": "build"
+    },
+    "59": {
+      "name": "Dawn comes soon after five",
+      "notice": "Look for swimmers already in the sea as first light reaches Copacabana.",
+      "phenomena": [
+        "early sunrise",
+        "mild sea"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Scarlet flamboyants roof the park paths",
+      "notice": "Stand beneath one and look up through red petals and leaves like green feathers.",
+      "phenomena": [
+        "peak flamboyant bloom",
+        "warm showers"
+      ],
+      "flora": [
+        "flamboyant"
+      ],
+      "energy": "build"
+    },
+    "61": {
+      "name": "The sun reaches straight overhead",
+      "notice": "Look at a beach umbrella pole just before noon; its shadow has nowhere to go.",
+      "phenomena": [
+        "zenith sun",
+        "intense heat"
+      ],
+      "energy": "turn"
+    },
+    "62": {
+      "name": "Mangoes thud onto the Zona Norte yards",
+      "notice": "Listen for fruit hitting tin roofs, and watch parakeets quarrel over the ripest ones.",
+      "phenomena": [
+        "mango harvest",
+        "thundery showers"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "fauna": [
+        "parakeets"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Golden shower trees drip yellow chains",
+      "notice": "Look for long hanging clusters of yellow flowers, like wisteria in the wrong colour.",
+      "phenomena": [
+        "golden shower bloom",
+        "humid air"
+      ],
+      "flora": [
+        "golden shower tree"
+      ],
+      "energy": "build"
+    },
+    "64": {
+      "name": "Pineapples sell from the truck beds",
+      "notice": "Smell the back of the truck; ripe pineapple carries half a block in the heat.",
+      "phenomena": [
+        "pineapple harvest",
+        "hot afternoons"
+      ],
+      "flora": [
+        "pineapple"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "The sun sinks into the sea",
+      "notice": "Join the crowd on Arpoador rock; only in summer does it set over open water.",
+      "phenomena": [
+        "ocean sunset",
+        "warm evenings"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Heavy showers break the holiday heat",
+      "notice": "Watch the mountains vanish one by one as rain crosses from the west.",
+      "phenomena": [
+        "heavy showers",
+        "brief coolness"
+      ],
+      "energy": "turn"
+    },
+    "67": {
+      "name": "Swifts sweep around the wet cliffs",
+      "notice": "Look near waterfalls and rock walls at dusk for fast dark birds circling in packs.",
+      "phenomena": [
+        "evening insects",
+        "cascading water"
+      ],
+      "fauna": [
+        "swifts"
+      ],
+      "energy": "build"
+    },
+    "68": {
+      "name": "Cold water shocks the summer bather",
+      "notice": "Feel the sea turn suddenly cold after days of northeast wind, however hot the sand.",
+      "phenomena": [
+        "coastal upwelling",
+        "northeast wind"
+      ],
+      "energy": "turn"
+    },
+    "69": {
+      "name": "Sand scorches at the year's hottest",
+      "notice": "Notice people sprint from towel to water, and wet paths poured by the kiosks.",
+      "phenomena": [
+        "peak heat",
+        "blazing sand"
+      ],
+      "energy": "wait"
+    },
+    "70": {
+      "name": "Thunderheads tower behind the Serra",
+      "notice": "Look north over the bay after lunch for white columns going dark at the base.",
+      "phenomena": [
+        "afternoon thunderstorm",
+        "gusty wind"
+      ],
+      "energy": "wait"
+    },
+    "71": {
+      "name": "Land crabs roam after the downpour",
+      "notice": "Look near mangroves and the lagoons of Barra on wet nights for crabs crossing paths.",
+      "phenomena": [
+        "heavy rain",
+        "flooded burrows"
+      ],
+      "flora": [
+        "mangrove"
+      ],
+      "fauna": [
+        "land crab"
+      ],
+      "energy": "build"
+    },
+    "72": {
+      "name": "Oiti fruit ripens above the pavements",
+      "notice": "Look on shaded streets for fibrous yellow fruit dropped by the city's commonest shade tree.",
+      "phenomena": [
+        "oiti harvest",
+        "humid heat"
+      ],
+      "flora": [
+        "oiti"
+      ],
+      "energy": "harvest"
+    }
+  }
+}

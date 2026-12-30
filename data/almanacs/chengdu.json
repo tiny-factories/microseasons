@@ -1,0 +1,861 @@
+{
+  "id": "chengdu",
+  "name": "Chengdu",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:49:16.677Z",
+  "seasons": {
+    "1": {
+      "name": "Red plums open beside the thatched cottage",
+      "notice": "Look for deep pink flowers on dark twigs around Du Fu's old garden.",
+      "phenomena": [
+        "plum blossom",
+        "raw grey mornings"
+      ],
+      "flora": [
+        "red plum"
+      ],
+      "energy": "build"
+    },
+    "2": {
+      "name": "Wintersweet scent thins from the lanes",
+      "notice": "Smell the last waxy yellow flowers, now browning at their edges.",
+      "phenomena": [
+        "fading scent",
+        "cold nights"
+      ],
+      "flora": [
+        "wintersweet"
+      ],
+      "energy": "turn"
+    },
+    "3": {
+      "name": "Sun draws tea chairs into the parks",
+      "notice": "Notice bamboo chairs turning together to follow a rare patch of clear light.",
+      "phenomena": [
+        "rare sunshine",
+        "mild noon"
+      ],
+      "energy": "rest"
+    },
+    "4": {
+      "name": "Yulan buds split their furry coats",
+      "notice": "Look up at bare magnolias for white tips pushing through grey felt.",
+      "phenomena": [
+        "opening buds",
+        "chilly showers"
+      ],
+      "flora": [
+        "yulan magnolia"
+      ],
+      "energy": "build"
+    },
+    "5": {
+      "name": "Tea pickers climb the Pujiang hills",
+      "notice": "Look for fingers taking only the smallest buds from low clipped rows.",
+      "phenomena": [
+        "early tea",
+        "cool mist"
+      ],
+      "flora": [
+        "tea"
+      ],
+      "energy": "harvest"
+    },
+    "6": {
+      "name": "Willows green the Jinjiang banks",
+      "notice": "Stand back from the river and see a yellow green haze before separate leaves.",
+      "phenomena": [
+        "leafing trees",
+        "light rain"
+      ],
+      "flora": [
+        "weeping willow"
+      ],
+      "fauna": [
+        "little egret"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Houttuynia shoots spice the market baskets",
+      "notice": "Crush a red heart shaped leaf and smell fish, pepper and wet earth.",
+      "phenomena": [
+        "wild greens",
+        "moist soil"
+      ],
+      "flora": [
+        "houttuynia"
+      ],
+      "energy": "harvest"
+    },
+    "8": {
+      "name": "Rapeseed yellows the western plain",
+      "notice": "Look between farmhouses for flat gold fields running toward the misted mountains.",
+      "phenomena": [
+        "field bloom",
+        "mild haze"
+      ],
+      "flora": [
+        "rapeseed"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Peach blossom flushes the Longquan hills",
+      "notice": "Look east of the city for terraces of pink on short pruned trees.",
+      "phenomena": [
+        "orchard blossom",
+        "cool cloud"
+      ],
+      "flora": [
+        "peach"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Blackbirds sing from the housing blocks",
+      "notice": "Before sunrise, listen for rich unhurried phrases from the highest corner nearby.",
+      "phenomena": [
+        "dawn song",
+        "clearer days"
+      ],
+      "fauna": [
+        "Chinese blackbird"
+      ],
+      "energy": "build"
+    },
+    "11": {
+      "name": "Crabapple threads sway beside old courtyards",
+      "notice": "Look for pink buds dangling on long red stalks, opening paler than they began.",
+      "phenomena": [
+        "hanging blossom",
+        "soft air"
+      ],
+      "flora": [
+        "hall crabapple"
+      ],
+      "energy": "build"
+    },
+    "12": {
+      "name": "Toona leaves come purple to market",
+      "notice": "Rub a young shoot and smell something between onion, cedar and warm spice.",
+      "phenomena": [
+        "edible shoots",
+        "night rain"
+      ],
+      "flora": [
+        "Chinese toon"
+      ],
+      "energy": "harvest"
+    },
+    "13": {
+      "name": "Paulownia bells drop in quiet yards",
+      "notice": "Look for pale purple tubes lying on damp ground beneath leafless high branches.",
+      "phenomena": [
+        "falling flowers",
+        "gentle warmth"
+      ],
+      "flora": [
+        "paulownia"
+      ],
+      "energy": "turn"
+    },
+    "14": {
+      "name": "Citrus blossom drifts through the orchards",
+      "notice": "Walk past Pujiang groves at dusk, when the white flowers smell strongest.",
+      "phenomena": [
+        "sweet scent",
+        "warm evenings"
+      ],
+      "flora": [
+        "mandarin orange"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "15": {
+      "name": "Hawk cuckoos climb the scale all night",
+      "notice": "Listen for three notes rising higher and faster until the caller seems exhausted.",
+      "phenomena": [
+        "night calls",
+        "first real warmth"
+      ],
+      "fauna": [
+        "large hawk cuckoo"
+      ],
+      "energy": "turn"
+    },
+    "16": {
+      "name": "Broad beans fatten in velvet pods",
+      "notice": "Open a pod and touch the white lining that cushions each green seed.",
+      "phenomena": [
+        "bean harvest",
+        "regular showers"
+      ],
+      "flora": [
+        "broad bean"
+      ],
+      "energy": "harvest"
+    },
+    "17": {
+      "name": "Camphor trees flower over fallen red leaves",
+      "notice": "Look below fresh green crowns for old scarlet leaves, and breathe in light perfume.",
+      "phenomena": [
+        "leaf exchange",
+        "tiny blossom"
+      ],
+      "flora": [
+        "camphor"
+      ],
+      "energy": "turn"
+    },
+    "18": {
+      "name": "Rapeseed dries on the field paths",
+      "notice": "Look for cut stems laid in rows, their thin brown pods ready to split.",
+      "phenomena": [
+        "oilseed harvest",
+        "soft sun"
+      ],
+      "flora": [
+        "rapeseed"
+      ],
+      "energy": "harvest"
+    },
+    "19": {
+      "name": "Channels carry Min River water to paddies",
+      "notice": "Listen beside farm lanes for water entering fields that were stubble last week.",
+      "phenomena": [
+        "field flooding",
+        "cool snowmelt water"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "energy": "build"
+    },
+    "20": {
+      "name": "Longquan loquats turn egg yolk yellow",
+      "notice": "Look for clusters wrapped in paper on the eastern slopes, or bare at roadside stalls.",
+      "phenomena": [
+        "loquat harvest",
+        "warm sun"
+      ],
+      "flora": [
+        "loquat"
+      ],
+      "energy": "harvest"
+    },
+    "21": {
+      "name": "Rice seedlings stand in reflected sky",
+      "notice": "Look at new green tufts in water, with clouds between the rows.",
+      "phenomena": [
+        "rice planting",
+        "hot afternoons"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "little egret"
+      ],
+      "energy": "build"
+    },
+    "22": {
+      "name": "Koels shout over the ring roads",
+      "notice": "Listen for a loud double note rising from thick trees through traffic noise.",
+      "phenomena": [
+        "insistent calls",
+        "early heat"
+      ],
+      "fauna": [
+        "Asian koel"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Gardenia posies scent the crossings",
+      "notice": "Look for creamy buds tied in bunches and smell them before the lights change.",
+      "phenomena": [
+        "flower sellers",
+        "sultry breeze"
+      ],
+      "flora": [
+        "gardenia"
+      ],
+      "energy": "harvest"
+    },
+    "24": {
+      "name": "Privet flowers thicken the street air",
+      "notice": "Look up for cream sprays above dark leaves; the smell is sweet and slightly soapy.",
+      "phenomena": [
+        "privet bloom",
+        "mild cloud"
+      ],
+      "flora": [
+        "glossy privet"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Fireflies rise on Tiantai Mountain",
+      "notice": "Away from town lamps, watch sparks leave damp grass and climb between dark trees.",
+      "phenomena": [
+        "firefly season",
+        "moist forest"
+      ],
+      "fauna": [
+        "firefly"
+      ],
+      "energy": "build"
+    },
+    "26": {
+      "name": "Cicadas split the heat in Renmin Park",
+      "notice": "Listen for one grinding voice near the tea tables to set off all the others.",
+      "phenomena": [
+        "first cicadas",
+        "hot bright days"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "27": {
+      "name": "Snow peaks surface west of the city",
+      "notice": "After night rain, look beyond the towers at dawn for a jagged white line.",
+      "phenomena": [
+        "washed air",
+        "distant mountains"
+      ],
+      "energy": "turn"
+    },
+    "28": {
+      "name": "Night rain taps the banana leaves",
+      "notice": "Lie awake and hear loud drops on broad leaves, softer ones on roof tiles.",
+      "phenomena": [
+        "night rain",
+        "cool dawns"
+      ],
+      "flora": [
+        "Japanese banana"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Lotus lifts above the Guihu ponds",
+      "notice": "In Xindu, look for pink buds holding their own height above crowded leaves.",
+      "phenomena": [
+        "lotus bloom",
+        "humid light"
+      ],
+      "flora": [
+        "sacred lotus"
+      ],
+      "fauna": [
+        "dragonfly"
+      ],
+      "energy": "build"
+    },
+    "30": {
+      "name": "Green peppercorns numb the kitchen air",
+      "notice": "Crush a fresh berry and wait for citrus, then a buzzing tongue.",
+      "phenomena": [
+        "peppercorn harvest",
+        "warm showers"
+      ],
+      "flora": [
+        "green Sichuan pepper"
+      ],
+      "energy": "harvest"
+    },
+    "31": {
+      "name": "Rivers run brown from western storms",
+      "notice": "Look at the Jinjiang weirs for foam, driftwood and a deeper roar.",
+      "phenomena": [
+        "high water",
+        "heavy showers"
+      ],
+      "energy": "turn"
+    },
+    "32": {
+      "name": "Long beans climb past the balcony rails",
+      "notice": "Look for paired green pods hanging like string from rooftop vegetable gardens.",
+      "phenomena": [
+        "fast growth",
+        "steamy sun"
+      ],
+      "flora": [
+        "yardlong bean"
+      ],
+      "energy": "build"
+    },
+    "33": {
+      "name": "Longquan peaches bruise at a touch",
+      "notice": "Choose one by smell, then feel the skin slip from pale dripping flesh.",
+      "phenomena": [
+        "peach harvest",
+        "close heat"
+      ],
+      "flora": [
+        "peach"
+      ],
+      "energy": "harvest"
+    },
+    "34": {
+      "name": "Midnight thunder shakes the hot basin",
+      "notice": "Watch curtains lift just before rain, when the first cool gust arrives.",
+      "phenomena": [
+        "night storms",
+        "sticky evenings"
+      ],
+      "energy": "turn"
+    },
+    "35": {
+      "name": "Chilies redden on the Shuangliu plots",
+      "notice": "Look for slender curled red pods hanging below leaves still bright green.",
+      "phenomena": [
+        "chili harvest",
+        "strong sun"
+      ],
+      "flora": [
+        "chili pepper"
+      ],
+      "energy": "harvest"
+    },
+    "36": {
+      "name": "Bean paste jars breathe in Pixian yards",
+      "notice": "Smell salt, chili and fermentation where clay jars stand open between showers.",
+      "phenomena": [
+        "fermenting",
+        "hot sun"
+      ],
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Crape myrtles outlast the summer heat",
+      "notice": "Look for frilled pink flowers above smooth peeling trunks along the wide roads.",
+      "phenomena": [
+        "long bloom",
+        "warm rain"
+      ],
+      "flora": [
+        "crape myrtle"
+      ],
+      "energy": "build"
+    },
+    "38": {
+      "name": "Rice heads bend in the Chongzhou fields",
+      "notice": "Look across the western paddies for green turning yellow from the tips down.",
+      "phenomena": [
+        "ripening grain",
+        "distant thunder"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "tree sparrow"
+      ],
+      "energy": "wait"
+    },
+    "39": {
+      "name": "Fresh walnuts stain the sellers' hands",
+      "notice": "Peel the bitter skin from a wet white kernel and taste its sweetness.",
+      "phenomena": [
+        "walnut season",
+        "easing nights"
+      ],
+      "flora": [
+        "walnut"
+      ],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "Riverside tables fill after sundown",
+      "notice": "Notice how late the voices continue wherever moving water cools the air.",
+      "phenomena": [
+        "lingering heat",
+        "river breeze"
+      ],
+      "energy": "rest"
+    },
+    "41": {
+      "name": "Combines cross the rice between showers",
+      "notice": "Listen for engines hurrying through gold fields when clouds open for an afternoon.",
+      "phenomena": [
+        "rice harvest",
+        "broken cloud"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "cattle egret"
+      ],
+      "energy": "harvest"
+    },
+    "42": {
+      "name": "Cotton roses open white by morning",
+      "notice": "Look at one bloom at breakfast and again at dusk, when it blushes pink.",
+      "phenomena": [
+        "colour changing flowers",
+        "warm days"
+      ],
+      "flora": [
+        "cotton rose"
+      ],
+      "energy": "build"
+    },
+    "43": {
+      "name": "Crickets sing from damp courtyard corners",
+      "notice": "Listen beside stacked pots and old bricks for a steady silver thread of sound.",
+      "phenomena": [
+        "cricket song",
+        "softening air"
+      ],
+      "fauna": [
+        "cricket"
+      ],
+      "energy": "rest"
+    },
+    "44": {
+      "name": "Autumn rain settles over the basin",
+      "notice": "Notice a day without shadows, when fine rain hardly seems to fall.",
+      "phenomena": [
+        "persistent rain",
+        "even grey light"
+      ],
+      "energy": "wait"
+    },
+    "45": {
+      "name": "Osmanthus fills whole streets with sweetness",
+      "notice": "Stop where the scent is strongest and search the leaf joints for orange grains.",
+      "phenomena": [
+        "osmanthus bloom",
+        "moist air"
+      ],
+      "flora": [
+        "osmanthus"
+      ],
+      "energy": "build"
+    },
+    "46": {
+      "name": "Kiwifruit come down in Dujiangyan orchards",
+      "notice": "Look beneath leafy trellises for rows of brown furry fruit at head height.",
+      "phenomena": [
+        "kiwi harvest",
+        "mild cloud"
+      ],
+      "flora": [
+        "kiwifruit"
+      ],
+      "energy": "harvest"
+    },
+    "47": {
+      "name": "Goldenrain trees raise pink paper lanterns",
+      "notice": "Look high along avenues for clouds of rosy pods that seem like blossom.",
+      "phenomena": [
+        "colouring pods",
+        "cooler evenings"
+      ],
+      "flora": [
+        "goldenrain tree"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Thicker quilts come out of cupboards",
+      "notice": "Feel the first damp chill indoors and smell camphor on bedding stored since spring.",
+      "phenomena": [
+        "cool rain",
+        "shorter days"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Moss brightens on the brick walls",
+      "notice": "Look closely at rain darkened bricks and find several greens in one palm's width.",
+      "phenomena": [
+        "autumn drizzle",
+        "wet walls"
+      ],
+      "flora": [
+        "moss"
+      ],
+      "energy": "rest"
+    },
+    "50": {
+      "name": "Cotton roses blush through grey afternoons",
+      "notice": "Look for white, pink and crimson flowers sharing the same rounded shrub.",
+      "phenomena": [
+        "colour changing flowers",
+        "overcast"
+      ],
+      "flora": [
+        "cotton rose"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Persimmons hang on nearly bare branches",
+      "notice": "Look around farmyards for orange fruit left high, pecked open by birds.",
+      "phenomena": [
+        "ripe fruit",
+        "leaf fall"
+      ],
+      "flora": [
+        "persimmon"
+      ],
+      "fauna": [
+        "light vented bulbul"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Hotpot steam clouds the shop windows",
+      "notice": "Watch figures blur behind glass while chili and beef fat scent the street.",
+      "phenomena": [
+        "cool evenings",
+        "drifting steam"
+      ],
+      "energy": "rest"
+    },
+    "53": {
+      "name": "Chrysanthemums stand under a pale sky",
+      "notice": "Look into the centre of one large bloom where petals are still curled inward.",
+      "phenomena": [
+        "chrysanthemum bloom",
+        "weak sun"
+      ],
+      "flora": [
+        "chrysanthemum"
+      ],
+      "energy": "build"
+    },
+    "54": {
+      "name": "Wagtails return to the river stones",
+      "notice": "Look on exposed gravel for a small grey and yellow bird pumping its tail.",
+      "phenomena": [
+        "winter arrivals",
+        "lower water"
+      ],
+      "fauna": [
+        "grey wagtail"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Ginkgo crowns turn from the edges",
+      "notice": "Hold a leaf up and find green veins still running into a yellow rim.",
+      "phenomena": [
+        "colouring leaves",
+        "cool cloud"
+      ],
+      "flora": [
+        "ginkgo"
+      ],
+      "energy": "turn"
+    },
+    "56": {
+      "name": "Pea tips return to the noodle bowl",
+      "notice": "Taste the curled green tendrils and notice how sweet they are after summer greens.",
+      "phenomena": [
+        "winter vegetables",
+        "dry spells"
+      ],
+      "flora": [
+        "garden pea"
+      ],
+      "energy": "harvest"
+    },
+    "57": {
+      "name": "Ginkgo gold lights the grey streets",
+      "notice": "Look down any avenue where the trees seem brighter than the sky.",
+      "phenomena": [
+        "peak leaf colour",
+        "first sharp chill"
+      ],
+      "flora": [
+        "ginkgo"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Yellow leaves bury the park tea tables",
+      "notice": "Listen to ginkgo leaves landing on cups, chairs and playing cards.",
+      "phenomena": [
+        "leaf fall",
+        "still air"
+      ],
+      "flora": [
+        "ginkgo"
+      ],
+      "energy": "rest"
+    },
+    "59": {
+      "name": "Morning fog erases the third ring road",
+      "notice": "Notice sounds arriving before cars do, and lamps shrinking into small blurred discs.",
+      "phenomena": [
+        "radiation fog",
+        "cold dawns"
+      ],
+      "energy": "wait"
+    },
+    "60": {
+      "name": "Gulls arrive on Xinglong Lake",
+      "notice": "Look over the southern lake for pale birds tilting above dark rafts of ducks.",
+      "phenomena": [
+        "winter waterbirds",
+        "cool breeze"
+      ],
+      "fauna": [
+        "black headed gull"
+      ],
+      "energy": "turn"
+    },
+    "61": {
+      "name": "Wax yellow buds bead the wintersweet",
+      "notice": "Look along grey leafless stems for tight round buds with a dull shine.",
+      "phenomena": [
+        "swelling buds",
+        "grey chill"
+      ],
+      "flora": [
+        "wintersweet"
+      ],
+      "energy": "wait"
+    },
+    "62": {
+      "name": "Sausages redden the apartment balconies",
+      "notice": "Look up for strings of chili dark links drying above the winter lanes.",
+      "phenomena": [
+        "curing weather",
+        "cold air"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Pale sun empties the offices at noon",
+      "notice": "Watch faces lift toward a white disc after days of unbroken cloud.",
+      "phenomena": [
+        "brief sunshine",
+        "cold shade"
+      ],
+      "energy": "rest"
+    },
+    "64": {
+      "name": "Wintersweet branches ride home on scooters",
+      "notice": "Smell honey and spice trailing behind bundles of bare yellow flowered twigs.",
+      "phenomena": [
+        "cut blossom",
+        "damp cold"
+      ],
+      "flora": [
+        "wintersweet"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "Baby mustard swells in the garden beds",
+      "notice": "Look for thick stems studded with pale green buds like a small clenched fist.",
+      "phenomena": [
+        "winter crops",
+        "cool wet soil"
+      ],
+      "flora": [
+        "baby mustard"
+      ],
+      "energy": "build"
+    },
+    "66": {
+      "name": "Smoked pork scents the farm kitchens",
+      "notice": "Smell cypress smoke in village yards where dark slabs hang above low fires.",
+      "phenomena": [
+        "cypress smoke",
+        "raw air"
+      ],
+      "flora": [
+        "cypress"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Fog holds the airport in white silence",
+      "notice": "Listen for the missing sound of engines on the thickest still mornings.",
+      "phenomena": [
+        "dense fog",
+        "windless cold"
+      ],
+      "energy": "wait"
+    },
+    "68": {
+      "name": "Purple rape stems sweeten after cold nights",
+      "notice": "Look for dark red shoots topped with yellow buds, bunched wet at market.",
+      "phenomena": [
+        "sweet greens",
+        "occasional frost"
+      ],
+      "flora": [
+        "purple rapeseed greens"
+      ],
+      "energy": "harvest"
+    },
+    "69": {
+      "name": "Laughingthrushes squabble under the hedges",
+      "notice": "Listen for harsh excited chatter, then look for brown birds with pale eyebrows.",
+      "phenomena": [
+        "noisy flocks",
+        "dry cold"
+      ],
+      "fauna": [
+        "white browed laughingthrush"
+      ],
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Snow rumours keep faces at windows",
+      "notice": "Look for a few wet flakes among the rain, usually gone on touching ground.",
+      "phenomena": [
+        "sleet",
+        "rare snow"
+      ],
+      "energy": "wait"
+    },
+    "71": {
+      "name": "Frost edges the suburban vegetable rows",
+      "notice": "At first light, look for white rims on cabbage leaves beyond the city.",
+      "phenomena": [
+        "ground frost",
+        "coldest dawns"
+      ],
+      "flora": [
+        "cabbage"
+      ],
+      "energy": "rest"
+    },
+    "72": {
+      "name": "Plum buds break beneath low cloud",
+      "notice": "Search bare red plum twigs for the one flower that has not waited.",
+      "phenomena": [
+        "first blossom",
+        "faint thaw"
+      ],
+      "flora": [
+        "red plum"
+      ],
+      "energy": "turn"
+    }
+  }
+}

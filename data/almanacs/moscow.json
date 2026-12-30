@@ -1,0 +1,913 @@
+{
+  "id": "moscow",
+  "name": "Moscow",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:41:30.659Z",
+  "seasons": {
+    "1": {
+      "name": "Great tits test two notes",
+      "notice": "On a bright morning, listen for a clear seesaw whistle from bare lime trees.",
+      "phenomena": [
+        "brighter mornings",
+        "deep cold",
+        "birdsong"
+      ],
+      "flora": [
+        "lime"
+      ],
+      "fauna": [
+        "great tit"
+      ],
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Snowbanks stand waist high in courtyards",
+      "notice": "Look at the cut side of a cleared drift and count its grey and white layers.",
+      "phenomena": [
+        "deep snow",
+        "hard frost"
+      ],
+      "fauna": [
+        "hooded crow"
+      ],
+      "energy": "rest"
+    },
+    "3": {
+      "name": "Ski tracks polish the park woods",
+      "notice": "In Izmailovo or Bitsa, listen to how loudly cold snow squeaks underfoot.",
+      "phenomena": [
+        "squeaking snow",
+        "frosty air"
+      ],
+      "flora": [
+        "pine",
+        "spruce"
+      ],
+      "energy": "rest"
+    },
+    "4": {
+      "name": "Woodpeckers drum on dead limbs",
+      "notice": "Stand still under old birches and listen for a short, hard roll repeating.",
+      "phenomena": [
+        "drumming",
+        "crusted snow"
+      ],
+      "flora": [
+        "birch"
+      ],
+      "fauna": [
+        "great spotted woodpecker"
+      ],
+      "energy": "build"
+    },
+    "5": {
+      "name": "Icicles lengthen under sunny eaves",
+      "notice": "Watch the south side of old roofs drip at noon and freeze again by dusk.",
+      "phenomena": [
+        "icicles",
+        "noon drip",
+        "night frost"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Wells melt around the tree trunks",
+      "notice": "Look for round hollows in the snow where dark bark has caught the sun.",
+      "phenomena": [
+        "sun warmth",
+        "sinking snow"
+      ],
+      "flora": [
+        "lime",
+        "maple"
+      ],
+      "energy": "turn"
+    },
+    "7": {
+      "name": "Magpies carry twigs to tall crowns",
+      "notice": "Watch for long tailed birds hauling sticks to domed nests in bare trees.",
+      "phenomena": [
+        "nest building",
+        "morning frost"
+      ],
+      "fauna": [
+        "magpie"
+      ],
+      "energy": "build"
+    },
+    "8": {
+      "name": "Rooks return to the thawing lawns",
+      "notice": "Look for bare grey bills among the crows on the first patches of open ground.",
+      "phenomena": [
+        "thaw patches",
+        "returning birds"
+      ],
+      "fauna": [
+        "rook",
+        "hooded crow"
+      ],
+      "energy": "turn"
+    },
+    "9": {
+      "name": "Meltwater freezes smooth each night",
+      "notice": "Step carefully at sunrise, when yesterday's puddles are clear panes of ice.",
+      "phenomena": [
+        "night frost",
+        "refrozen puddles"
+      ],
+      "energy": "wait"
+    },
+    "10": {
+      "name": "Willow buds split into silver fur",
+      "notice": "Look along damp banks for soft grey catkins pushing off their brown caps.",
+      "phenomena": [
+        "equal day and night",
+        "swelling buds"
+      ],
+      "flora": [
+        "goat willow"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Birch sap rises beneath the bark",
+      "notice": "Check fresh cuts and broken twigs on birches for slow, clear drops.",
+      "phenomena": [
+        "rising sap",
+        "melting drifts"
+      ],
+      "flora": [
+        "birch"
+      ],
+      "energy": "build"
+    },
+    "12": {
+      "name": "Coltsfoot opens on bare clay slopes",
+      "notice": "Look for small yellow suns on leafless stalks along warm embankments.",
+      "phenomena": [
+        "sudden warmth",
+        "bare earth"
+      ],
+      "flora": [
+        "coltsfoot"
+      ],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Wet snow catches the wagtails",
+      "notice": "Watch slim grey and white birds bob their tails along slushy paths.",
+      "phenomena": [
+        "wet snow",
+        "cold return"
+      ],
+      "fauna": [
+        "white wagtail",
+        "starling"
+      ],
+      "energy": "wait"
+    },
+    "14": {
+      "name": "Pond ice darkens and lets go",
+      "notice": "Look for a ring of open water around the grey sheet on park ponds.",
+      "phenomena": [
+        "breaking ice",
+        "cold rain"
+      ],
+      "flora": [
+        "alder"
+      ],
+      "fauna": [
+        "mallard"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "Blue squill floods the park lawns",
+      "notice": "Look under leafless trees for sheets of nodding, vivid blue flowers.",
+      "phenomena": [
+        "first warm days",
+        "blue flowers"
+      ],
+      "flora": [
+        "Siberian squill",
+        "hazel"
+      ],
+      "fauna": [
+        "brimstone butterfly"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Frogs rumble in the flooded hollows",
+      "notice": "Near quiet woodland pools, listen for a low, soft purring from the water.",
+      "phenomena": [
+        "frog chorus",
+        "fresh pools"
+      ],
+      "flora": [
+        "lungwort"
+      ],
+      "fauna": [
+        "common frog"
+      ],
+      "energy": "build"
+    },
+    "17": {
+      "name": "Birch leaves open small and sticky",
+      "notice": "Look up at crowns turned to green smoke, and smell the resin after rain.",
+      "phenomena": [
+        "green haze",
+        "cold showers",
+        "pollen"
+      ],
+      "flora": [
+        "birch"
+      ],
+      "energy": "turn"
+    },
+    "18": {
+      "name": "Wood anemones whiten the oak groves",
+      "notice": "Look for white stars on the forest floor while the canopy still lets light through.",
+      "phenomena": [
+        "spring light",
+        "woodland flowers"
+      ],
+      "flora": [
+        "wood anemone",
+        "corydalis"
+      ],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Bird cherry blooms into the cold",
+      "notice": "Follow a heavy almond sweetness to white tassels, and keep your coat on.",
+      "phenomena": [
+        "cold snap",
+        "heavy scent"
+      ],
+      "flora": [
+        "bird cherry"
+      ],
+      "energy": "wait"
+    },
+    "20": {
+      "name": "Nightingales sing through chilly dusk",
+      "notice": "After dark by river thickets, listen for loud whistles, clicks and rattles.",
+      "phenomena": [
+        "night song",
+        "cool evenings"
+      ],
+      "flora": [
+        "willow"
+      ],
+      "fauna": [
+        "thrush nightingale"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Swifts scream above the rooftops",
+      "notice": "Look up in the evening for dark sickles racing between apartment blocks.",
+      "phenomena": [
+        "sudden heat",
+        "apple blossom"
+      ],
+      "flora": [
+        "apple",
+        "dandelion"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "turn"
+    },
+    "22": {
+      "name": "Lilac leans over the courtyard fences",
+      "notice": "Bring your face to a purple cluster and look for a lucky five petalled floret.",
+      "phenomena": [
+        "lilac scent",
+        "warm evenings"
+      ],
+      "flora": [
+        "lilac",
+        "horse chestnut"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Dandelion clocks drift across the lawns",
+      "notice": "Watch yellow lawns turn grey and lift away with the first gust.",
+      "phenomena": [
+        "drifting seed",
+        "mild days"
+      ],
+      "flora": [
+        "dandelion",
+        "lily of the valley"
+      ],
+      "energy": "turn"
+    },
+    "24": {
+      "name": "Ducklings cross the ponds in strings",
+      "notice": "Look for rust coloured shelducks escorting pale chicks beside the mallard broods.",
+      "phenomena": [
+        "new broods",
+        "long evenings"
+      ],
+      "fauna": [
+        "mallard",
+        "ruddy shelduck"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Poplar fluff gathers along the kerbs",
+      "notice": "Watch white down roll into soft drifts in courtyards and metro entrances.",
+      "phenomena": [
+        "floating down",
+        "warm wind"
+      ],
+      "flora": [
+        "poplar"
+      ],
+      "energy": "turn"
+    },
+    "26": {
+      "name": "Thunder settles the poplar down",
+      "notice": "After the storm, smell wet asphalt and see the white fluff matted at the drains.",
+      "phenomena": [
+        "thunderstorms",
+        "washed air"
+      ],
+      "flora": [
+        "poplar"
+      ],
+      "energy": "turn"
+    },
+    "27": {
+      "name": "Mock orange scents the damp yards",
+      "notice": "Follow a sweet, fruity smell to white blossoms glowing beside the entrances.",
+      "phenomena": [
+        "frequent rain",
+        "white blossom"
+      ],
+      "flora": [
+        "mock orange"
+      ],
+      "energy": "rest"
+    },
+    "28": {
+      "name": "Twilight barely leaves the northern sky",
+      "notice": "Near midnight, look north for a pale band that never quite goes dark.",
+      "phenomena": [
+        "longest days",
+        "pale nights"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Wild strawberries redden on sunny edges",
+      "notice": "Kneel at a woodland edge and look under three part leaves for tiny fruit.",
+      "phenomena": [
+        "ripening berries",
+        "warm grass"
+      ],
+      "flora": [
+        "wild strawberry",
+        "oxeye daisy"
+      ],
+      "energy": "harvest"
+    },
+    "30": {
+      "name": "Meadows hum above the Moskva",
+      "notice": "On the slopes at Kolomenskoye, listen for bees working clover and knapweed.",
+      "phenomena": [
+        "insect hum",
+        "meadow flowers"
+      ],
+      "flora": [
+        "red clover",
+        "knapweed"
+      ],
+      "fauna": [
+        "bumblebee"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Lindens blossom along the boulevards",
+      "notice": "Breathe in on the Boulevard Ring and find pale flowers hanging full of bees.",
+      "phenomena": [
+        "honey scent",
+        "summer heat"
+      ],
+      "flora": [
+        "small leaved lime"
+      ],
+      "fauna": [
+        "honey bee"
+      ],
+      "energy": "build"
+    },
+    "32": {
+      "name": "Warm rain brings the chanterelles",
+      "notice": "Look for apricot coloured mushrooms at market stalls and in mossy birch woods.",
+      "phenomena": [
+        "warm rain",
+        "mushrooms"
+      ],
+      "flora": [
+        "birch",
+        "spruce"
+      ],
+      "energy": "harvest"
+    },
+    "33": {
+      "name": "Fireweed lights the railway verges",
+      "notice": "From a suburban train window, watch tall magenta spikes run beside the track.",
+      "phenomena": [
+        "roadside bloom",
+        "warm showers"
+      ],
+      "flora": [
+        "fireweed"
+      ],
+      "energy": "build"
+    },
+    "34": {
+      "name": "Currants and cucumbers crowd the markets",
+      "notice": "Smell dill, black currant leaves and earth on baskets brought from dacha plots.",
+      "phenomena": [
+        "garden harvest",
+        "mild heat"
+      ],
+      "flora": [
+        "black currant",
+        "dill",
+        "cucumber"
+      ],
+      "energy": "harvest"
+    },
+    "35": {
+      "name": "Grasshoppers rasp in the tall grass",
+      "notice": "Stop beside an unmown meadow at noon and listen to the grass itself.",
+      "phenomena": [
+        "insect song",
+        "humid air"
+      ],
+      "flora": [
+        "tansy"
+      ],
+      "fauna": [
+        "grasshopper"
+      ],
+      "energy": "rest"
+    },
+    "36": {
+      "name": "Puddles hold the last linden petals",
+      "notice": "After a warm shower, notice how quickly mushrooms push through park leaf litter.",
+      "phenomena": [
+        "summer showers",
+        "damp soil"
+      ],
+      "flora": [
+        "lime"
+      ],
+      "energy": "rest"
+    },
+    "37": {
+      "name": "Swifts vanish from the evening air",
+      "notice": "Look up at dusk and notice the quiet where the screaming flocks were.",
+      "phenomena": [
+        "empty sky",
+        "cooler nights"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "turn"
+    },
+    "38": {
+      "name": "Rowan berries turn orange by the doors",
+      "notice": "Look for heavy clusters colouring among feathery leaves in almost every courtyard.",
+      "phenomena": [
+        "ripening berries",
+        "clear nights"
+      ],
+      "flora": [
+        "rowan"
+      ],
+      "energy": "turn"
+    },
+    "39": {
+      "name": "Apples thud onto wet orchard grass",
+      "notice": "In the old orchards at Kolomenskoye, listen for falling fruit and smell its sweetness.",
+      "phenomena": [
+        "falling fruit",
+        "cool rain"
+      ],
+      "flora": [
+        "apple"
+      ],
+      "fauna": [
+        "wasp"
+      ],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "First gold strands show in birches",
+      "notice": "Look for a single yellow lock hanging in an otherwise green crown.",
+      "phenomena": [
+        "yellowing leaves",
+        "cool mornings"
+      ],
+      "flora": [
+        "birch"
+      ],
+      "energy": "turn"
+    },
+    "41": {
+      "name": "Striped watermelons fill the street stalls",
+      "notice": "Knock on a melon from the south and listen for a deep, ringing note.",
+      "phenomena": [
+        "dry warmth",
+        "late summer light"
+      ],
+      "flora": [
+        "watermelon"
+      ],
+      "energy": "harvest"
+    },
+    "42": {
+      "name": "Starlings swarm over the open lawns",
+      "notice": "Watch noisy, speckled flocks drop, probe the turf and lift off together.",
+      "phenomena": [
+        "gathering flocks",
+        "soft sun"
+      ],
+      "fauna": [
+        "starling"
+      ],
+      "energy": "turn"
+    },
+    "43": {
+      "name": "Gossamer drifts through warm afternoons",
+      "notice": "Against low sun, look for single spider threads sailing over the grass.",
+      "phenomena": [
+        "floating silk",
+        "dry air",
+        "cool nights"
+      ],
+      "fauna": [
+        "spider"
+      ],
+      "energy": "rest"
+    },
+    "44": {
+      "name": "Honey fungus crowds the old stumps",
+      "notice": "In a birch wood, look for tight clusters of brown caps on dead timber.",
+      "phenomena": [
+        "clear days",
+        "woodland mushrooms"
+      ],
+      "flora": [
+        "birch"
+      ],
+      "fauna": [
+        "red squirrel"
+      ],
+      "energy": "harvest"
+    },
+    "45": {
+      "name": "Maples catch colour from the top",
+      "notice": "Look for the first yellow and scarlet crowns, brightest where the sun reaches.",
+      "phenomena": [
+        "turning leaves",
+        "mild noon"
+      ],
+      "flora": [
+        "Norway maple"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Cranes call high above the suburbs",
+      "notice": "Listen for a rolling, trumpeting sound and search the sky for a long wedge.",
+      "phenomena": [
+        "southbound flocks",
+        "cool wind"
+      ],
+      "fauna": [
+        "common crane"
+      ],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Gold crowns stand along the river",
+      "notice": "From Sparrow Hills, look down on yellow birch, lime and maple before the wind comes.",
+      "phenomena": [
+        "golden light",
+        "peak colour"
+      ],
+      "flora": [
+        "birch",
+        "lime",
+        "Norway maple"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Rain brings the maple leaves down",
+      "notice": "Notice the smell of wet leaves, sharp and tea like, along the park paths.",
+      "phenomena": [
+        "leaf fall",
+        "steady rain"
+      ],
+      "flora": [
+        "Norway maple"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Jays bury acorns under wet leaves",
+      "notice": "Under the old oaks, listen for harsh screeches and watch for a blue wing patch.",
+      "phenomena": [
+        "falling acorns",
+        "damp earth"
+      ],
+      "flora": [
+        "oak"
+      ],
+      "fauna": [
+        "jay"
+      ],
+      "energy": "harvest"
+    },
+    "50": {
+      "name": "Sleet finds the last green lilacs",
+      "notice": "Look for lilac leaves still green and glossy while every other shrub is bare.",
+      "phenomena": [
+        "sleet",
+        "cold rain"
+      ],
+      "flora": [
+        "lilac"
+      ],
+      "energy": "wait"
+    },
+    "51": {
+      "name": "Larches drop their golden needles",
+      "notice": "Look for a soft yellow ring on the ground beneath each fading larch.",
+      "phenomena": [
+        "clear cold",
+        "falling needles"
+      ],
+      "flora": [
+        "larch"
+      ],
+      "energy": "turn"
+    },
+    "52": {
+      "name": "Shelducks gather on the zoo ponds",
+      "notice": "Listen for a nasal honking over the centre as rust coloured flocks come in.",
+      "phenomena": [
+        "gathering waterfowl",
+        "early dusk"
+      ],
+      "fauna": [
+        "ruddy shelduck",
+        "mallard"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Bare lindens show old nests",
+      "notice": "Look up through black branches for the nests that summer leaves kept secret.",
+      "phenomena": [
+        "bare branches",
+        "grey light"
+      ],
+      "flora": [
+        "lime"
+      ],
+      "fauna": [
+        "fieldfare"
+      ],
+      "energy": "wait"
+    },
+    "54": {
+      "name": "First snow melts on dark pavements",
+      "notice": "Watch large wet flakes land on the asphalt and disappear at once.",
+      "phenomena": [
+        "first snow",
+        "slush"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Low cloud swallows the tower tops",
+      "notice": "Look for the tall towers cut off halfway, their lights glowing inside the grey.",
+      "phenomena": [
+        "low cloud",
+        "mist",
+        "short days"
+      ],
+      "energy": "wait"
+    },
+    "56": {
+      "name": "Puddles skin over before dawn",
+      "notice": "Tap a thin white pane with your shoe and hear the hollow crack.",
+      "phenomena": [
+        "thin ice",
+        "night frost"
+      ],
+      "energy": "turn"
+    },
+    "57": {
+      "name": "Bullfinches whistle from the ash trees",
+      "notice": "Listen for a soft, sad note, then look for red breasts among hanging seeds.",
+      "phenomena": [
+        "winter birds",
+        "dull light"
+      ],
+      "flora": [
+        "ash"
+      ],
+      "fauna": [
+        "bullfinch"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Snow begins to hold the ground",
+      "notice": "Look for the first morning when lawns stay white past noon.",
+      "phenomena": [
+        "settling snow",
+        "light frost"
+      ],
+      "energy": "turn"
+    },
+    "59": {
+      "name": "Ice closes the park ponds",
+      "notice": "Notice mallards crowding into the last dark patch of open water.",
+      "phenomena": [
+        "new ice",
+        "early dusk"
+      ],
+      "fauna": [
+        "mallard"
+      ],
+      "energy": "wait"
+    },
+    "60": {
+      "name": "Siskins hang in the alder cones",
+      "notice": "Listen for thin twittering overhead and watch seed scales fall onto the snow.",
+      "phenomena": [
+        "cold calm",
+        "falling seed"
+      ],
+      "flora": [
+        "alder"
+      ],
+      "fauna": [
+        "siskin"
+      ],
+      "energy": "rest"
+    },
+    "61": {
+      "name": "Street lamps light by midafternoon",
+      "notice": "Watch falling snow turn gold in the lamplight before the working day ends.",
+      "phenomena": [
+        "early dark",
+        "falling snow"
+      ],
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Fresh snow hushes the ring roads",
+      "notice": "After a heavy fall, step outside and notice how far away the traffic sounds.",
+      "phenomena": [
+        "heavy snowfall",
+        "muffled sound"
+      ],
+      "energy": "rest"
+    },
+    "63": {
+      "name": "The sun clears only the rooftops",
+      "notice": "At noon, notice your long blue shadow and light that never reaches the yard.",
+      "phenomena": [
+        "shortest days",
+        "low sun"
+      ],
+      "energy": "wait"
+    },
+    "64": {
+      "name": "Fir branches scent the underpasses",
+      "notice": "Smell cut fir and spruce where trees are sold, sharp in the cold air.",
+      "phenomena": [
+        "resin scent",
+        "snowfall"
+      ],
+      "flora": [
+        "fir",
+        "spruce"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Mandarin peel brightens the dark kitchens",
+      "notice": "Peel one by the window and notice how its oil fills a warm room.",
+      "phenomena": [
+        "citrus scent",
+        "soft snow"
+      ],
+      "flora": [
+        "mandarin"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Deep frost makes the snow sing",
+      "notice": "Listen as each step rings higher and drier the colder it becomes.",
+      "phenomena": [
+        "hard frost",
+        "ringing steps"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Hoarfrost thickens every birch twig",
+      "notice": "Look for white needles on the branches, and watch them fall in sunlight.",
+      "phenomena": [
+        "hoarfrost",
+        "still air"
+      ],
+      "flora": [
+        "birch"
+      ],
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Titmice crowd the courtyard feeders",
+      "notice": "Listen for wings and small scolding calls where someone has hung seed or fat.",
+      "phenomena": [
+        "heavy snow",
+        "feeding flocks"
+      ],
+      "fauna": [
+        "great tit",
+        "blue tit"
+      ],
+      "energy": "wait"
+    },
+    "69": {
+      "name": "Waxwings strip the frozen rowans",
+      "notice": "Listen for a silvery trill and look for crested birds above red stained snow.",
+      "phenomena": [
+        "bird flocks",
+        "red berries"
+      ],
+      "flora": [
+        "rowan"
+      ],
+      "fauna": [
+        "waxwing"
+      ],
+      "energy": "harvest"
+    },
+    "70": {
+      "name": "Smoke columns rise straight at dawn",
+      "notice": "Watch steam from the power stations climb pink and upright in windless cold.",
+      "phenomena": [
+        "still cold",
+        "pink sunrise"
+      ],
+      "energy": "rest"
+    },
+    "71": {
+      "name": "Skates hiss over flooded courtyards",
+      "notice": "Follow the scrape of blades to a neighbourhood rink lit in the early dark.",
+      "phenomena": [
+        "rink ice",
+        "long evenings"
+      ],
+      "energy": "rest"
+    },
+    "72": {
+      "name": "Afternoon light lingers past five",
+      "notice": "Leave at five and notice blue daylight where there was darkness a month ago.",
+      "phenomena": [
+        "lengthening days",
+        "firm snow"
+      ],
+      "energy": "turn"
+    }
+  }
+}

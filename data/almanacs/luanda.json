@@ -1,0 +1,786 @@
+{
+  "id": "luanda",
+  "name": "Luanda",
+  "hemisphere": "equatorial",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:15.879Z",
+  "seasons": {
+    "1": {
+      "name": "Bay water turns bath warm",
+      "notice": "Wade in at the Ilha and notice that the sea no longer makes you catch your breath.",
+      "phenomena": [
+        "warm sea",
+        "humid heat"
+      ],
+      "energy": "rest"
+    },
+    "2": {
+      "name": "Gajajas drop yellow on the sand",
+      "notice": "Suck the sour orange flesh from a fallen hog plum and find how large the stone is.",
+      "phenomena": [
+        "falling fruit",
+        "sticky air"
+      ],
+      "flora": [
+        "hog plum"
+      ],
+      "energy": "harvest"
+    },
+    "3": {
+      "name": "Clouds mass inland beyond Viana",
+      "notice": "Look east after lunch at white towers rising, and see whether they ever reach the coast.",
+      "phenomena": [
+        "inland cloud",
+        "close heat"
+      ],
+      "energy": "wait"
+    },
+    "4": {
+      "name": "Short showers wet the red earth",
+      "notice": "Smell the ground straight after rain, before the sun has pulled the damp out again.",
+      "phenomena": [
+        "brief showers",
+        "wet earth scent"
+      ],
+      "energy": "turn"
+    },
+    "5": {
+      "name": "Midday sun leaves the baobabs shadeless",
+      "notice": "Check at noon how the shadow of a trunk gathers into a dark ring at its base.",
+      "phenomena": [
+        "vertical sun",
+        "small shadows"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "energy": "wait"
+    },
+    "6": {
+      "name": "Soursops soften on the fruit stalls",
+      "notice": "Press a spiny green soursop and smell for sweetness close to the stem.",
+      "phenomena": [
+        "ripe fruit",
+        "heavy heat"
+      ],
+      "flora": [
+        "soursop"
+      ],
+      "energy": "harvest"
+    },
+    "7": {
+      "name": "Evening lightning edges the eastern sky",
+      "notice": "Face away from the sea after dark and watch distant clouds light up from within.",
+      "phenomena": [
+        "distant lightning",
+        "hot nights"
+      ],
+      "energy": "wait"
+    },
+    "8": {
+      "name": "Sun drops red beyond the Ilha",
+      "notice": "Watch the last edge go under the horizon and feel how little the air cools.",
+      "phenomena": [
+        "ocean sunset",
+        "still heat"
+      ],
+      "energy": "rest"
+    },
+    "9": {
+      "name": "Rains finally lean on the city",
+      "notice": "Listen for the wind stopping, then for the first drops striking zinc across the musseques.",
+      "phenomena": [
+        "heavy showers",
+        "grey sky"
+      ],
+      "energy": "turn"
+    },
+    "10": {
+      "name": "Baobabs hold full green crowns",
+      "notice": "Stand under the broad leaves and see how completely they hide the swollen branches.",
+      "phenomena": [
+        "full foliage",
+        "warm rain"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "energy": "build"
+    },
+    "11": {
+      "name": "Red mud slides from the barrancos",
+      "notice": "Look at the bare city slopes after rain for fresh gullies and fans of orange soil.",
+      "phenomena": [
+        "runoff",
+        "sliding earth"
+      ],
+      "energy": "wait"
+    },
+    "12": {
+      "name": "Drains fill faster than they empty",
+      "notice": "Notice which crossings become ponds within minutes, and how long they take to drain.",
+      "phenomena": [
+        "heavy rain",
+        "flooded streets"
+      ],
+      "energy": "wait"
+    },
+    "13": {
+      "name": "Grass greens the vacant lots",
+      "notice": "Look at ground that was bare in January, now soft with blades and creeping vines.",
+      "phenomena": [
+        "quick growth",
+        "wet soil"
+      ],
+      "flora": [
+        "wild grass"
+      ],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Bay water browns after storms",
+      "notice": "From the Marginal, trace the muddy plume spreading out from the drains into the blue.",
+      "phenomena": [
+        "muddy runoff",
+        "grey bay"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "Frogs find voice in the lagoons",
+      "notice": "Listen near standing water at night, for these weeks are the loudest of their year.",
+      "phenomena": [
+        "night chorus",
+        "rain pools"
+      ],
+      "fauna": [
+        "frog"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Thunder breaks above the old fortress",
+      "notice": "Count the seconds after each flash, and watch the harbour cranes turn white with light.",
+      "phenomena": [
+        "thunderstorms",
+        "dark afternoons"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Butterflies follow the roadside flowers",
+      "notice": "Look along the green verges on a sunny morning for small yellow and white wings.",
+      "phenomena": [
+        "late growth",
+        "sun after rain"
+      ],
+      "fauna": [
+        "butterfly"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Swallows gather to leave the coast",
+      "notice": "Look along the wires early for restless rows of birds that will soon be gone.",
+      "phenomena": [
+        "departing migrants",
+        "thinning cloud"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "19": {
+      "name": "Rain clouds pull back from the coast",
+      "notice": "Notice several clear evenings in a row and the first dust behind passing trucks.",
+      "phenomena": [
+        "clearing sky",
+        "drying roads"
+      ],
+      "energy": "turn"
+    },
+    "20": {
+      "name": "Fresh maize comes in from the fields",
+      "notice": "Look for sacks of green ears at the market, still cool and damp inside their husks.",
+      "phenomena": [
+        "grain harvest",
+        "dry days"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "harvest"
+    },
+    "21": {
+      "name": "Grasses yellow along the Catete road",
+      "notice": "See the green fade from the tips downward, with seed heads turning pale first.",
+      "phenomena": [
+        "drying grass",
+        "clear light"
+      ],
+      "flora": [
+        "wild grass"
+      ],
+      "energy": "turn"
+    },
+    "22": {
+      "name": "Evenings ask for a light shirt",
+      "notice": "Sit outside after eight and feel the first breeze in months that is truly cool.",
+      "phenomena": [
+        "cooler evenings",
+        "sea breeze"
+      ],
+      "energy": "turn"
+    },
+    "23": {
+      "name": "Baobabs let their leaves go",
+      "notice": "Look for leathery five fingered leaves lying whole and brown around the trunk.",
+      "phenomena": [
+        "leaf fall",
+        "dry ground"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "energy": "turn"
+    },
+    "24": {
+      "name": "Cacimbo greys the morning sky",
+      "notice": "Look up at breakfast for a flat lid of cloud that brings neither rain nor shadow.",
+      "phenomena": [
+        "low cloud",
+        "cool season"
+      ],
+      "energy": "turn"
+    },
+    "25": {
+      "name": "Mist wets windscreens before sunrise",
+      "notice": "Wipe the glass of a parked car and find water, though no rain has fallen.",
+      "phenomena": [
+        "morning mist",
+        "heavy dew"
+      ],
+      "energy": "wait"
+    },
+    "26": {
+      "name": "Mucua pods dangle from bare branches",
+      "notice": "Look for velvety pods hanging on long stems, with chalky white pulp inside.",
+      "phenomena": [
+        "hanging pods",
+        "leafless trees"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "energy": "harvest"
+    },
+    "27": {
+      "name": "Sea turns green and cold",
+      "notice": "Dip a hand off the Ilha and compare it with March; deeper water is rising.",
+      "phenomena": [
+        "cooling sea",
+        "green water"
+      ],
+      "energy": "turn"
+    },
+    "28": {
+      "name": "Midday shadows stretch toward the south",
+      "notice": "If the cloud thins at noon, find which side of the wall is shaded now.",
+      "phenomena": [
+        "low sun",
+        "thin cloud"
+      ],
+      "energy": "wait"
+    },
+    "29": {
+      "name": "Swell thuds against the Ilha sand",
+      "notice": "Listen at night for the calema, long heavy waves sent up from far southern storms.",
+      "phenomena": [
+        "heavy swell",
+        "ocean noise"
+      ],
+      "energy": "wait"
+    },
+    "30": {
+      "name": "Mackerel shines at the fish landings",
+      "notice": "Look for stiff silver bodies and clear eyes on the trays when the boats come in.",
+      "phenomena": [
+        "cold water fish",
+        "grey dawn"
+      ],
+      "fauna": [
+        "horse mackerel",
+        "sardinella"
+      ],
+      "energy": "harvest"
+    },
+    "31": {
+      "name": "Jackets fill the morning candongueiros",
+      "notice": "Count the hoods and wool caps at the stop, on mornings that others might call mild.",
+      "phenomena": [
+        "cool dawns",
+        "dull light"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Mango trees flower beneath grey skies",
+      "notice": "Look for reddish sprays standing above dark leaves, and small flies circling them.",
+      "phenomena": [
+        "tree blossom",
+        "cool air"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "fauna": [
+        "hoverfly"
+      ],
+      "energy": "build"
+    },
+    "33": {
+      "name": "Fishing boats leave into white mist",
+      "notice": "From the shore, hear engines fade before the shapes of the boats do.",
+      "phenomena": [
+        "sea mist",
+        "quiet water"
+      ],
+      "energy": "wait"
+    },
+    "34": {
+      "name": "Humpbacks blow beyond the breakers",
+      "notice": "Scan the open sea from a high point for a white puff that hangs, then drifts.",
+      "phenomena": [
+        "whale migration",
+        "cold sea"
+      ],
+      "fauna": [
+        "humpback whale"
+      ],
+      "energy": "turn"
+    },
+    "35": {
+      "name": "Tomatoes redden in the valley plots",
+      "notice": "Look for crates from the Bengo and Kwanza gardens, firm fruit grown in the cool months.",
+      "phenomena": [
+        "irrigated harvest",
+        "mild days"
+      ],
+      "flora": [
+        "tomato"
+      ],
+      "energy": "harvest"
+    },
+    "36": {
+      "name": "Bare baobabs stand against pale cloud",
+      "notice": "Trace the thick grey limbs on the road south and see how they resemble roots.",
+      "phenomena": [
+        "bare crowns",
+        "coolest days"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "energy": "rest"
+    },
+    "37": {
+      "name": "Drizzle settles without a sound",
+      "notice": "Hold out your sleeve in the early morning and look for beads finer than rain.",
+      "phenomena": [
+        "cacimbo drizzle",
+        "damp walls"
+      ],
+      "energy": "wait"
+    },
+    "38": {
+      "name": "Dust coats the leaves nobody waters",
+      "notice": "Compare a street tree with one in a watered garden, and guess the last rainfall.",
+      "phenomena": [
+        "dry months",
+        "dull leaves"
+      ],
+      "energy": "wait"
+    },
+    "39": {
+      "name": "Terns dive behind the returning canoes",
+      "notice": "Look for white birds folding their wings and dropping where nets are being cleaned.",
+      "phenomena": [
+        "feeding birds",
+        "fish scraps"
+      ],
+      "fauna": [
+        "tern"
+      ],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "Sun breaks through by early afternoon",
+      "notice": "Note the hour the cloud parts today, then see whether tomorrow it comes sooner.",
+      "phenomena": [
+        "thinning cloud",
+        "brief sun"
+      ],
+      "energy": "turn"
+    },
+    "41": {
+      "name": "Candelabra trees hold the dry slopes",
+      "notice": "Look on the Kwanza road for branching green columns, upright among grey thorn and grass.",
+      "phenomena": [
+        "dry scrub",
+        "soft light"
+      ],
+      "flora": [
+        "candelabra euphorbia"
+      ],
+      "energy": "wait"
+    },
+    "42": {
+      "name": "Waders return to the Mussulo flats",
+      "notice": "Watch at low tide for small brown birds running and probing, newly back from the north.",
+      "phenomena": [
+        "migrants arriving",
+        "open mud"
+      ],
+      "fauna": [
+        "sandpiper",
+        "plover"
+      ],
+      "energy": "turn"
+    },
+    "43": {
+      "name": "Late mist blurs the harbour lights",
+      "notice": "Look across the bay at night for soft halos around the ships waiting offshore.",
+      "phenomena": [
+        "night mist",
+        "anchored ships"
+      ],
+      "energy": "rest"
+    },
+    "44": {
+      "name": "Flamingos stand in the salt shallows",
+      "notice": "Look south of the city for a pale pink line, heads down, sifting the lagoon.",
+      "phenomena": [
+        "shallow lagoon",
+        "mild light"
+      ],
+      "fauna": [
+        "flamingo"
+      ],
+      "energy": "rest"
+    },
+    "45": {
+      "name": "Day and night draw level",
+      "notice": "Notice sunrise and sunset both close to six, and the grey ceiling lifting between them.",
+      "phenomena": [
+        "equal day and night",
+        "clearing sky"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Fiddler crabs signal from the mangroves",
+      "notice": "Stand still beside the mud at low tide and wait for one bright claw to wave.",
+      "phenomena": [
+        "low tide",
+        "warming mud"
+      ],
+      "flora": [
+        "mangrove"
+      ],
+      "fauna": [
+        "fiddler crab"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "Mornings brighten before the city wakes",
+      "notice": "Look for real shadows at eight o'clock, missing on most mornings since June.",
+      "phenomena": [
+        "clearer mornings",
+        "gentle warmth"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Turtles haul ashore on dark beaches",
+      "notice": "South of the city, look for broad tracks above the tide, and keep every light off.",
+      "phenomena": [
+        "night nesting",
+        "warming sea"
+      ],
+      "fauna": [
+        "olive ridley turtle"
+      ],
+      "energy": "build"
+    },
+    "49": {
+      "name": "Sea loses its cold bite",
+      "notice": "Step into the shallows again and see how much sooner you are willing to go deeper.",
+      "phenomena": [
+        "warming water",
+        "light wind"
+      ],
+      "energy": "turn"
+    },
+    "50": {
+      "name": "Sunlight falls straight down at noon",
+      "notice": "Look at a lamp post at midday and see that it stands without a shadow.",
+      "phenomena": [
+        "vertical sun",
+        "hazy blue sky"
+      ],
+      "energy": "wait"
+    },
+    "51": {
+      "name": "Baobab flowers open after dark",
+      "notice": "Look for heavy white blooms hanging upside down, and for those already browning on the ground.",
+      "phenomena": [
+        "night blossom",
+        "warm evenings"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "fauna": [
+        "fruit bat"
+      ],
+      "energy": "build"
+    },
+    "52": {
+      "name": "Green mangoes swell behind the walls",
+      "notice": "Look up into courtyard trees for fruit on long stalks, still hard and matt.",
+      "phenomena": [
+        "ripening fruit",
+        "rising heat"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "build"
+    },
+    "53": {
+      "name": "First small rains spot the dust",
+      "notice": "Listen for a shower that ends almost before anyone has moved the chairs.",
+      "phenomena": [
+        "early showers",
+        "wet earth scent"
+      ],
+      "energy": "turn"
+    },
+    "54": {
+      "name": "Swallows hunt low along the Marginal",
+      "notice": "Watch dark blue backs slip between the palms just above the heads of the runners.",
+      "phenomena": [
+        "returning migrants",
+        "warm wind"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Baobabs put out folded green hands",
+      "notice": "Look at the twig ends for new leaves, soft and pleated, opening finger by finger.",
+      "phenomena": [
+        "new leaves",
+        "scattered showers"
+      ],
+      "flora": [
+        "baobab"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Termites fly on the first damp night",
+      "notice": "Look around the porch light for a crowd of wings, and geckos eating without pause.",
+      "phenomena": [
+        "insect flight",
+        "humid dusk"
+      ],
+      "fauna": [
+        "winged termite",
+        "gecko"
+      ],
+      "energy": "build"
+    },
+    "57": {
+      "name": "Acacias rubras burst into red",
+      "notice": "Look along the older streets for wide scarlet crowns that Luandans call red acacias.",
+      "phenomena": [
+        "scarlet blossom",
+        "strong light"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Ripe mangoes yellow the market basins",
+      "notice": "Smell for sweetness near the stalk, and ask which province sent these ones down.",
+      "phenomena": [
+        "ripe fruit",
+        "warm showers"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "harvest"
+    },
+    "59": {
+      "name": "Sunsets blaze between broken clouds",
+      "notice": "Stay ten minutes after the sun goes, for the strongest colour often comes late.",
+      "phenomena": [
+        "broken cloud",
+        "red dusk"
+      ],
+      "energy": "rest"
+    },
+    "60": {
+      "name": "Pineapples arrive by the truckload",
+      "notice": "Pull a central leaf and smell the base to judge which fruit is ready tonight.",
+      "phenomena": [
+        "sweet scent",
+        "humid days"
+      ],
+      "flora": [
+        "pineapple"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Puddles linger in the unpaved lanes",
+      "notice": "Look at the red water in the morning and see whose footprints crossed before yours.",
+      "phenomena": [
+        "frequent showers",
+        "soft ground"
+      ],
+      "energy": "wait"
+    },
+    "62": {
+      "name": "Hatchlings race the tide before dawn",
+      "notice": "If you find small tracks fanning to the water, look only, and leave the sand undisturbed.",
+      "phenomena": [
+        "hatching",
+        "warm sand"
+      ],
+      "fauna": [
+        "olive ridley turtle"
+      ],
+      "energy": "build"
+    },
+    "63": {
+      "name": "Evening light lengthens along the beaches",
+      "notice": "Notice light still on the water after six, and the sand holding warmth into the night.",
+      "phenomena": [
+        "long days",
+        "warm sand"
+      ],
+      "energy": "rest"
+    },
+    "64": {
+      "name": "Scarlet petals pave the old pavements",
+      "notice": "Look down at Portuguese stone patterns half hidden beneath fallen flame tree flowers.",
+      "phenomena": [
+        "falling petals",
+        "passing rain"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "turn"
+    },
+    "65": {
+      "name": "Papayas ripen high on bare trunks",
+      "notice": "Look below the umbrella of leaves for fruit turning yellow from the lower end.",
+      "phenomena": [
+        "ripening fruit",
+        "moist heat"
+      ],
+      "flora": [
+        "papaya"
+      ],
+      "energy": "harvest"
+    },
+    "66": {
+      "name": "Crickets sing from the wet grass",
+      "notice": "Follow the sound to a single patch, then take one more step and hear it stop.",
+      "phenomena": [
+        "night insects",
+        "damp ground"
+      ],
+      "fauna": [
+        "cricket"
+      ],
+      "energy": "build"
+    },
+    "67": {
+      "name": "Little dry spell bakes the streets",
+      "notice": "Notice cracks returning to the mud and the sky keeping its blue all afternoon.",
+      "phenomena": [
+        "rain pause",
+        "strong sun"
+      ],
+      "energy": "wait"
+    },
+    "68": {
+      "name": "Last mangoes hang beyond the pole",
+      "notice": "Look at the very top of the tree for the fruit that only birds will reach.",
+      "phenomena": [
+        "season's end",
+        "hot noon"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "fauna": [
+        "speckled mousebird"
+      ],
+      "energy": "harvest"
+    },
+    "69": {
+      "name": "Warm wind smells of salt",
+      "notice": "Lick your lips after a walk on the Ilha and taste what the breeze has carried.",
+      "phenomena": [
+        "sea wind",
+        "humid air"
+      ],
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Lizards flatten on the sunlit walls",
+      "notice": "Look for one doing slow push ups in full light while everything else seeks shade.",
+      "phenomena": [
+        "baking walls",
+        "bright noon"
+      ],
+      "fauna": [
+        "agama lizard"
+      ],
+      "energy": "build"
+    },
+    "71": {
+      "name": "Heat shimmers above the bay road",
+      "notice": "Look along the tarmac at midday for a pool of water that is never there.",
+      "phenomena": [
+        "heat shimmer",
+        "glaring light"
+      ],
+      "energy": "wait"
+    },
+    "72": {
+      "name": "Moonlit bay lies flat as oil",
+      "notice": "Walk the shore late, when the wind has died and small fish can be heard jumping.",
+      "phenomena": [
+        "calm water",
+        "warm nights"
+      ],
+      "energy": "rest"
+    }
+  }
+}

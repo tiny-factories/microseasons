@@ -1,0 +1,839 @@
+{
+  "id": "sao-paulo",
+  "name": "São Paulo",
+  "hemisphere": "south",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:43.268Z",
+  "seasons": {
+    "1": {
+      "name": "Purple quaresmeiras light the wet hillsides",
+      "notice": "Look along avenues and forest edges for round crowns covered in deep purple flowers.",
+      "phenomena": [
+        "quaresmeira bloom",
+        "afternoon storms"
+      ],
+      "flora": [
+        "quaresmeira"
+      ],
+      "energy": "build"
+    },
+    "2": {
+      "name": "Storm clouds build by three o'clock",
+      "notice": "Watch the western sky go slate grey, then feel the cold gust ahead of the rain.",
+      "phenomena": [
+        "afternoon thunderstorm",
+        "cold gust"
+      ],
+      "energy": "build"
+    },
+    "3": {
+      "name": "Guavas ripen heavy and fragrant",
+      "notice": "Sniff around backyard walls and street markets for the sweet musk of ripe guava.",
+      "phenomena": [
+        "guava harvest",
+        "humid heat"
+      ],
+      "flora": [
+        "guava"
+      ],
+      "fauna": [
+        "sayaca tanager"
+      ],
+      "energy": "harvest"
+    },
+    "4": {
+      "name": "Floodwater runs brown in the streams",
+      "notice": "Look at the Tietê and Pinheiros after rain, high, fast and thick with silt.",
+      "phenomena": [
+        "heavy rain",
+        "high rivers"
+      ],
+      "energy": "wait"
+    },
+    "5": {
+      "name": "Ferns unfurl on the damp walls",
+      "notice": "Look for small green fiddleheads in mortar cracks, drains and the forks of street trees.",
+      "phenomena": [
+        "fern growth",
+        "saturated air"
+      ],
+      "flora": [
+        "ferns"
+      ],
+      "energy": "build"
+    },
+    "6": {
+      "name": "Paineiras open their first pink flowers",
+      "notice": "Look for a swollen, thorny trunk, then lift your eyes to the pink crown.",
+      "phenomena": [
+        "first paineira bloom",
+        "hot sun"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "energy": "turn"
+    },
+    "7": {
+      "name": "Green cambucis drop beneath the trees",
+      "notice": "Look for a green fruit shaped like a small flying saucer, sharp and perfumed.",
+      "phenomena": [
+        "cambuci harvest",
+        "warm showers"
+      ],
+      "flora": [
+        "cambuci"
+      ],
+      "energy": "harvest"
+    },
+    "8": {
+      "name": "Summer rain loosens its grip",
+      "notice": "Notice showers arriving later and leaving sooner, with clear gaps before nightfall.",
+      "phenomena": [
+        "shorter showers",
+        "milder afternoons"
+      ],
+      "energy": "turn"
+    },
+    "9": {
+      "name": "Hummingbirds crowd the pink paineiras",
+      "notice": "Watch a flowering paineira for a long forked tail among the petals.",
+      "phenomena": [
+        "paineira bloom",
+        "busy nectar feeding"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "fauna": [
+        "swallow tailed hummingbird"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Persimmons glow orange in the markets",
+      "notice": "Press one gently; the soft rama forte should feel like a water balloon.",
+      "phenomena": [
+        "persimmon harvest",
+        "clearer skies"
+      ],
+      "flora": [
+        "persimmon"
+      ],
+      "energy": "harvest"
+    },
+    "11": {
+      "name": "Pink petals pile under the paineiras",
+      "notice": "Look down at the grass for thick, fleshy petals streaked with crimson.",
+      "phenomena": [
+        "petal fall",
+        "mild afternoons"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "energy": "turn"
+    },
+    "12": {
+      "name": "Evenings cool enough for open windows",
+      "notice": "Listen after dark for crickets now that fans and rain have quietened.",
+      "phenomena": [
+        "cricket song",
+        "cool evenings"
+      ],
+      "fauna": [
+        "cricket"
+      ],
+      "energy": "rest"
+    },
+    "13": {
+      "name": "A cold front brings grey drizzle",
+      "notice": "Feel the wind swing to the southeast, carrying low cloud up from the coast.",
+      "phenomena": [
+        "cold front",
+        "fine drizzle"
+      ],
+      "energy": "turn"
+    },
+    "14": {
+      "name": "Avocados fall in the old backyards",
+      "notice": "Listen for a heavy thud at night in gardens with a big old avocado tree.",
+      "phenomena": [
+        "avocado harvest",
+        "mild showers"
+      ],
+      "flora": [
+        "avocado"
+      ],
+      "energy": "harvest"
+    },
+    "15": {
+      "name": "Last purple flowers thin on the hills",
+      "notice": "Look for a few late quaresmeira flowers among crowns that are plain green again.",
+      "phenomena": [
+        "fading bloom",
+        "scattered rain"
+      ],
+      "flora": [
+        "quaresmeira"
+      ],
+      "energy": "turn"
+    },
+    "16": {
+      "name": "The sky dries to autumn blue",
+      "notice": "Look up at midday for deep, even blue, the clearest in months.",
+      "phenomena": [
+        "dry air",
+        "cool nights"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Spiders string webs across the hedges",
+      "notice": "Look at garden hedges early, when drops of moisture mark every thread.",
+      "phenomena": [
+        "morning dew",
+        "spider webs"
+      ],
+      "fauna": [
+        "orb weaver spider"
+      ],
+      "energy": "rest"
+    },
+    "18": {
+      "name": "Low golden light reaches the side streets",
+      "notice": "Notice the afternoon sun slipping under the tree canopy and onto the building fronts.",
+      "phenomena": [
+        "low sun",
+        "dry afternoons"
+      ],
+      "energy": "rest"
+    },
+    "19": {
+      "name": "Molasses grass blushes over the slopes",
+      "notice": "Look at rough hillsides and road cuts for a purple pink haze of flowering grass.",
+      "phenomena": [
+        "grass bloom",
+        "dry sunshine"
+      ],
+      "flora": [
+        "molasses grass"
+      ],
+      "energy": "turn"
+    },
+    "20": {
+      "name": "First real cold reaches the city",
+      "notice": "Look for the season's first heavy coats on the pavement at seven in the morning.",
+      "phenomena": [
+        "cold air",
+        "clear nights"
+      ],
+      "energy": "turn"
+    },
+    "21": {
+      "name": "Pinhão seeds boil in market pots",
+      "notice": "Look for glossy brown araucaria seeds, sold by the kilo and eaten warm with salt.",
+      "phenomena": [
+        "pinhão harvest",
+        "cool evenings"
+      ],
+      "flora": [
+        "araucaria"
+      ],
+      "energy": "harvest"
+    },
+    "22": {
+      "name": "Loose skinned ponkans fill the stalls",
+      "notice": "Smell the oil on your fingers after peeling a ponkan; it lasts all morning.",
+      "phenomena": [
+        "mandarin harvest",
+        "cool sun"
+      ],
+      "flora": [
+        "ponkan mandarin"
+      ],
+      "energy": "harvest"
+    },
+    "23": {
+      "name": "Fine garoa blurs the streetlights",
+      "notice": "Look at a lamp after dark for drizzle too light to hear, drifting sideways.",
+      "phenomena": [
+        "garoa drizzle",
+        "chilly nights"
+      ],
+      "energy": "rest"
+    },
+    "24": {
+      "name": "Azaleas begin to colour the verges",
+      "notice": "Look along park paths for the first magenta and white flowers on low hedges.",
+      "phenomena": [
+        "azalea bloom",
+        "cool dry days"
+      ],
+      "flora": [
+        "azalea"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Sunset comes at its earliest",
+      "notice": "Notice the sun gone by half past five, and the sudden drop in warmth.",
+      "phenomena": [
+        "early dusk",
+        "quick chill"
+      ],
+      "energy": "turn"
+    },
+    "26": {
+      "name": "Wet fog settles over the reservoirs",
+      "notice": "Look toward Guarapiranga or Billings at daybreak, when water and sky are one grey.",
+      "phenomena": [
+        "morning fog",
+        "damp cold"
+      ],
+      "energy": "rest"
+    },
+    "27": {
+      "name": "Purple ipês bloom without a leaf",
+      "notice": "Look for bare trees carrying round balls of rosy purple flowers against clear sky.",
+      "phenomena": [
+        "purple ipê bloom",
+        "cold nights"
+      ],
+      "flora": [
+        "purple ipê"
+      ],
+      "energy": "build"
+    },
+    "28": {
+      "name": "The shortest days pass in slant light",
+      "notice": "Find your noon shadow; it is the longest midday shadow of the year.",
+      "phenomena": [
+        "winter solstice",
+        "low sun"
+      ],
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Purple trumpets blanket the park lawns",
+      "notice": "Look under the ipês at Ibirapuera for fallen flowers still fresh enough to pick up.",
+      "phenomena": [
+        "petal fall",
+        "mild afternoons"
+      ],
+      "flora": [
+        "purple ipê"
+      ],
+      "energy": "turn"
+    },
+    "30": {
+      "name": "Cold dawns silver the river mist",
+      "notice": "Look for thin vapour rising from the Pinheiros while capybaras graze on the bank.",
+      "phenomena": [
+        "river mist",
+        "cold dawns"
+      ],
+      "fauna": [
+        "capybara"
+      ],
+      "energy": "rest"
+    },
+    "31": {
+      "name": "Mulungus burn coral on bare twigs",
+      "notice": "Look for curved coral red flowers on leafless branches, and parakeets tearing at them.",
+      "phenomena": [
+        "mulungu bloom",
+        "cool sun"
+      ],
+      "flora": [
+        "mulungu"
+      ],
+      "fauna": [
+        "plain parakeet"
+      ],
+      "energy": "build"
+    },
+    "32": {
+      "name": "A brown haze rests on the skyline",
+      "notice": "Look from a high window early for the flat dirty line that marks trapped air.",
+      "phenomena": [
+        "thermal inversion",
+        "dry air"
+      ],
+      "energy": "wait"
+    },
+    "33": {
+      "name": "Strawberries come in from nearby farms",
+      "notice": "Smell for ripe strawberries at the street market, trucked from the hills around Atibaia.",
+      "phenomena": [
+        "strawberry harvest",
+        "dry days"
+      ],
+      "flora": [
+        "strawberry"
+      ],
+      "energy": "harvest"
+    },
+    "34": {
+      "name": "Cherry trees blossom at Parque do Carmo",
+      "notice": "Look for hanging pink bells on bare branches, busy with bees in the cool sun.",
+      "phenomena": [
+        "cherry bloom",
+        "cool mornings"
+      ],
+      "flora": [
+        "Taiwan cherry"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "35": {
+      "name": "Azaleas reach their fullest magenta",
+      "notice": "Look for hedges so covered in flowers that hardly a leaf shows.",
+      "phenomena": [
+        "peak azalea bloom",
+        "mild sun"
+      ],
+      "flora": [
+        "azalea"
+      ],
+      "energy": "build"
+    },
+    "36": {
+      "name": "Lips crack in the parched air",
+      "notice": "Notice static, dry throats and the smell of dust as weeks pass with little rain.",
+      "phenomena": [
+        "low humidity",
+        "warm afternoons"
+      ],
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Drizzle returns with a southern front",
+      "notice": "Feel the temperature fall within an hour as a grey bank slides up from the south.",
+      "phenomena": [
+        "cold front",
+        "light rain"
+      ],
+      "energy": "rest"
+    },
+    "38": {
+      "name": "Ripe paineira pods burst into floss",
+      "notice": "Look for white tufts snagged on branches and drifting across the pavement.",
+      "phenomena": [
+        "drifting floss",
+        "dry air"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "energy": "turn"
+    },
+    "39": {
+      "name": "Yellow ipês blaze against dry skies",
+      "notice": "Look for a bare crown of pure yellow, brightest around noon with blue behind it.",
+      "phenomena": [
+        "yellow ipê bloom",
+        "unseasonable heat"
+      ],
+      "flora": [
+        "yellow ipê"
+      ],
+      "energy": "build"
+    },
+    "40": {
+      "name": "The rufous thrush sings before dawn",
+      "notice": "Listen from bed around four for a slow, fluted phrase repeated over quiet streets.",
+      "phenomena": [
+        "dawn song",
+        "cool nights"
+      ],
+      "fauna": [
+        "rufous bellied thrush"
+      ],
+      "energy": "build"
+    },
+    "41": {
+      "name": "White ipês flower for three days",
+      "notice": "Look today, not tomorrow; a white ipê can open and drop within the week.",
+      "phenomena": [
+        "white ipê bloom",
+        "warm afternoons"
+      ],
+      "flora": [
+        "white ipê"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Smoky haze reddens the evening sun",
+      "notice": "Look west at sunset for a flat orange disc, dimmed by smoke from the interior.",
+      "phenomena": [
+        "smoke haze",
+        "red sunset"
+      ],
+      "energy": "wait"
+    },
+    "43": {
+      "name": "Mulberries stain the pavement purple",
+      "notice": "Look down first, then up, for dark berries on a drooping street tree.",
+      "phenomena": [
+        "mulberry harvest",
+        "warm days"
+      ],
+      "flora": [
+        "mulberry"
+      ],
+      "fauna": [
+        "sayaca tanager"
+      ],
+      "energy": "harvest"
+    },
+    "44": {
+      "name": "New leaves bronze the bare trees",
+      "notice": "Look at street crowns for coppery pink shoots that will be green within days.",
+      "phenomena": [
+        "leaf flush",
+        "changeable air"
+      ],
+      "energy": "build"
+    },
+    "45": {
+      "name": "Tropical kingbirds return to the wires",
+      "notice": "Listen for a high, trilling twitter from a yellow bellied bird on an exposed perch.",
+      "phenomena": [
+        "spring arrivals",
+        "warm mornings"
+      ],
+      "fauna": [
+        "tropical kingbird"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Sibipirunas raise their yellow spikes",
+      "notice": "Look above parked cars for upright yellow candles on dark, feathery street trees.",
+      "phenomena": [
+        "sibipiruna bloom",
+        "warm sun"
+      ],
+      "flora": [
+        "sibipiruna"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "Jabuticabas crowd the bare trunks",
+      "notice": "Look for black fruit growing straight from the bark, as if glued to the tree.",
+      "phenomena": [
+        "jabuticaba harvest",
+        "hot afternoons"
+      ],
+      "flora": [
+        "jabuticaba"
+      ],
+      "energy": "harvest"
+    },
+    "48": {
+      "name": "First warm storms wash the leaves",
+      "notice": "Smell the first good rain on hot asphalt after the dusty months.",
+      "phenomena": [
+        "spring rain",
+        "wet asphalt smell"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Winged termites circle the lamps",
+      "notice": "Look at streetlights on humid evenings after rain for clouds of siriris shedding wings.",
+      "phenomena": [
+        "termite swarms",
+        "humid nights"
+      ],
+      "fauna": [
+        "winged termites"
+      ],
+      "energy": "turn"
+    },
+    "50": {
+      "name": "Pitangas ripen from orange to crimson",
+      "notice": "Look in hedges for small ribbed fruits; the darkest ones are the sweetest.",
+      "phenomena": [
+        "pitanga harvest",
+        "spring showers"
+      ],
+      "flora": [
+        "pitanga"
+      ],
+      "fauna": [
+        "birds"
+      ],
+      "energy": "harvest"
+    },
+    "51": {
+      "name": "A cool spell slows the spring",
+      "notice": "Notice jackets reappearing as a late front brings grey skies and soft rain.",
+      "phenomena": [
+        "late cold front",
+        "grey sky"
+      ],
+      "energy": "wait"
+    },
+    "52": {
+      "name": "Jacarandas turn the streets lilac",
+      "notice": "Look down a sloping street for lilac crowns above and lilac paving below.",
+      "phenomena": [
+        "jacaranda bloom",
+        "warm showers"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "build"
+    },
+    "53": {
+      "name": "Tipuanas scatter gold on wet asphalt",
+      "notice": "Look for small wrinkled yellow flowers washed into lines along the kerb by rain.",
+      "phenomena": [
+        "tipuana bloom",
+        "frequent rain"
+      ],
+      "flora": [
+        "tipuana"
+      ],
+      "energy": "build"
+    },
+    "54": {
+      "name": "Cicadas start up in the parks",
+      "notice": "Listen on a warm afternoon for one rasping buzz that swells until others join.",
+      "phenomena": [
+        "cicada song",
+        "humid air"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "55": {
+      "name": "Dama da noite sweetens the night",
+      "notice": "Follow a heavy sweet scent after dark to a plain shrub with thin greenish flowers.",
+      "phenomena": [
+        "night fragrance",
+        "clear evenings"
+      ],
+      "flora": [
+        "night blooming jessamine"
+      ],
+      "fauna": [
+        "moths"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Cicadas drown out the traffic",
+      "notice": "Stand under the park trees at dusk, when the chorus is loudest, and hear nothing else.",
+      "phenomena": [
+        "peak cicada song",
+        "hot afternoons"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "57": {
+      "name": "Toads trill beside the park lakes",
+      "notice": "Listen after a storm for long, low trills from the water's edge.",
+      "phenomena": [
+        "frog chorus",
+        "warm rain"
+      ],
+      "fauna": [
+        "cururu toad"
+      ],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Pink and white manacás dot the Serra",
+      "notice": "Look at forest edges for one tree in three colours, white, pink and purple.",
+      "phenomena": [
+        "manacá bloom",
+        "mountain cloud"
+      ],
+      "flora": [
+        "manacá da serra"
+      ],
+      "energy": "build"
+    },
+    "59": {
+      "name": "Dawn breaks earliest of the year",
+      "notice": "Listen just after five, when kiskadees are already calling from the antennas.",
+      "phenomena": [
+        "early sunrise",
+        "warm mornings"
+      ],
+      "fauna": [
+        "great kiskadee"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Flamboyants flare red over the walls",
+      "notice": "Look for a wide umbrella crown of scarlet, with new leaves just opening beneath.",
+      "phenomena": [
+        "flamboyant bloom",
+        "hot sun"
+      ],
+      "flora": [
+        "flamboyant"
+      ],
+      "energy": "build"
+    },
+    "61": {
+      "name": "Night rain drums on the rooftops",
+      "notice": "Listen after midnight for a second storm, long after the afternoon one has cleared.",
+      "phenomena": [
+        "night storms",
+        "humid air"
+      ],
+      "energy": "build"
+    },
+    "62": {
+      "name": "Lychees and grapes crowd the crates",
+      "notice": "Look for rough red lychees sold on the branch beside boxes of Niágara grapes.",
+      "phenomena": [
+        "lychee harvest",
+        "grape harvest"
+      ],
+      "flora": [
+        "lychee",
+        "grape"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Midday shadows vanish on the tropic",
+      "notice": "Stand outside at solar noon near midday; the sun is almost exactly above you.",
+      "phenomena": [
+        "zenith sun",
+        "summer solstice"
+      ],
+      "energy": "turn"
+    },
+    "64": {
+      "name": "Mangoes drop on the wet pavement",
+      "notice": "Follow the sweet, turpentine smell to a dark crowned tree and its split fruit.",
+      "phenomena": [
+        "mango harvest",
+        "steamy showers"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "fauna": [
+        "fruit bats"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "Fireflies blink above the forest paths",
+      "notice": "Look along the dark edges of the Cantareira for slow green sparks near the ground.",
+      "phenomena": [
+        "firefly light",
+        "warm nights"
+      ],
+      "fauna": [
+        "firefly"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Rain drenches a half empty city",
+      "notice": "Listen to the rain itself; with traffic thin, it is the loudest sound around.",
+      "phenomena": [
+        "persistent rain",
+        "quiet streets"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Mushrooms rise from the soaked mulch",
+      "notice": "Look at rotting stumps and flower beds for caps that appear overnight and slump by evening.",
+      "phenomena": [
+        "fungi",
+        "saturated soil"
+      ],
+      "flora": [
+        "mushrooms"
+      ],
+      "energy": "build"
+    },
+    "68": {
+      "name": "Figs ripen purple in Valinhos orchards",
+      "notice": "Look for soft purple figs on market stalls, laid in single layers to avoid bruising.",
+      "phenomena": [
+        "fig harvest",
+        "evening showers"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "energy": "harvest"
+    },
+    "69": {
+      "name": "Lightning flickers all around the city",
+      "notice": "Count from flash to thunder; three seconds is about one kilometre.",
+      "phenomena": [
+        "frequent lightning",
+        "evening downpours"
+      ],
+      "energy": "wait"
+    },
+    "70": {
+      "name": "Swifts wheel ahead of the storm",
+      "notice": "Look up when the light dims for dark, crescent winged birds circling very high.",
+      "phenomena": [
+        "gathering storm",
+        "low light"
+      ],
+      "fauna": [
+        "swifts"
+      ],
+      "energy": "wait"
+    },
+    "71": {
+      "name": "Lawns grow faster than the mowers",
+      "notice": "Smell cut grass on any clear morning, and look for thrushes pulling worms from it.",
+      "phenomena": [
+        "rapid growth",
+        "moist soil"
+      ],
+      "flora": [
+        "lawn grass"
+      ],
+      "fauna": [
+        "rufous bellied thrush",
+        "earthworm"
+      ],
+      "energy": "build"
+    },
+    "72": {
+      "name": "Crape myrtles froth pink on corners",
+      "notice": "Look for crinkled pink flowers on slim street trees with smooth, peeling trunks.",
+      "phenomena": [
+        "crape myrtle bloom",
+        "warm rain"
+      ],
+      "flora": [
+        "crape myrtle"
+      ],
+      "energy": "build"
+    }
+  }
+}

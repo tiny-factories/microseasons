@@ -1,0 +1,837 @@
+{
+  "id": "kuala-lumpur",
+  "name": "Kuala Lumpur",
+  "hemisphere": "equatorial",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:57.320Z",
+  "seasons": {
+    "1": {
+      "name": "Sunrise comes later than any other",
+      "notice": "Notice the streetlights still burning at seven, with only a thin line of light eastward.",
+      "phenomena": [
+        "late sunrise",
+        "morning cloud"
+      ],
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Rubber trees redden in old estates",
+      "notice": "Look at the city's edges for groves turning copper and shedding leaves as if in autumn.",
+      "phenomena": [
+        "leaf fall",
+        "dry spell"
+      ],
+      "flora": [
+        "rubber tree"
+      ],
+      "energy": "turn"
+    },
+    "3": {
+      "name": "Sunset lingers past half past seven",
+      "notice": "Watch the towers hold the last pink light during the latest evenings of the year.",
+      "phenomena": [
+        "late sunset",
+        "evening cloud"
+      ],
+      "energy": "rest"
+    },
+    "4": {
+      "name": "Afternoon storms start building again",
+      "notice": "Look toward the hills at three for white cloud climbing straight up and turning dark underneath.",
+      "phenomena": [
+        "towering clouds",
+        "first thunder"
+      ],
+      "energy": "build"
+    },
+    "5": {
+      "name": "Bee eaters hawk above the lakes",
+      "notice": "Watch bare branches and wires for slim green birds darting out and gliding back.",
+      "phenomena": [
+        "insect hunting",
+        "warm mornings"
+      ],
+      "fauna": [
+        "blue tailed bee eater"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "New rubber leaves shine bronze",
+      "notice": "Look at crowns that were bare weeks ago, now hung with soft, drooping young leaves.",
+      "phenomena": [
+        "leaf flush",
+        "bright noons"
+      ],
+      "flora": [
+        "rubber tree"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Hawks ride the hot air northward",
+      "notice": "Search the sky above the hills late in the morning for loose circles of dark wings.",
+      "phenomena": [
+        "raptor migration",
+        "rising thermals"
+      ],
+      "fauna": [
+        "oriental honey buzzard"
+      ],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Koels shout over the condominiums",
+      "notice": "Listen before dawn for a loud rising call, answered from another block of trees.",
+      "phenomena": [
+        "early birdsong",
+        "humid dawn"
+      ],
+      "fauna": [
+        "Asian koel"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Pink trumpet flowers litter the highways",
+      "notice": "Look along road embankments for trees gone pale pink, with crushed petals on the hard shoulder.",
+      "phenomena": [
+        "pink bloom",
+        "humid heat"
+      ],
+      "flora": [
+        "pink trumpet tree"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Heat presses down until the storm",
+      "notice": "Feel the stillness around three, then the cold wind that runs ahead of the rain.",
+      "phenomena": [
+        "humid heat",
+        "gust fronts"
+      ],
+      "energy": "wait"
+    },
+    "11": {
+      "name": "Shadows tuck beneath the noon walker",
+      "notice": "Near quarter past one, look down and find your shadow hardly wider than your shoulders.",
+      "phenomena": [
+        "overhead sun",
+        "strong light"
+      ],
+      "energy": "turn"
+    },
+    "12": {
+      "name": "Angsana trees turn yellow for a day",
+      "notice": "Look for small gold flowers thick on parked cars, gone brown by the next afternoon.",
+      "phenomena": [
+        "short bloom",
+        "golden pavements"
+      ],
+      "flora": [
+        "angsana"
+      ],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Winged kelkatu pour into the lamplight",
+      "notice": "After evening rain, switch off the porch light and wait for the fluttering to stop.",
+      "phenomena": [
+        "evening rain",
+        "insect swarms"
+      ],
+      "fauna": [
+        "winged termite",
+        "house gecko"
+      ],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Drains roar minutes after the rain",
+      "notice": "Listen from a safe distance to a monsoon drain filling from a trickle to a torrent.",
+      "phenomena": [
+        "flash runoff",
+        "heavy storms"
+      ],
+      "energy": "wait"
+    },
+    "15": {
+      "name": "Bullfrogs moan from the flooded fields",
+      "notice": "After dark, follow a deep, cow like call to the lowest corner of the playing field.",
+      "phenomena": [
+        "standing water",
+        "wet nights"
+      ],
+      "fauna": [
+        "painted bullfrog"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Lightning lights the towers from behind",
+      "notice": "Watch from indoors as the whole skyline turns black against a white sky for one instant.",
+      "phenomena": [
+        "frequent lightning",
+        "evening storms"
+      ],
+      "energy": "wait"
+    },
+    "17": {
+      "name": "Flame of the forest opens scarlet",
+      "notice": "Look for low spreading crowns where red flowers appear among leaves as fine as feathers.",
+      "phenomena": [
+        "red bloom",
+        "steamy noons"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Ferns fatten on the rain trees",
+      "notice": "Look up at old branches for bird's nest ferns, their fresh fronds upright and glossy.",
+      "phenomena": [
+        "soaked bark",
+        "daily storms"
+      ],
+      "flora": [
+        "rain tree",
+        "bird's nest fern"
+      ],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Tembusu perfume drifts through the dusk",
+      "notice": "Stand near a tall dark tree after sunset and breathe in the scent of cream coloured flowers.",
+      "phenomena": [
+        "night scent",
+        "still air"
+      ],
+      "flora": [
+        "tembusu"
+      ],
+      "energy": "rest"
+    },
+    "20": {
+      "name": "Before dawn, squalls race from Sumatra",
+      "notice": "Wake to sudden wind and hard rain in the dark, then find a calm grey morning.",
+      "phenomena": [
+        "Sumatra squall",
+        "predawn thunder"
+      ],
+      "energy": "turn"
+    },
+    "21": {
+      "name": "The southwest wind thins the rain",
+      "notice": "Notice an afternoon that clouds over and then clears without anything falling.",
+      "phenomena": [
+        "southwest monsoon",
+        "fewer storms"
+      ],
+      "energy": "turn"
+    },
+    "22": {
+      "name": "Bulbuls feed noisy young in hedges",
+      "notice": "Listen low in garden shrubs for thin, urgent begging as an adult arrives with fruit.",
+      "phenomena": [
+        "nesting season",
+        "warm shade"
+      ],
+      "flora": [
+        "ixora"
+      ],
+      "fauna": [
+        "yellow vented bulbul"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Night warmth lingers on the balconies",
+      "notice": "Hold the railing at midnight and feel how much of the day is left in it.",
+      "phenomena": [
+        "warmest nights",
+        "light wind"
+      ],
+      "fauna": [
+        "house gecko"
+      ],
+      "energy": "wait"
+    },
+    "24": {
+      "name": "Sunbirds hang nests from garden twigs",
+      "notice": "Look for a small untidy purse of fibre swinging near a doorway, and keep your distance.",
+      "phenomena": [
+        "nesting birds",
+        "passing showers"
+      ],
+      "flora": [
+        "hibiscus"
+      ],
+      "fauna": [
+        "olive backed sunbird"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Cempedak scent slips from the stalls",
+      "notice": "Follow a sweet, heavy smell to long yellow brown fruit, often sold beside a frying pan.",
+      "phenomena": [
+        "fruit scent",
+        "scattered storms"
+      ],
+      "flora": [
+        "cempedak"
+      ],
+      "energy": "harvest"
+    },
+    "26": {
+      "name": "First durian lorries park at dusk",
+      "notice": "Look for bare bulbs over thorny green heaps, and buyers bending to smell each stem.",
+      "phenomena": [
+        "durian season",
+        "dry evenings"
+      ],
+      "flora": [
+        "durian"
+      ],
+      "energy": "harvest"
+    },
+    "27": {
+      "name": "Mangosteens fill the baskets beside durian",
+      "notice": "Look for clean green stalks and firm purple shells, the freshest of the pile.",
+      "phenomena": [
+        "fruit season",
+        "showery days"
+      ],
+      "flora": [
+        "mangosteen"
+      ],
+      "energy": "harvest"
+    },
+    "28": {
+      "name": "Mornings open blue over the Titiwangsa",
+      "notice": "Look east before the haze builds, and trace the forested ridge from end to end.",
+      "phenomena": [
+        "clear mornings",
+        "blue ridges"
+      ],
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Bougainvillea deepens on the overhead bridges",
+      "notice": "Look at planters along the walkways, where a run of dry days brings stronger colour.",
+      "phenomena": [
+        "dry days",
+        "vivid bracts"
+      ],
+      "flora": [
+        "bougainvillea"
+      ],
+      "energy": "build"
+    },
+    "30": {
+      "name": "Rain trees fold up at evening",
+      "notice": "Watch the wide crown at sunset as leaflets close and let more sky through.",
+      "phenomena": [
+        "folding leaves",
+        "warm dusk"
+      ],
+      "flora": [
+        "rain tree"
+      ],
+      "energy": "rest"
+    },
+    "31": {
+      "name": "Swiftlets wheel above the shoplots",
+      "notice": "Look up over the older streets near dusk for small dark birds turning fast together.",
+      "phenomena": [
+        "flying insects",
+        "golden light"
+      ],
+      "fauna": [
+        "edible nest swiftlet"
+      ],
+      "energy": "build"
+    },
+    "32": {
+      "name": "Rambutans redden from the skin outward",
+      "notice": "Look for trees in older gardens carrying yellow, orange and red fruit on one branch.",
+      "phenomena": [
+        "ripening fruit",
+        "passing storms"
+      ],
+      "flora": [
+        "rambutan"
+      ],
+      "energy": "harvest"
+    },
+    "33": {
+      "name": "Rain holds off and lawns fade",
+      "notice": "Look at open ground beside the tracks, where grass pales everywhere except under trees.",
+      "phenomena": [
+        "dry spell",
+        "pale grass"
+      ],
+      "flora": [
+        "grasses"
+      ],
+      "energy": "wait"
+    },
+    "34": {
+      "name": "Cicadas ring from the city forest",
+      "notice": "At the edge of Bukit Nanas near sunset, listen for a single note as sharp as wire.",
+      "phenomena": [
+        "insect chorus",
+        "dry leaves"
+      ],
+      "flora": [
+        "rainforest trees"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "35": {
+      "name": "Monitor lizards patrol the lake edges",
+      "notice": "At Titiwangsa or Perdana, watch the banks for a long body sliding quietly into the water.",
+      "phenomena": [
+        "low water",
+        "hot banks"
+      ],
+      "fauna": [
+        "water monitor"
+      ],
+      "energy": "rest"
+    },
+    "36": {
+      "name": "Langsat bunches crowd the night markets",
+      "notice": "Squeeze a pale fruit until the skin splits, and watch for one bitter green seed.",
+      "phenomena": [
+        "fruit harvest",
+        "humid nights"
+      ],
+      "flora": [
+        "langsat"
+      ],
+      "energy": "harvest"
+    },
+    "37": {
+      "name": "Rubber pods explode in the heat",
+      "notice": "Near old trees, listen for a sharp crack and look for mottled seeds on the ground.",
+      "phenomena": [
+        "splitting pods",
+        "hot noons"
+      ],
+      "flora": [
+        "rubber tree"
+      ],
+      "energy": "turn"
+    },
+    "38": {
+      "name": "Sea almond leaves turn red again",
+      "notice": "Look for flat tiered trees where scarlet leaves hang beside large green ones.",
+      "phenomena": [
+        "leaf colour",
+        "scattered showers"
+      ],
+      "flora": [
+        "sea almond"
+      ],
+      "energy": "turn"
+    },
+    "39": {
+      "name": "Sandpipers bob along the concrete river",
+      "notice": "Look down at the Klang's edge for a small brown bird that never stops dipping its tail.",
+      "phenomena": [
+        "returning migrants",
+        "shallow water"
+      ],
+      "fauna": [
+        "common sandpiper"
+      ],
+      "energy": "turn"
+    },
+    "40": {
+      "name": "Haze blurs the farthest towers",
+      "notice": "Pick one distant building each morning and see whether you can still count its floors.",
+      "phenomena": [
+        "regional haze",
+        "white sky"
+      ],
+      "energy": "wait"
+    },
+    "41": {
+      "name": "A red sun sinks through smoke",
+      "notice": "Look west near seven, when the sun may be dim and round, and smell the air.",
+      "phenomena": [
+        "smoke haze",
+        "dim sun"
+      ],
+      "energy": "rest"
+    },
+    "42": {
+      "name": "Storm wind sweeps the sky clean",
+      "notice": "After heavy rain, look at how close the hills seem and how black the wet roads are.",
+      "phenomena": [
+        "cleared haze",
+        "strong showers"
+      ],
+      "energy": "turn"
+    },
+    "43": {
+      "name": "Pink trumpets bloom a second time",
+      "notice": "Look again at the roadside trees that flowered in March, now lighting up between storms.",
+      "phenomena": [
+        "second bloom",
+        "fallen petals"
+      ],
+      "flora": [
+        "pink trumpet tree"
+      ],
+      "energy": "build"
+    },
+    "44": {
+      "name": "The noon sun crosses overhead southward",
+      "notice": "At about ten past one, find a signpost and look for its missing shadow.",
+      "phenomena": [
+        "overhead sun",
+        "short shadows"
+      ],
+      "energy": "turn"
+    },
+    "45": {
+      "name": "Brown shrikes claim the open wires",
+      "notice": "Listen for scolding from a masked bird perched upright over grass and construction ground.",
+      "phenomena": [
+        "returning migrants",
+        "open ground"
+      ],
+      "fauna": [
+        "brown shrike"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Swallows arrive with the evening clouds",
+      "notice": "Look above sports fields for fork tailed birds hawking insects just ahead of the rain.",
+      "phenomena": [
+        "arriving flocks",
+        "insects aloft"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "The muddy confluence rises and quickens",
+      "notice": "Where the Gombak meets the Klang, watch two shades of brown water slide together.",
+      "phenomena": [
+        "rising rivers",
+        "frequent storms"
+      ],
+      "energy": "build"
+    },
+    "48": {
+      "name": "Thunder keeps an afternoon appointment",
+      "notice": "Listen for the first roll after three, and see umbrellas already waiting by the office doors.",
+      "phenomena": [
+        "afternoon thunder",
+        "cooler rain"
+      ],
+      "energy": "wait"
+    },
+    "49": {
+      "name": "Warblers call thinly from the treetops",
+      "notice": "Listen in leafy streets for a quick rattling trill from a small green bird overhead.",
+      "phenomena": [
+        "winter visitors",
+        "damp leaves"
+      ],
+      "fauna": [
+        "Arctic warbler"
+      ],
+      "energy": "rest"
+    },
+    "50": {
+      "name": "Mushrooms lift the roadside mulch",
+      "notice": "Look under planted trees after a wet night for small caps already opening by breakfast.",
+      "phenomena": [
+        "wet mulch",
+        "warm soil"
+      ],
+      "flora": [
+        "mushrooms"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Tembusu flowers again in small bursts",
+      "notice": "Look up for pale yellow clusters, and notice how the scent arrives before the tree does.",
+      "phenomena": [
+        "evening scent",
+        "brief sun"
+      ],
+      "flora": [
+        "tembusu"
+      ],
+      "energy": "build"
+    },
+    "52": {
+      "name": "Dragonflies hover over the retention ponds",
+      "notice": "Watch red and blue shapes guard single reeds, returning to the same tip each time.",
+      "phenomena": [
+        "still ponds",
+        "sun between storms"
+      ],
+      "flora": [
+        "reeds"
+      ],
+      "fauna": [
+        "dragonfly"
+      ],
+      "energy": "build"
+    },
+    "53": {
+      "name": "Dusk drops quickly before seven",
+      "notice": "Notice the sky dark by a quarter past, as early as evening comes here all year.",
+      "phenomena": [
+        "early sunset",
+        "brief twilight"
+      ],
+      "energy": "rest"
+    },
+    "54": {
+      "name": "Morning light arrives its earliest",
+      "notice": "Look out right at seven, when the sun is just up and the wet streets shine.",
+      "phenomena": [
+        "early sunrise",
+        "washed air"
+      ],
+      "fauna": [
+        "oriental magpie robin"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Second swarms rise after sunset storms",
+      "notice": "Look at shop signs after rain, where winged termites circle and geckos eat their fill.",
+      "phenomena": [
+        "evening rain",
+        "insect flights"
+      ],
+      "fauna": [
+        "winged termite",
+        "house gecko"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Basement ramps brace for flash floods",
+      "notice": "Listen to the rain's weight, and look at which kerbs disappear first on your street.",
+      "phenomena": [
+        "flash floods",
+        "intense storms"
+      ],
+      "energy": "wait"
+    },
+    "57": {
+      "name": "Wind turns to blow from the northeast",
+      "notice": "Watch low clouds pour over the Titiwangsa crest and thin as they reach the city.",
+      "phenomena": [
+        "northeast monsoon",
+        "hill cloud"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Moss brightens the limestone at Batu Caves",
+      "notice": "Look at the pale cliffs after rain, where green streaks mark every path the water takes.",
+      "phenomena": [
+        "wet limestone",
+        "soft light"
+      ],
+      "flora": [
+        "moss",
+        "ferns"
+      ],
+      "energy": "rest"
+    },
+    "59": {
+      "name": "Grey noons keep the city cool",
+      "notice": "Notice walkers in the open at midday, with no glare and hardly a shadow.",
+      "phenomena": [
+        "solid cloud",
+        "mild noon"
+      ],
+      "energy": "rest"
+    },
+    "60": {
+      "name": "A smaller durian crop appears",
+      "notice": "Look for a second, shorter row of stalls and ask where this week's fruit was grown.",
+      "phenomena": [
+        "second fruit season",
+        "wet nights"
+      ],
+      "flora": [
+        "durian"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Orioles flash yellow through the rain trees",
+      "notice": "Listen for a clear, fluting whistle, then look for gold and black among the leaves.",
+      "phenomena": [
+        "birdsong",
+        "mild mornings"
+      ],
+      "flora": [
+        "rain tree"
+      ],
+      "fauna": [
+        "black naped oriole"
+      ],
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Backyard rambutans ripen between the showers",
+      "notice": "Look over older garden walls for a second crop of red fruit bending the thin branches.",
+      "phenomena": [
+        "fruit harvest",
+        "wet gardens"
+      ],
+      "flora": [
+        "rambutan"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Rain drifts instead of drumming",
+      "notice": "Listen to a finer rain today, falling for hours without a single roll of thunder.",
+      "phenomena": [
+        "long light rain",
+        "low cloud"
+      ],
+      "energy": "wait"
+    },
+    "64": {
+      "name": "Mist climbs out of Bukit Nanas",
+      "notice": "Watch the forest below the tower breathe white after rain while the streets stay clear.",
+      "phenomena": [
+        "forest mist",
+        "saturated leaves"
+      ],
+      "flora": [
+        "rainforest trees",
+        "ferns"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Waterhens call from the drain reeds",
+      "notice": "Listen near any weedy pond for a loud, repeating croak from a white faced bird.",
+      "phenomena": [
+        "full ponds",
+        "wet verges"
+      ],
+      "flora": [
+        "reeds"
+      ],
+      "fauna": [
+        "white breasted waterhen"
+      ],
+      "energy": "build"
+    },
+    "66": {
+      "name": "Umbrellas drip through the first mornings",
+      "notice": "Smell wet cloth on the trains, and see how evenly grey the windows are.",
+      "phenomena": [
+        "morning rain",
+        "damp air"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Hornbills cross between the green hills",
+      "notice": "Listen for heavy wingbeats and a cackle near the forest edges, then look for a big pale beak.",
+      "phenomena": [
+        "forest edge",
+        "cool mornings"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "fauna": [
+        "oriental pied hornbill"
+      ],
+      "energy": "rest"
+    },
+    "68": {
+      "name": "The year's coolest nights settle in",
+      "notice": "Turn off the fan before sleep and hear how much of the neighbourhood it was hiding.",
+      "phenomena": [
+        "cool nights",
+        "lighter rain"
+      ],
+      "energy": "rest"
+    },
+    "69": {
+      "name": "Simpoh air opens yellow by roadsides",
+      "notice": "Look on scrubby banks for broad pleated leaves and big yellow flowers that last one day.",
+      "phenomena": [
+        "morning bloom",
+        "mild sun"
+      ],
+      "flora": [
+        "simpoh air"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "70": {
+      "name": "Blue skies widen between the showers",
+      "notice": "Look up at noon and find more open sky than you have seen since September.",
+      "phenomena": [
+        "clearing sky",
+        "dry gaps"
+      ],
+      "energy": "turn"
+    },
+    "71": {
+      "name": "Fig trees fill with hungry birds",
+      "notice": "Stand beneath a fruiting ara and listen to pigeons, starlings and mynas arguing above.",
+      "phenomena": [
+        "ripe figs",
+        "busy canopy"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "fauna": [
+        "pink necked green pigeon",
+        "Asian glossy starling"
+      ],
+      "energy": "harvest"
+    },
+    "72": {
+      "name": "Sea almonds drop their scarlet leaves",
+      "notice": "Look beneath the tree for leathery red leaves, and above for new green tips.",
+      "phenomena": [
+        "leaf change",
+        "warm noons"
+      ],
+      "flora": [
+        "sea almond"
+      ],
+      "energy": "turn"
+    }
+  }
+}
