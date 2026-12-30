@@ -1,0 +1,10 @@
+{
+  "id": "tropical_africa",
+  "name": "Tropical Africa",
+  "bounds": { "minLat": -5, "maxLat": 15, "minLon": -5, "maxLon": 40 },
+  "ko": {
+    "1": { "phenomena": ["harmattan ends", "first rains"], "localWeatherCue": "Heat builds before storms" },
+    "14": { "phenomena": ["flamboyant trees bloom"], "localFlora": ["flamboyant", "mango"], "localFauna": ["weaver birds nest"] },
+    "33": { "phenomena": ["long rains peak"], "localWeatherCue": "Afternoon thunderstorms" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "southern_california",
+  "name": "Southern California",
+  "bounds": { "minLat": 32, "maxLat": 36, "minLon": -119, "maxLon": -117 },
+  "ko": {
+    "1": { "phenomena": ["wildflower superbloom"], "localFlora": ["poppies", "lupine"], "localWeatherCue": "Santa Ana winds fade" },
+    "14": { "phenomena": ["jacaranda bloom"], "localFlora": ["jacaranda", "bird of paradise"], "localFauna": ["hummingbirds"] },
+    "33": { "phenomena": ["marine layer mornings"], "localWeatherCue": "Dry golden evenings" }
+  }
+}

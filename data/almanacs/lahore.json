@@ -1,0 +1,992 @@
+{
+  "id": "lahore",
+  "name": "Lahore",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:08.120Z",
+  "seasons": {
+    "1": {
+      "name": "Willows green along the Canal",
+      "notice": "Look for a faint yellow green mist on hanging branches above the water.",
+      "phenomena": [
+        "willow buds",
+        "thinning fog"
+      ],
+      "flora": [
+        "weeping willow"
+      ],
+      "fauna": [
+        "white wagtail"
+      ],
+      "energy": "turn"
+    },
+    "2": {
+      "name": "Peach blossom pinks the garden corners",
+      "notice": "Look for flowers opening straight from bare twigs against old brick.",
+      "phenomena": [
+        "peach blossom",
+        "gentle sun"
+      ],
+      "flora": [
+        "peach"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "3": {
+      "name": "Sumbal buds crack open crimson",
+      "notice": "Look high into the grey trunked giants of Lawrence Gardens for thick red petals.",
+      "phenomena": [
+        "silk cotton in flower",
+        "mild afternoons"
+      ],
+      "flora": [
+        "silk cotton"
+      ],
+      "fauna": [
+        "common myna"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "Spring rain beads on young wheat",
+      "notice": "Look at the green fields beyond Raiwind after a shower and smell cool soil.",
+      "phenomena": [
+        "light rain",
+        "green fields"
+      ],
+      "flora": [
+        "wheat"
+      ],
+      "fauna": [
+        "cattle egret"
+      ],
+      "energy": "build"
+    },
+    "5": {
+      "name": "Mulberry twigs burst into tender leaf",
+      "notice": "Look along the Canal for bright soft leaves with tiny green catkins between them.",
+      "phenomena": [
+        "mulberry leaf break",
+        "fresh mornings"
+      ],
+      "flora": [
+        "white mulberry"
+      ],
+      "fauna": [
+        "red vented bulbul"
+      ],
+      "energy": "build"
+    },
+    "6": {
+      "name": "Racecourse Park fills with spring flowers",
+      "notice": "Walk past beds of pansies, stocks and snapdragons and stop where the scent changes.",
+      "phenomena": [
+        "spring beds in bloom",
+        "passing showers"
+      ],
+      "flora": [
+        "pansy",
+        "stock",
+        "snapdragon"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Kachnar buds arrive at the greengrocer",
+      "notice": "Look for tight mauve green buds sold for cooking, and open flowers overhead.",
+      "phenomena": [
+        "kachnar in bud and flower",
+        "warm noons"
+      ],
+      "flora": [
+        "kachnar"
+      ],
+      "energy": "harvest"
+    },
+    "8": {
+      "name": "Citrus blossom drifts over garden walls",
+      "notice": "Smell the sweet white flowers after dark, strongest when the air is damp.",
+      "phenomena": [
+        "citrus blossom",
+        "soft rain"
+      ],
+      "flora": [
+        "kinnow",
+        "lemon"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Thunder rolls over the ripening fields",
+      "notice": "Watch farmers and cooks alike look west when the evening wind smells of rain.",
+      "phenomena": [
+        "spring thunderstorm",
+        "cool gusts"
+      ],
+      "flora": [
+        "wheat"
+      ],
+      "fauna": [
+        "house crow"
+      ],
+      "energy": "turn"
+    },
+    "10": {
+      "name": "Shisham trees wear bright new leaves",
+      "notice": "Look for small round leaves, almost lime, shivering on dark rough branches.",
+      "phenomena": [
+        "shisham leaf break",
+        "clear light"
+      ],
+      "flora": [
+        "shisham"
+      ],
+      "fauna": [
+        "house sparrow"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Dhrek trees flower in lilac haze",
+      "notice": "Lean toward a chinaberry and find tiny purple stars smelling faintly of chocolate.",
+      "phenomena": [
+        "chinaberry in flower",
+        "mild evenings"
+      ],
+      "flora": [
+        "chinaberry"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "12": {
+      "name": "Bottlebrushes drip red over lawns",
+      "notice": "Look for bristly scarlet flowers and small dark birds probing them upside down.",
+      "phenomena": [
+        "bottlebrush in flower",
+        "light showers"
+      ],
+      "flora": [
+        "bottlebrush"
+      ],
+      "fauna": [
+        "purple sunbird"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Mulberries drop along the Canal banks",
+      "notice": "Look for children with purple hands shaking the low branches over the grass.",
+      "phenomena": [
+        "mulberries ripe",
+        "warm afternoons"
+      ],
+      "flora": [
+        "white mulberry",
+        "black mulberry"
+      ],
+      "fauna": [
+        "common myna"
+      ],
+      "energy": "harvest"
+    },
+    "14": {
+      "name": "Loquats turn gold in bungalow gardens",
+      "notice": "Look for downy orange clusters among stiff dark leaves, and tooth marks from bats.",
+      "phenomena": [
+        "loquat season",
+        "rising heat"
+      ],
+      "flora": [
+        "loquat"
+      ],
+      "fauna": [
+        "fruit bat"
+      ],
+      "energy": "harvest"
+    },
+    "15": {
+      "name": "Wheat stands ready for the sickle",
+      "notice": "Look at the edge of the city for pale gold fields rustling in dry wind.",
+      "phenomena": [
+        "wheat ripe",
+        "warm dry wind"
+      ],
+      "flora": [
+        "wheat"
+      ],
+      "fauna": [
+        "house sparrow"
+      ],
+      "energy": "harvest"
+    },
+    "16": {
+      "name": "Straw dust gilds the evening light",
+      "notice": "Notice chaff in the air and the scratch of it at the back of your throat.",
+      "phenomena": [
+        "wheat threshing",
+        "hazy sunsets"
+      ],
+      "flora": [
+        "wheat"
+      ],
+      "fauna": [
+        "cattle egret"
+      ],
+      "energy": "harvest"
+    },
+    "17": {
+      "name": "Sukh chain flowers sprinkle the footpaths",
+      "notice": "Look beneath the shade trees for small lilac pea flowers swept into drifts.",
+      "phenomena": [
+        "pongamia flower fall",
+        "hot noons"
+      ],
+      "flora": [
+        "pongamia"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Koels take over the mango trees",
+      "notice": "Listen from Model Town gardens for a whistle that starts well before sunrise.",
+      "phenomena": [
+        "koel calls",
+        "brief cooler spell"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "fauna": [
+        "Asian koel"
+      ],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Motia buds whiten the evening bracelets",
+      "notice": "Smell gajray sold in wet cloth at crossings as the light fades.",
+      "phenomena": [
+        "jasmine season",
+        "dry warm nights"
+      ],
+      "flora": [
+        "motia jasmine"
+      ],
+      "energy": "build"
+    },
+    "20": {
+      "name": "Amaltas hangs lanterns over Mall Road",
+      "notice": "Look for clear yellow chains against dark brick and stand below in the humming shade.",
+      "phenomena": [
+        "amaltas in flower",
+        "strong sun"
+      ],
+      "flora": [
+        "amaltas"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Hot wind empties the noon streets",
+      "notice": "Feel the loo dry your eyes and watch dogs sleep beneath parked carts.",
+      "phenomena": [
+        "loo wind",
+        "fierce heat"
+      ],
+      "fauna": [
+        "street dog"
+      ],
+      "energy": "wait"
+    },
+    "22": {
+      "name": "Falsa juice stains the glass purple",
+      "notice": "Look for small berries heaped under wet sacking and taste them sour with salt.",
+      "phenomena": [
+        "falsa season",
+        "scorching afternoons"
+      ],
+      "flora": [
+        "falsa"
+      ],
+      "energy": "harvest"
+    },
+    "23": {
+      "name": "Boys leap into the brown Canal",
+      "notice": "Listen for splashes and shouts under the willows when the pavement burns.",
+      "phenomena": [
+        "canal swimming",
+        "blazing sun"
+      ],
+      "flora": [
+        "weeping willow"
+      ],
+      "energy": "rest"
+    },
+    "24": {
+      "name": "A dust storm yellows the afternoon",
+      "notice": "Watch the tree tops bend before you hear it, then taste grit on your lips.",
+      "phenomena": [
+        "dust storm",
+        "sudden dark"
+      ],
+      "flora": [
+        "eucalyptus"
+      ],
+      "fauna": [
+        "black kite"
+      ],
+      "energy": "turn"
+    },
+    "25": {
+      "name": "Melons cool in tubs of water",
+      "notice": "Smell a ripe kharbuza at the stem and listen for the hollow knock of watermelon.",
+      "phenomena": [
+        "melon season",
+        "hot nights"
+      ],
+      "flora": [
+        "muskmelon",
+        "watermelon"
+      ],
+      "energy": "harvest"
+    },
+    "26": {
+      "name": "Parakeets raid the reddening dates",
+      "notice": "Listen for screeches around the palm crowns and look for dropped half eaten fruit.",
+      "phenomena": [
+        "date ripening",
+        "white sky"
+      ],
+      "flora": [
+        "date palm"
+      ],
+      "fauna": [
+        "rose ringed parakeet"
+      ],
+      "energy": "harvest"
+    },
+    "27": {
+      "name": "Fans stir the thick night air",
+      "notice": "Notice the sheets still warm at midnight and every leaf outside quite motionless.",
+      "phenomena": [
+        "stifling nights",
+        "rising humidity"
+      ],
+      "fauna": [
+        "spotted owlet"
+      ],
+      "energy": "wait"
+    },
+    "28": {
+      "name": "Pre monsoon clouds bruise the horizon",
+      "notice": "Look east for blue black towers and feel cool air run out ahead of them.",
+      "phenomena": [
+        "gust fronts",
+        "scattered showers"
+      ],
+      "flora": [
+        "neem"
+      ],
+      "fauna": [
+        "black kite"
+      ],
+      "energy": "wait"
+    },
+    "29": {
+      "name": "Jaman trees drop their inky fruit",
+      "notice": "Look for purple splashes on the road and men with long poles in the branches.",
+      "phenomena": [
+        "jaman fruit fall",
+        "steamy air"
+      ],
+      "flora": [
+        "jaman"
+      ],
+      "fauna": [
+        "common myna"
+      ],
+      "energy": "harvest"
+    },
+    "30": {
+      "name": "The rains drum on Lahore's rooftops",
+      "notice": "Listen from a top floor in the Walled City as the first long shower arrives.",
+      "phenomena": [
+        "monsoon arriving",
+        "wet brick scent"
+      ],
+      "flora": [
+        "peepal"
+      ],
+      "fauna": [
+        "house crow"
+      ],
+      "energy": "turn"
+    },
+    "31": {
+      "name": "Pakoras fry while the gutters run",
+      "notice": "Smell hot oil, gram flour and mint drifting out between bursts of rain.",
+      "phenomena": [
+        "monsoon showers",
+        "running drains"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Red velvet mites cross damp soil",
+      "notice": "Look closely at bare ground after rain for tiny scarlet cushions on legs.",
+      "phenomena": [
+        "damp soil",
+        "humid sun"
+      ],
+      "fauna": [
+        "red velvet mite"
+      ],
+      "energy": "build"
+    },
+    "33": {
+      "name": "Chaunsa mangoes sweeten the hot nights",
+      "notice": "Smell the fruit chilling in a bucket and notice how little fibre meets your teeth.",
+      "phenomena": [
+        "Chaunsa season",
+        "sticky warmth"
+      ],
+      "flora": [
+        "Chaunsa mango"
+      ],
+      "energy": "harvest"
+    },
+    "34": {
+      "name": "Frogs call from the flooded lawns",
+      "notice": "Listen near any low park after dark for croaks starting and stopping together.",
+      "phenomena": [
+        "frog chorus",
+        "puddled grass"
+      ],
+      "flora": [
+        "grass"
+      ],
+      "fauna": [
+        "Indian bullfrog"
+      ],
+      "energy": "build"
+    },
+    "35": {
+      "name": "Rain streams down the old sandstone",
+      "notice": "Look at the Badshahi Mosque courtyard for red walls doubled in standing water.",
+      "phenomena": [
+        "heavy showers",
+        "wet reflections"
+      ],
+      "fauna": [
+        "rock pigeon"
+      ],
+      "energy": "rest"
+    },
+    "36": {
+      "name": "The Ravi fills its wide bed",
+      "notice": "Look from the old bridge at silt brown water covering the sandbanks of spring.",
+      "phenomena": [
+        "river rising",
+        "monsoon silt"
+      ],
+      "flora": [
+        "kans grass"
+      ],
+      "fauna": [
+        "black kite"
+      ],
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Roasted corn smokes beside the Canal",
+      "notice": "Smell challi charring and hear the fan flapping over the coals.",
+      "phenomena": [
+        "corn season",
+        "close evenings"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "harvest"
+    },
+    "38": {
+      "name": "Crickets fill the pauses between showers",
+      "notice": "Listen after midnight for a steady trill from hedges and drains.",
+      "phenomena": [
+        "insect chorus",
+        "damp nights"
+      ],
+      "flora": [
+        "grass"
+      ],
+      "fauna": [
+        "field cricket"
+      ],
+      "energy": "build"
+    },
+    "39": {
+      "name": "Bats stream out of Lawrence Gardens",
+      "notice": "Stand near the tall trees at dusk and watch broad wings cross the last light.",
+      "phenomena": [
+        "bat flight at dusk",
+        "humid sky"
+      ],
+      "fauna": [
+        "Indian flying fox"
+      ],
+      "energy": "build"
+    },
+    "40": {
+      "name": "Dragonflies skim the green cricket grounds",
+      "notice": "Watch the outfield at dusk for dozens hunting low over the new grass.",
+      "phenomena": [
+        "dragonfly swarms",
+        "fresh growth"
+      ],
+      "flora": [
+        "grass"
+      ],
+      "fauna": [
+        "wandering glider dragonfly"
+      ],
+      "energy": "build"
+    },
+    "41": {
+      "name": "Rice fields shine emerald toward Muridke",
+      "notice": "Look for flat green squares edged with water and white egrets standing still.",
+      "phenomena": [
+        "paddy growing",
+        "broken cloud"
+      ],
+      "flora": [
+        "basmati rice"
+      ],
+      "fauna": [
+        "cattle egret",
+        "little egret"
+      ],
+      "energy": "build"
+    },
+    "42": {
+      "name": "Late monsoon rain cools the evenings",
+      "notice": "Notice the first night when the breeze through the window is enough.",
+      "phenomena": [
+        "late monsoon rain",
+        "cooler nights"
+      ],
+      "flora": [
+        "neem"
+      ],
+      "fauna": [
+        "house gecko"
+      ],
+      "energy": "turn"
+    },
+    "43": {
+      "name": "Guavas from Sharaqpur scent the carts",
+      "notice": "Smell the ripe fruit across the road and look for pale green skins turning yellow.",
+      "phenomena": [
+        "guava season",
+        "sun and cloud"
+      ],
+      "flora": [
+        "guava"
+      ],
+      "fauna": [
+        "rose ringed parakeet"
+      ],
+      "energy": "harvest"
+    },
+    "44": {
+      "name": "Kans plumes whiten the Ravi banks",
+      "notice": "Look for tall silky grass leaning over sand where floodwater stood.",
+      "phenomena": [
+        "kans in flower",
+        "falling river"
+      ],
+      "flora": [
+        "kans grass"
+      ],
+      "fauna": [
+        "baya weaver"
+      ],
+      "energy": "turn"
+    },
+    "45": {
+      "name": "The damp leaves the plaster walls",
+      "notice": "Touch old brick that sweated all summer and find it chalky again.",
+      "phenomena": [
+        "monsoon withdrawal",
+        "drier wind"
+      ],
+      "fauna": [
+        "house sparrow"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Hot days end in lighter nights",
+      "notice": "Notice the gap between noon and midnight widening after weeks of sameness.",
+      "phenomena": [
+        "wide daily range",
+        "clear stars"
+      ],
+      "fauna": [
+        "spotted owlet"
+      ],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Swallows line the wires toward Kasur",
+      "notice": "Look for small birds spaced like notes above the canals and rice fields.",
+      "phenomena": [
+        "swallow passage",
+        "hazy sun"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "An early autumn shower scrubs the sky",
+      "notice": "Look for washed leaves and sharp minaret edges once the thunder passes.",
+      "phenomena": [
+        "autumn thundershower",
+        "clean air"
+      ],
+      "flora": [
+        "peepal"
+      ],
+      "fauna": [
+        "house crow"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Night jasmine drops beside the steps",
+      "notice": "Look at dawn for white flowers with orange stems and lift one to smell.",
+      "phenomena": [
+        "har singhar flower fall",
+        "mild mornings"
+      ],
+      "flora": [
+        "night jasmine"
+      ],
+      "energy": "turn"
+    },
+    "50": {
+      "name": "Alstonia blossom weighs on the evening",
+      "notice": "Notice a thick sweet scent along planted avenues and look up for greenish clusters.",
+      "phenomena": [
+        "alstonia in flower",
+        "still nights"
+      ],
+      "flora": [
+        "alstonia"
+      ],
+      "energy": "turn"
+    },
+    "51": {
+      "name": "Basmati sheaves dry in the stubble",
+      "notice": "Smell the nutty straw beyond the ring road as cut rice lies in rows.",
+      "phenomena": [
+        "basmati harvest",
+        "dry days"
+      ],
+      "flora": [
+        "basmati rice"
+      ],
+      "fauna": [
+        "cattle egret"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Boiled singharay steam on evening carts",
+      "notice": "Look for black horned water chestnuts split open to show their floury white hearts.",
+      "phenomena": [
+        "water chestnut season",
+        "cool dusk"
+      ],
+      "flora": [
+        "water chestnut"
+      ],
+      "energy": "harvest"
+    },
+    "53": {
+      "name": "Smoke blurs the far minarets",
+      "notice": "Notice the skyline lose a layer each day as wind drops and fields burn.",
+      "phenomena": [
+        "crop smoke",
+        "weak wind"
+      ],
+      "fauna": [
+        "black kite"
+      ],
+      "energy": "wait"
+    },
+    "54": {
+      "name": "The sun sets as a copper coin",
+      "notice": "Look west before evening, when smog swallows the light above the rooftops.",
+      "phenomena": [
+        "smog",
+        "dim sunset"
+      ],
+      "fauna": [
+        "rock pigeon"
+      ],
+      "energy": "wait"
+    },
+    "55": {
+      "name": "Dew gathers on the Shalimar lawns",
+      "notice": "Look for beads along each grass blade before the pale sun finds them.",
+      "phenomena": [
+        "morning dew",
+        "quiet haze"
+      ],
+      "flora": [
+        "grass"
+      ],
+      "fauna": [
+        "hoopoe"
+      ],
+      "energy": "turn"
+    },
+    "56": {
+      "name": "Farmers sow wheat into cool earth",
+      "notice": "Look for freshly combed brown fields on the city's edge and birds following behind.",
+      "phenomena": [
+        "wheat sowing",
+        "turned soil"
+      ],
+      "flora": [
+        "wheat"
+      ],
+      "fauna": [
+        "common myna",
+        "cattle egret"
+      ],
+      "energy": "build"
+    },
+    "57": {
+      "name": "Peanut carts glow after sunset",
+      "notice": "Look for a small fire under the pan and hear warm shells crackle in paper.",
+      "phenomena": [
+        "roasting peanuts",
+        "chilly evenings"
+      ],
+      "flora": [
+        "peanut"
+      ],
+      "energy": "harvest"
+    },
+    "58": {
+      "name": "Poplar leaves yellow and spin down",
+      "notice": "Listen for the papery rattle of tall roadside poplars losing their last cover.",
+      "phenomena": [
+        "poplar leaf fall",
+        "cold dawns"
+      ],
+      "flora": [
+        "poplar"
+      ],
+      "energy": "turn"
+    },
+    "59": {
+      "name": "Chrysanthemums crowd the Racecourse terraces",
+      "notice": "Look for pots of incurved white, rust and yellow heads lined up in rows.",
+      "phenomena": [
+        "chrysanthemums at peak",
+        "soft light"
+      ],
+      "flora": [
+        "chrysanthemum"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "60": {
+      "name": "Quilts come down from the trunks",
+      "notice": "Smell camphor and cotton as razais hang over balconies in weak sunshine.",
+      "phenomena": [
+        "cold nights",
+        "airing quilts"
+      ],
+      "energy": "rest"
+    },
+    "61": {
+      "name": "Mustard greens sell in tall bundles",
+      "notice": "Look for dark saag stacked beside bathu, still wet from the fields.",
+      "phenomena": [
+        "saag season",
+        "light winter rain"
+      ],
+      "flora": [
+        "mustard greens",
+        "bathua"
+      ],
+      "energy": "harvest"
+    },
+    "62": {
+      "name": "Kinnows light the grey fruit stalls",
+      "notice": "Peel one outdoors and notice the bright scent cut through smoke and cold.",
+      "phenomena": [
+        "kinnow season",
+        "dull mornings"
+      ],
+      "flora": [
+        "kinnow"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Fish fries hiss on cold corners",
+      "notice": "Smell carom and gram flour from pans of rohu as breath clouds under the bulbs.",
+      "phenomena": [
+        "cold evenings",
+        "frying smoke"
+      ],
+      "fauna": [
+        "rohu"
+      ],
+      "energy": "rest"
+    },
+    "64": {
+      "name": "Mulberry branches stand bare over water",
+      "notice": "Look at knotted dark limbs mirrored in the Canal now that their leaves are gone.",
+      "phenomena": [
+        "bare branches",
+        "low mist"
+      ],
+      "flora": [
+        "white mulberry"
+      ],
+      "fauna": [
+        "white throated kingfisher"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Fog closes the road to Sheikhupura",
+      "notice": "Listen for horns before you see lamps, and give every journey more time.",
+      "phenomena": [
+        "dense fog",
+        "hidden sun"
+      ],
+      "fauna": [
+        "house crow"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Pink tea warms the coldest afternoons",
+      "notice": "Look for salted rose coloured chai topped with crushed nuts in old city stalls.",
+      "phenomena": [
+        "cold foggy days",
+        "steam"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "The noon chill keeps coats buttoned",
+      "notice": "Notice how little difference midday makes when the sun never clears the fog.",
+      "phenomena": [
+        "cold day",
+        "lingering fog"
+      ],
+      "fauna": [
+        "rock pigeon"
+      ],
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Bare hands crowd the coal braziers",
+      "notice": "Look for a ring of faces lit from below outside shops and guard huts.",
+      "phenomena": [
+        "coldest nights",
+        "coal smoke"
+      ],
+      "fauna": [
+        "street dog"
+      ],
+      "energy": "rest"
+    },
+    "69": {
+      "name": "Carrot halwa steams in copper pans",
+      "notice": "Smell ghee, cardamom and red carrots as you pass the lit sweetshop window.",
+      "phenomena": [
+        "carrot season",
+        "cold nights"
+      ],
+      "flora": [
+        "red carrot"
+      ],
+      "energy": "harvest"
+    },
+    "70": {
+      "name": "Mustard flowers brighten the misty fields",
+      "notice": "Look toward the border villages for yellow strips glowing through thin fog.",
+      "phenomena": [
+        "mustard in flower",
+        "lifting mist"
+      ],
+      "flora": [
+        "mustard"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "71": {
+      "name": "Sun returns to rooftops and courtyards",
+      "notice": "Look for charpoys turned to the light and oranges being peeled in company.",
+      "phenomena": [
+        "sunny breaks",
+        "milder noons"
+      ],
+      "fauna": [
+        "house sparrow"
+      ],
+      "energy": "turn"
+    },
+    "72": {
+      "name": "Winter showers rinse the last fog",
+      "notice": "Notice the Canal trees sharp and dripping, with buds already swelling.",
+      "phenomena": [
+        "winter rain",
+        "clear air"
+      ],
+      "flora": [
+        "white mulberry"
+      ],
+      "fauna": [
+        "common chiffchaff"
+      ],
+      "energy": "turn"
+    }
+  }
+}

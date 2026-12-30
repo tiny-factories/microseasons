@@ -1,0 +1,11 @@
+{
+  "id": "south_asia",
+  "name": "South Asia",
+  "bounds": { "minLat": 8, "maxLat": 35, "minLon": 68, "maxLon": 92 },
+  "ko": {
+    "1": { "phenomena": ["dry winter haze", "cool mornings"], "localWeatherCue": "Smog lifts by afternoon" },
+    "14": { "phenomena": ["mango bloom"], "localFlora": ["mango trees", "jacaranda"], "localFauna": ["rose-ringed parakeet"] },
+    "33": { "phenomena": ["monsoon break"], "localWeatherCue": "Pre-monsoon heat builds" },
+    "49": { "phenomena": ["post-monsoon clarity"], "localFlora": ["marigold festival"], "localWeatherCue": "Crisp dry air returns" }
+  }
+}

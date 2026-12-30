@@ -1,0 +1,832 @@
+{
+  "id": "mexico-city",
+  "name": "Mexico City",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:43.164Z",
+  "seasons": {
+    "1": {
+      "name": "Colorín flowers redden the bare branches",
+      "notice": "Look for red, blade shaped flowers on leafless colorín trees along medians and park edges.",
+      "phenomena": [
+        "colorín bloom",
+        "cool clear mornings"
+      ],
+      "flora": [
+        "colorín"
+      ],
+      "energy": "turn"
+    },
+    "2": {
+      "name": "Afternoon gusts lift the lakebed dust",
+      "notice": "Look east after lunch for a tan smudge over the old bed of Lake Texcoco.",
+      "phenomena": [
+        "afternoon wind",
+        "blowing dust"
+      ],
+      "energy": "turn"
+    },
+    "3": {
+      "name": "New leaves brighten the ash trees",
+      "notice": "Look up at street ashes, where bare grey crowns are turning a soft yellow green.",
+      "phenomena": [
+        "ash leaf out",
+        "warm afternoons"
+      ],
+      "flora": [
+        "shamel ash"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "A stray shower settles the dust",
+      "notice": "Smell the pavement if a brief shower comes; it is dry again within hours.",
+      "phenomena": [
+        "stray shower",
+        "wet pavement smell"
+      ],
+      "energy": "wait"
+    },
+    "5": {
+      "name": "The first jacarandas open violet",
+      "notice": "Scan the avenues for one or two early trees showing violet at the crown.",
+      "phenomena": [
+        "first jacaranda bloom",
+        "dry air"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "House finches sing from the wires",
+      "notice": "Listen in the morning for a quick, tumbling warble from a red chested bird.",
+      "phenomena": [
+        "dawn birdsong",
+        "warm afternoons"
+      ],
+      "fauna": [
+        "house finch"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Whole avenues turn jacaranda violet",
+      "notice": "Walk under the jacarandas of Roma, Condesa or Reforma while the crowns are fullest.",
+      "phenomena": [
+        "peak jacaranda bloom",
+        "strong sun"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "build"
+    },
+    "8": {
+      "name": "Bees work the jacaranda crowns",
+      "notice": "Stand beneath a jacaranda at noon and listen for the hum above you.",
+      "phenomena": [
+        "humming crowns",
+        "falling petals"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Barn swallows skim the canals again",
+      "notice": "Look low over the water at Xochimilco for fork tailed birds hunting insects.",
+      "phenomena": [
+        "swallows hunting",
+        "light wind"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "10": {
+      "name": "Fallen jacaranda carpets the pavements",
+      "notice": "Look down on side streets, where violet petals cover the kerbs and parked cars.",
+      "phenomena": [
+        "petal fall",
+        "warm afternoons"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Haze swallows the volcanoes by noon",
+      "notice": "Look southeast at sunrise for Popocatépetl, then look again at midday when haze hides it.",
+      "phenomena": [
+        "spring haze",
+        "weak wind"
+      ],
+      "energy": "wait"
+    },
+    "12": {
+      "name": "Silk oaks lift their orange combs",
+      "notice": "Look high in tall ferny trees for stiff orange flowers dripping with nectar.",
+      "phenomena": [
+        "silk oak bloom",
+        "hot dry afternoons"
+      ],
+      "flora": [
+        "silk oak"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Afternoon clouds pile over the Ajusco",
+      "notice": "Watch the southern mountains after three o'clock for tall white clouds that may not break.",
+      "phenomena": [
+        "building clouds",
+        "distant thunder"
+      ],
+      "energy": "wait"
+    },
+    "14": {
+      "name": "A passing storm cools the evening",
+      "notice": "Feel for a cold gust after the heat, and listen for brief hail on tin roofs.",
+      "phenomena": [
+        "brief storm",
+        "cool gust"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "Jacarandas trade flowers for ferny leaves",
+      "notice": "Look for fine green fronds filling the crowns where violet flowers hung last month.",
+      "phenomena": [
+        "jacaranda leaf out",
+        "warm air"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "turn"
+    },
+    "16": {
+      "name": "Southern magnolias open their white bowls",
+      "notice": "Put your nose near a low magnolia bloom; it smells of lemon and cream.",
+      "phenomena": [
+        "magnolia bloom",
+        "scattered showers"
+      ],
+      "flora": [
+        "southern magnolia"
+      ],
+      "energy": "build"
+    },
+    "17": {
+      "name": "Lawns bleach under the hottest sun",
+      "notice": "Look at unwatered camellones, where the grass has gone the colour of straw.",
+      "phenomena": [
+        "dry lawns",
+        "hot afternoons",
+        "ozone haze"
+      ],
+      "energy": "wait"
+    },
+    "18": {
+      "name": "Mameys soften in the market stalls",
+      "notice": "Look for a cut mamey on the stall, salmon red against its rough brown skin.",
+      "phenomena": [
+        "peak heat",
+        "mamey harvest"
+      ],
+      "flora": [
+        "mamey"
+      ],
+      "energy": "harvest"
+    },
+    "19": {
+      "name": "Hot afternoons end in thunder",
+      "notice": "Listen for the first rumble around five, often well before any rain arrives.",
+      "phenomena": [
+        "afternoon thunder",
+        "scattered showers"
+      ],
+      "energy": "turn"
+    },
+    "20": {
+      "name": "Prickly pear flowers open yellow",
+      "notice": "Look for silky yellow or orange cups along the edges of nopal pads.",
+      "phenomena": [
+        "nopal bloom",
+        "passing showers"
+      ],
+      "flora": [
+        "prickly pear"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "The noon sun stands overhead",
+      "notice": "Find a lamp post at solar noon, around half past twelve; its shadow nearly disappears.",
+      "phenomena": [
+        "zenith sun",
+        "hot midday"
+      ],
+      "energy": "turn"
+    },
+    "22": {
+      "name": "Afternoon rains settle into a habit",
+      "notice": "Carry an umbrella after four, and smell the wet volcanic soil in the parks.",
+      "phenomena": [
+        "afternoon rain",
+        "wet earth smell"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Weeds sprout in every pavement crack",
+      "notice": "Look along kerbs and tree pits for tiny green rosettes that were not there last week.",
+      "phenomena": [
+        "new sprouts",
+        "damp soil"
+      ],
+      "flora": [
+        "purslane",
+        "amaranth"
+      ],
+      "energy": "build"
+    },
+    "24": {
+      "name": "Privets scent the evening streets",
+      "notice": "Smell for heavy sweetness after dark, then find the creamy sprays of the trueno tree.",
+      "phenomena": [
+        "privet bloom",
+        "mild evenings"
+      ],
+      "flora": [
+        "glossy privet"
+      ],
+      "fauna": [
+        "moths"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Mangoes heap the corner fruit stalls",
+      "notice": "Follow the resinous smell to the crates; yellow ataulfos are small, flat and very sweet.",
+      "phenomena": [
+        "mango harvest",
+        "humid afternoons"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "harvest"
+    },
+    "26": {
+      "name": "Small dark capulín cherries reach the markets",
+      "notice": "Look for baskets of near black wild cherries sold by the measure, tart near the stone.",
+      "phenomena": [
+        "capulín harvest",
+        "afternoon showers"
+      ],
+      "flora": [
+        "capulín"
+      ],
+      "energy": "harvest"
+    },
+    "27": {
+      "name": "Hail rattles the tin roofs",
+      "notice": "Listen for the pitch of the rain to harden, then look for white pellets in gutters.",
+      "phenomena": [
+        "hail",
+        "thunderstorm"
+      ],
+      "energy": "build"
+    },
+    "28": {
+      "name": "Long days vanish behind grey cloud",
+      "notice": "Notice how the year's longest days end early under a thick afternoon ceiling.",
+      "phenomena": [
+        "solstice light",
+        "steady cloud"
+      ],
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Rain falls every single afternoon",
+      "notice": "Watch street corners flood ankle deep, then drain away before the evening is out.",
+      "phenomena": [
+        "daily rain",
+        "street flooding"
+      ],
+      "energy": "wait"
+    },
+    "30": {
+      "name": "The canals of Xochimilco turn green",
+      "notice": "Look at the chinampa banks, where willows, reeds and young crops stand at their brightest.",
+      "phenomena": [
+        "lush growth",
+        "damp air"
+      ],
+      "flora": [
+        "ahuejote willow",
+        "reeds"
+      ],
+      "fauna": [
+        "great egret"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Snails cross the wet garden walls",
+      "notice": "Look on damp walls and leaves early, before the sun dries their silver trails.",
+      "phenomena": [
+        "wet mornings",
+        "snail trails"
+      ],
+      "fauna": [
+        "garden snail"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Dahlias open in the city gardens",
+      "notice": "Look in parks and markets for the big layered blooms of Mexico's national flower.",
+      "phenomena": [
+        "dahlia bloom",
+        "cool rain"
+      ],
+      "flora": [
+        "dahlia"
+      ],
+      "energy": "build"
+    },
+    "33": {
+      "name": "Forest mushrooms arrive from the mountain slopes",
+      "notice": "Look for trays of orange, blue and brown fungi carried down from the pine woods.",
+      "phenomena": [
+        "mushroom season",
+        "damp forests"
+      ],
+      "flora": [
+        "oyamel fir",
+        "pine"
+      ],
+      "energy": "harvest"
+    },
+    "34": {
+      "name": "A second overhead sun hides behind cloud",
+      "notice": "If the clouds part near half past twelve, check whether your shadow is under your feet.",
+      "phenomena": [
+        "zenith sun",
+        "broken cloud"
+      ],
+      "energy": "wait"
+    },
+    "35": {
+      "name": "Moss thickens on the lava stone",
+      "notice": "Touch the dark volcanic walls of Coyoacán or San Ángel, now soft and green.",
+      "phenomena": [
+        "moss growth",
+        "saturated air"
+      ],
+      "flora": [
+        "moss",
+        "ferns"
+      ],
+      "energy": "rest"
+    },
+    "36": {
+      "name": "Squash blossoms fill the market baskets",
+      "notice": "Look for bundles of orange trumpets, still damp, sold beside corn and green herbs.",
+      "phenomena": [
+        "squash bloom",
+        "rainy afternoons"
+      ],
+      "flora": [
+        "squash"
+      ],
+      "energy": "harvest"
+    },
+    "37": {
+      "name": "Black huitlacoche swells on the corn",
+      "notice": "Look for ears with silvery grey galls at the markets, soft and smelling of earth.",
+      "phenomena": [
+        "corn fungus season",
+        "damp fields"
+      ],
+      "flora": [
+        "corn"
+      ],
+      "energy": "harvest"
+    },
+    "38": {
+      "name": "Crickets call between the evening showers",
+      "notice": "Listen at park edges after the rain stops, when the chirping starts from the grass.",
+      "phenomena": [
+        "cricket song",
+        "wet evenings"
+      ],
+      "fauna": [
+        "cricket"
+      ],
+      "energy": "rest"
+    },
+    "39": {
+      "name": "Morning sun, thunderheads by four",
+      "notice": "Do your walking early; watch white towers darken over the southern hills after lunch.",
+      "phenomena": [
+        "clear mornings",
+        "afternoon thunderheads"
+      ],
+      "energy": "wait"
+    },
+    "40": {
+      "name": "Low cloud wraps the southern peaks",
+      "notice": "Look toward the Ajusco after rain, when torn white cloud hangs on the forest.",
+      "phenomena": [
+        "mountain cloud",
+        "cool rain"
+      ],
+      "flora": [
+        "pine"
+      ],
+      "energy": "rest"
+    },
+    "41": {
+      "name": "Prickly pears ripen green and red",
+      "notice": "Look for peeled tunas on street carts, cold, seedy and sweet as melon.",
+      "phenomena": [
+        "tuna harvest",
+        "showers"
+      ],
+      "flora": [
+        "prickly pear"
+      ],
+      "energy": "harvest"
+    },
+    "42": {
+      "name": "Tender corn steams on the corners",
+      "notice": "Smell for boiled elote and epazote on the evening air after rain.",
+      "phenomena": [
+        "fresh corn harvest",
+        "steady rain"
+      ],
+      "flora": [
+        "corn",
+        "epazote"
+      ],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "Wild cosmos open pink on roadsides",
+      "notice": "Look on vacant lots and the highway verges for thin stemmed pink daisies nodding.",
+      "phenomena": [
+        "cosmos bloom",
+        "daily showers"
+      ],
+      "flora": [
+        "wild cosmos"
+      ],
+      "energy": "build"
+    },
+    "44": {
+      "name": "Yellow pericón scents the hill slopes",
+      "notice": "Crush a small yellow flower head from the market; it smells strongly of anise.",
+      "phenomena": [
+        "pericón bloom",
+        "damp hillsides"
+      ],
+      "flora": [
+        "pericón"
+      ],
+      "energy": "harvest"
+    },
+    "45": {
+      "name": "Small warblers slip back into the ashes",
+      "notice": "Watch the street trees for tiny restless yellow birds flicking from leaf to leaf.",
+      "phenomena": [
+        "autumn migration",
+        "softening light"
+      ],
+      "fauna": [
+        "Wilson's warbler"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "Hummingbirds guard the red salvias",
+      "notice": "Listen for a sharp chatter near garden sages as one hummingbird chases off another.",
+      "phenomena": [
+        "salvia bloom",
+        "showers easing"
+      ],
+      "flora": [
+        "salvia"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "Sunbreaks lengthen between the storms",
+      "notice": "Notice whole mornings of deep blue sky, washed clean by the previous evening's rain.",
+      "phenomena": [
+        "clear mornings",
+        "later showers"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Last heavy rains drum the rooftops",
+      "notice": "Listen tonight; the season of long afternoon rain is close to breaking.",
+      "phenomena": [
+        "late rains",
+        "full gutters"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Cempasúchil rows glow in Xochimilco",
+      "notice": "Smell the sharp, resinous leaves of the marigolds as the nurseries fill with orange.",
+      "phenomena": [
+        "marigold bloom",
+        "cool showers"
+      ],
+      "flora": [
+        "cempasúchil"
+      ],
+      "energy": "harvest"
+    },
+    "50": {
+      "name": "The rains thin to a few drops",
+      "notice": "Check the afternoon sky; clouds still gather, but many days now end without a shower.",
+      "phenomena": [
+        "fading rains",
+        "cool nights"
+      ],
+      "energy": "turn"
+    },
+    "51": {
+      "name": "Velvety cockscomb deepens to wine red",
+      "notice": "Look at flower stalls for folded crimson heads that feel like plush.",
+      "phenomena": [
+        "cockscomb bloom",
+        "mild afternoons"
+      ],
+      "flora": [
+        "cockscomb"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Autumn air sharpens the volcano ridges",
+      "notice": "Look southeast at first light for the clean outlines of Popocatépetl and Iztaccíhuatl.",
+      "phenomena": [
+        "clear air",
+        "cool dawns"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Marigold petals trail through the streets",
+      "notice": "Follow the scent of cempasúchil, strongest at dusk on doorsteps and market paving.",
+      "phenomena": [
+        "marigold scent",
+        "cool evenings"
+      ],
+      "flora": [
+        "cempasúchil"
+      ],
+      "energy": "harvest"
+    },
+    "54": {
+      "name": "Grass begins to yellow in the sun",
+      "notice": "Look at the camellones, where rain fed green is fading first on the high spots.",
+      "phenomena": [
+        "drying grass",
+        "strong sun"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Mandarins and guavas perfume the stalls",
+      "notice": "Breathe in near a crate of small yellow guavas; one bag will scent a kitchen.",
+      "phenomena": [
+        "citrus harvest",
+        "guava harvest"
+      ],
+      "flora": [
+        "mandarin",
+        "guava"
+      ],
+      "energy": "harvest"
+    },
+    "56": {
+      "name": "Ducks gather on the park lakes",
+      "notice": "Look among the residents at Chapultepec or Xochimilco for northern ducks newly arrived.",
+      "phenomena": [
+        "winter arrivals",
+        "cool mornings"
+      ],
+      "fauna": [
+        "northern shoveler",
+        "American coot"
+      ],
+      "energy": "turn"
+    },
+    "57": {
+      "name": "Sweetgums turn red along the avenues",
+      "notice": "Look for star shaped leaves going scarlet and plum while nearby trees stay green.",
+      "phenomena": [
+        "leaf colour",
+        "dry sunshine"
+      ],
+      "flora": [
+        "sweetgum"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "The earliest dusk of the year falls",
+      "notice": "Notice the sun gone by six, with a quick chill as soon as it sets.",
+      "phenomena": [
+        "early sunset",
+        "evening chill"
+      ],
+      "energy": "turn"
+    },
+    "59": {
+      "name": "Cold northern air pulls down grey cloud",
+      "notice": "Feel for a raw, damp wind when a norte from the Gulf spills over the mountains.",
+      "phenomena": [
+        "cold front",
+        "grey sky"
+      ],
+      "energy": "rest"
+    },
+    "60": {
+      "name": "Poinsettias redden the nursery rows",
+      "notice": "Look for the flower stalls turning scarlet, and find the tiny yellow blooms at each centre.",
+      "phenomena": [
+        "poinsettia colour",
+        "cool nights"
+      ],
+      "flora": [
+        "poinsettia"
+      ],
+      "energy": "build"
+    },
+    "61": {
+      "name": "Tejocotes simmer with cane and guava",
+      "notice": "Smell for hot fruit punch from street pots, with small orange tejocotes bobbing whole.",
+      "phenomena": [
+        "tejocote harvest",
+        "cold evenings"
+      ],
+      "flora": [
+        "tejocote",
+        "sugar cane",
+        "guava"
+      ],
+      "energy": "harvest"
+    },
+    "62": {
+      "name": "Romeritos grow green on the chinampas",
+      "notice": "Look for bundles of needle leaved greens in the markets, tasting faintly of salt.",
+      "phenomena": [
+        "winter greens",
+        "cool sun"
+      ],
+      "flora": [
+        "romeritos"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Cold morning air traps the smoke",
+      "notice": "Look across the valley at eight; a brown layer sits below the clean blue sky.",
+      "phenomena": [
+        "thermal inversion",
+        "still mornings"
+      ],
+      "energy": "wait"
+    },
+    "64": {
+      "name": "Grackles crowd the plaza trees at dusk",
+      "notice": "Listen at sunset for whistles, creaks and clatter as hundreds of black birds settle.",
+      "phenomena": [
+        "evening roost",
+        "short days"
+      ],
+      "fauna": [
+        "great tailed grackle"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Breath shows at the bus stops",
+      "notice": "Step out before sunrise and watch your breath on one of the year's coldest mornings.",
+      "phenomena": [
+        "cold dawns",
+        "dry air"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "A quieter city uncovers the volcanoes",
+      "notice": "Look for white peaks on the eastern horizon while traffic is light and mornings are clear.",
+      "phenomena": [
+        "clear views",
+        "cool nights"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Ash leaves drift into the gutters",
+      "notice": "Listen for the dry scrape of leaves on pavement under the big street ashes.",
+      "phenomena": [
+        "leaf fall",
+        "dry wind"
+      ],
+      "flora": [
+        "shamel ash"
+      ],
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Aloes send up orange spikes",
+      "notice": "Look in rocky gardens for tall candles of orange tubes, and wait for a hummingbird.",
+      "phenomena": [
+        "aloe bloom",
+        "cool sun"
+      ],
+      "flora": [
+        "aloe"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "69": {
+      "name": "The sun rises its latest",
+      "notice": "Notice how dim it still is at seven, though evenings have begun to stretch.",
+      "phenomena": [
+        "late sunrise",
+        "longer evenings"
+      ],
+      "energy": "wait"
+    },
+    "70": {
+      "name": "Bougainvillea blazes on the dry walls",
+      "notice": "Look closely inside the magenta bracts for the true flower, a small cream tube.",
+      "phenomena": [
+        "bougainvillea colour",
+        "rainless days"
+      ],
+      "flora": [
+        "bougainvillea"
+      ],
+      "energy": "build"
+    },
+    "71": {
+      "name": "Peach trees blossom on bare twigs",
+      "notice": "Look in gardens and southern villages for pink flowers opening before any leaf.",
+      "phenomena": [
+        "peach bloom",
+        "warm afternoons"
+      ],
+      "flora": [
+        "peach"
+      ],
+      "energy": "turn"
+    },
+    "72": {
+      "name": "Willow tips green along the canals",
+      "notice": "Look at the slender ahuejotes of Xochimilco for a yellow green mist of new leaves.",
+      "phenomena": [
+        "willow budding",
+        "mild midday"
+      ],
+      "flora": [
+        "ahuejote willow"
+      ],
+      "energy": "build"
+    }
+  }
+}

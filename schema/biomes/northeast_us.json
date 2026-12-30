@@ -1,0 +1,11 @@
+{
+  "id": "northeast_us",
+  "name": "Northeast US",
+  "bounds": { "minLat": 38, "maxLat": 46, "minLon": -80, "maxLon": -70 },
+  "ko": {
+    "1": { "phenomena": ["deep frost", "ice on ponds"], "localWeatherCue": "Nor'easter season winding down" },
+    "14": { "phenomena": ["maple sap run"], "localFlora": ["sugar maple"], "localFauna": ["red-winged blackbird"] },
+    "15": { "phenomena": ["first crocus"], "localFlora": ["crocus", "snowdrops"], "localWeatherCue": "False spring tease" },
+    "49": { "phenomena": ["first hard frost"], "localFlora": ["maple color peak"], "localWeatherCue": "Crisp clear nights" }
+  }
+}

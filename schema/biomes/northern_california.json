@@ -1,0 +1,11 @@
+{
+  "id": "northern_california",
+  "name": "Northern California",
+  "bounds": {
+    "minLat": 36.5,
+    "maxLat": 42,
+    "minLon": -124.5,
+    "maxLon": -119.5
+  },
+  "ko": {}
+}

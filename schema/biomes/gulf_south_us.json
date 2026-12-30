@@ -1,0 +1,11 @@
+{
+  "id": "gulf_south_us",
+  "name": "US South and Gulf Coast",
+  "bounds": {
+    "minLat": 26.5,
+    "maxLat": 36,
+    "minLon": -100,
+    "maxLon": -76
+  },
+  "ko": {}
+}

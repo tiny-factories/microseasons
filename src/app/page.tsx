@@ -1,163 +1,92 @@
-"use client";
-import { useState, useEffect, useRef } from "react";
-import data from "../../public/microseasons.json";
-import { PlayIcon, PauseIcon } from "@radix-ui/react-icons";
-import Image from "next/image";
+import { listCities } from "@tiny-seasons/core";
+import { formatDay } from "@/components/format";
+import { SeasonExplorer } from "@/components/SeasonExplorer";
+import { getSeasonMoment, getYear, SeasonRequestError, toGlance } from "@/lib/season-service";
 
-interface Microseason {
-  name: string;
-  start: string;
-  end: string;
-  description: string;
-  nameJapanese: string;
-  imageUrl: string;
-  soundUrl: string;
-  colorMatrix: string[];
-  subDivisions?: SubDivision[];
+export const maxDuration = 300;
+
+async function loadMoment(place: string) {
+  try {
+    return { moment: await getSeasonMoment({ place }), notFound: false };
+  } catch (error) {
+    if (!(error instanceof SeasonRequestError)) throw error;
+    return { moment: await getSeasonMoment({ place: "tokyo" }), notFound: true };
+  }
 }
 
-interface SubDivision {
-  name: string;
-  start: string;
-  end: string;
-  description: string;
-  nameJapanese: string;
-  imageUrl: string;
-  colorMatrix: string[];
-  soundUrl: string;
-}
+export default async function HomePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ place?: string; city?: string }>;
+}) {
+  const params = await searchParams;
+  const place = params.place?.trim() || params.city?.trim() || "tokyo";
+  const { moment, notFound } = await loadMoment(place);
+  const now = toGlance(moment);
+  const { seasons } = await getYear({ city: moment.metro.id, date: moment.date });
 
-export default function Home() {
-  const [currentSeason, setCurrentSeason] = useState<Microseason | null>(null);
-  const [currentSubDivision, setCurrentSubDivision] =
-    useState<SubDivision | null>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const audioRef = useRef<HTMLAudioElement>(null);
-
-  useEffect(() => {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0); // Set time to start of the day
-    console.log("Today's date:", today);
-
-    const currentSeason = data.find((season) => {
-      const startDate = new Date(season.start);
-      startDate.setHours(0, 0, 0, 0); // Set time to start of the day
-      const endDate = new Date(season.end);
-      endDate.setHours(23, 59, 59, 999); // Set time to end of the day
-      console.log(
-        `Checking season: ${season.name}, Start: ${startDate}, End: ${endDate}`
-      );
-      return startDate <= today && endDate >= today;
-    });
-
-    if (currentSeason && currentSeason.subDivisions) {
-      const currentSubDivision = currentSeason.subDivisions.find(
-        (subDivision) => {
-          const startDate = new Date(subDivision.start);
-          startDate.setHours(0, 0, 0, 0); // Adjust for start of the day
-          const endDate = new Date(subDivision.end);
-          endDate.setHours(23, 59, 59, 999); // Adjust for end of the day
-          return startDate <= today && endDate >= today;
-        }
-      );
-      setCurrentSubDivision(currentSubDivision || null);
-    }
-
-    setCurrentSeason(currentSeason || null);
-  }, []);
-
-  useEffect(() => {
-    if (isPlaying && audioRef.current) {
-      audioRef.current.play();
-    } else if (audioRef.current) {
-      audioRef.current.pause();
-    }
-  }, [isPlaying]);
-
-  const togglePlay = () => {
-    setIsPlaying(!isPlaying);
-  };
-
-  const createGradient = (colors: string[]) =>
-    `linear-gradient(135deg, ${colors.join(", ")})`;
-
-  useEffect(() => {
-    console.log("Current Season:", currentSeason);
-    console.log("Current SubDivision:", currentSubDivision);
-  }, [currentSeason, currentSubDivision]);
+  const { name: metro } = moment.metro;
+  const isJapan = moment.almanac.status === "canonical";
+  const aside = now.isLocal
+    ? null
+    : now.almanacStatus === "generating"
+      ? `Writing ${metro}'s own seasons now. Until they're ready, this is Japan's. Reload in a couple of minutes.`
+      : `${metro} doesn't have its own seasons yet, so this is Japan's.`;
 
   return (
-    <div className="flex flex-row justify-between h-screen w-screen">
-      {currentSeason && currentSubDivision ? (
+    <SeasonExplorer
+      key={`${moment.metro.id}-${moment.date}`}
+      now={now}
+      year={seasons}
+      aside={aside}
+      header={
         <>
-          <div className="flex h-full w-full backdrop-filter backdrop-blur-lg bg-opacity-30 bg-white dark:bg-black dark:bg-opacity-30">
-            <div className="w-1/2 p-8 flex flex-col justify-center">
-              <div>
-                <div className="uppercase text-sm font-semibold">season:</div>
-                <h2 className="text-3xl font-semibold mb-4 text-black dark:text-white">
-                  {currentSeason.name}
-                </h2>
-              </div>
-
-              <h2 className="text-3xl font-semibold mb-4 text-black dark:text-white">
-                <div className="uppercase text-sm font-semibold">kō:</div>
-                {currentSubDivision.name} / {currentSubDivision.nameJapanese}
-              </h2>
-              <p className="mb-6 text-black dark:text-white">
-                {currentSubDivision.description}
-              </p>
-              <p className="text-black dark:text-white">
-                <span className="font-medium">Start:</span>{" "}
-                {currentSubDivision.start} <br />
-                <span className="font-medium">End:</span>{" "}
-                {currentSubDivision.end}
-              </p>
-              <p className="mt-4 uppercase font-semibold text-black dark:text-white">
-                {(() => {
-                  const endDate = new Date(currentSubDivision.end);
-                  endDate.setHours(23, 59, 59, 999); // Adjust for end of the day
-                  const today = new Date();
-                  today.setHours(0, 0, 0, 0); // Adjust for start of the day
-                  const remainingDays = Math.ceil(
-                    (endDate.getTime() - today.getTime()) / (1000 * 3600 * 24)
-                  );
-                  return `Days left: ${remainingDays}`;
-                })()}
-              </p>
-            </div>
-            <div className="w-1/2 relative">
-              <Image
-                src={currentSeason.imageUrl}
-                alt={currentSeason.name}
-                layout="fill"
-                objectFit="contain"
-                className="border border-black"
-              />
-            </div>
-          </div>
-          <audio ref={audioRef} src={currentSeason.soundUrl} loop />
-          <button
-            onClick={togglePlay}
-            className="absolute bottom-4 left-4 bg-gray-800 text-white p-2 rounded-full"
-          >
-            {isPlaying ? <PauseIcon /> : <PlayIcon />}
-          </button>
+          <form className="place" action="/">
+            <label htmlFor="place">Place</label>
+            <input
+              id="place"
+              name="place"
+              key={now.place}
+              defaultValue={now.place}
+              list="metros"
+              autoComplete="off"
+              required
+            />
+            <datalist id="metros">
+              {listCities().map((c) => (
+                <option key={c.id} value={`${c.name}, ${c.country}`} />
+              ))}
+            </datalist>
+            <button type="submit">Go</button>
+          </form>
+          {notFound && (
+            <p role="status">
+              We couldn&rsquo;t look up &ldquo;{place}&rdquo;, so this is Tokyo. Try a nearby city.
+            </p>
+          )}
         </>
-      ) : (
-        <div className="flex h-full w-full">
-          <div className="w-1/2 p-8 flex flex-col justify-center items-center">
-            <div className="animate-pulse flex flex-col h-full w-full justify-center items-center">
-              <div className="bg-gray-300 h-12 w-3/4 mb-4"></div>
-              <div className="bg-gray-300 h-6 w-5/6 mb-2"></div>
-              <div className="bg-gray-300 h-6 w-5/6 mb-2"></div>
-              <div className="bg-gray-300 h-6 w-5/6"></div>
-            </div>
-          </div>
-          <div className="w-1/2 animate-pulse">
-            <div className="bg-gray-300 h-full w-full"></div>
-          </div>
-        </div>
-      )}
-    </div>
+      }
+    >
+      <section className="year" aria-labelledby="year-title">
+        <h2 id="year-title">
+          {now.isLocal && !isJapan ? `The year in ${metro}, beside Japan's` : "The year in Japan"}
+        </h2>
+        <ol>
+          {seasons.map((s) => (
+            <li key={s.id} aria-current={s.id === now.koId ? "date" : undefined}>
+              <time dateTime={s.startDate}>{formatDay(s.startDate)}</time>
+              {s.isLocal && !isJapan && <strong>{s.name}</strong>}
+              <span>
+                <span lang="ja">{s.japan.kanji}</span> {s.japan.english}
+              </span>
+            </li>
+          ))}
+        </ol>
+        <p className="credit">
+          <a href={`/api/v1/calendar?city=${moment.metro.id}`}>Add these seasons to your calendar</a>.
+          Weather from <a href="https://open-meteo.com/">Open-Meteo</a>.
+        </p>
+      </section>
+    </SeasonExplorer>
   );
 }

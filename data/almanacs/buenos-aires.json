@@ -1,0 +1,850 @@
+{
+  "id": "buenos-aires",
+  "name": "Buenos Aires",
+  "hemisphere": "south",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:43.568Z",
+  "seasons": {
+    "1": {
+      "name": "Palo borrachos open their pink flowers",
+      "notice": "Look for a bottle shaped, thorny trunk and wide pink flowers high in the crown.",
+      "phenomena": [
+        "palo borracho bloom",
+        "sticky heat"
+      ],
+      "flora": [
+        "palo borracho"
+      ],
+      "energy": "build"
+    },
+    "2": {
+      "name": "Cicadas saw through the siesta heat",
+      "notice": "Listen between two and five, when chicharras are louder than the buses.",
+      "phenomena": [
+        "cicada song",
+        "hot still air"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "rest"
+    },
+    "3": {
+      "name": "Figs split open on garden trees",
+      "notice": "Smell for warm, milky fig leaves over a wall, and look for birds at the fruit.",
+      "phenomena": [
+        "fig harvest",
+        "humid afternoons"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "fauna": [
+        "great kiskadee"
+      ],
+      "energy": "harvest"
+    },
+    "4": {
+      "name": "Dragonflies swarm ahead of the storm",
+      "notice": "Look for hundreds of aguaciles flying low when the air goes heavy and still.",
+      "phenomena": [
+        "dragonfly swarm",
+        "falling pressure"
+      ],
+      "fauna": [
+        "dragonfly"
+      ],
+      "energy": "wait"
+    },
+    "5": {
+      "name": "Martins gather noisily before the journey",
+      "notice": "Listen at dusk for grey breasted martins crowding ledges, wires and big trees.",
+      "phenomena": [
+        "gathering flocks",
+        "late summer evenings"
+      ],
+      "fauna": [
+        "grey breasted martin"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Heavy rain floods the low corners",
+      "notice": "Watch storm drains bubble where old streams still run beneath the avenues.",
+      "phenomena": [
+        "heavy rain",
+        "street flooding"
+      ],
+      "energy": "turn"
+    },
+    "7": {
+      "name": "Mosquitoes hum over the damp lawns",
+      "notice": "Notice them rise from the grass in parks a week after a good soaking.",
+      "phenomena": [
+        "humid air",
+        "mosquito hatch"
+      ],
+      "fauna": [
+        "mosquito"
+      ],
+      "energy": "wait"
+    },
+    "8": {
+      "name": "A south wind clears the summer air",
+      "notice": "Feel the pampero arrive, cool and dry, turning the sky a hard blue in an hour.",
+      "phenomena": [
+        "pampero wind",
+        "clearing sky"
+      ],
+      "energy": "turn"
+    },
+    "9": {
+      "name": "Pampas grass plumes silver the reserve",
+      "notice": "Look across the Costanera Sur for tall white feathers catching the low sun.",
+      "phenomena": [
+        "cortadera plumes",
+        "soft light"
+      ],
+      "flora": [
+        "pampas grass"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Swallows thin out over the plazas",
+      "notice": "Count the birds hunting overhead at dusk; there are fewer every evening.",
+      "phenomena": [
+        "departing swallows",
+        "equal day and night"
+      ],
+      "fauna": [
+        "swallows"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Quinces turn yellow and smell of honey",
+      "notice": "Put a quince on the kitchen table and notice how it scents the room.",
+      "phenomena": [
+        "quince harvest",
+        "humid air"
+      ],
+      "flora": [
+        "quince"
+      ],
+      "energy": "harvest"
+    },
+    "12": {
+      "name": "Autumn roses reopen in Palermo",
+      "notice": "Look in the Rosedal for a second flush, smaller but richer in colour than spring's.",
+      "phenomena": [
+        "autumn rose bloom",
+        "mild rain"
+      ],
+      "flora": [
+        "rose"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "First ash leaves flash yellow",
+      "notice": "Look for a single yellow branch on street ashes that are otherwise still green.",
+      "phenomena": [
+        "first leaf colour",
+        "fresh mornings"
+      ],
+      "flora": [
+        "ash"
+      ],
+      "energy": "turn"
+    },
+    "14": {
+      "name": "The last pink petals reach the pavement",
+      "notice": "Look under the palo borrachos for soft petals turning brown on the paving stones.",
+      "phenomena": [
+        "petal fall",
+        "mild days"
+      ],
+      "flora": [
+        "palo borracho"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "Sudden showers glue leaves to paving",
+      "notice": "Watch your step on wet tiles, where flattened yellow leaves print their shape.",
+      "phenomena": [
+        "autumn rain",
+        "leaf fall"
+      ],
+      "flora": [
+        "ash"
+      ],
+      "energy": "turn"
+    },
+    "16": {
+      "name": "Whole blocks of ash turn gold",
+      "notice": "Look down a side street in the afternoon, when sun shines through both rows at once.",
+      "phenomena": [
+        "peak ash colour",
+        "clear afternoons"
+      ],
+      "flora": [
+        "ash"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Pecans drop in the Delta gardens",
+      "notice": "Listen on the islands of Tigre for nuts hitting tin roofs and wooden walkways.",
+      "phenomena": [
+        "pecan harvest",
+        "cool nights"
+      ],
+      "flora": [
+        "pecan"
+      ],
+      "energy": "harvest"
+    },
+    "18": {
+      "name": "Ginkgos and sweetgums colour the parks",
+      "notice": "Look for fan shaped yellow leaves and star shaped red ones on the same path.",
+      "phenomena": [
+        "peak autumn colour",
+        "dry sunshine"
+      ],
+      "flora": [
+        "ginkgo",
+        "sweetgum"
+      ],
+      "energy": "turn"
+    },
+    "19": {
+      "name": "Fog hides the far river buildings",
+      "notice": "Look toward the river early; ferries sound their horns before you can see them.",
+      "phenomena": [
+        "river fog",
+        "damp chill"
+      ],
+      "energy": "rest"
+    },
+    "20": {
+      "name": "Sycamore leaves crunch along the avenues",
+      "notice": "Drag your feet through the big brown plane leaves heaped against the kerbs.",
+      "phenomena": [
+        "leaf fall",
+        "crisp air"
+      ],
+      "flora": [
+        "London plane"
+      ],
+      "energy": "turn"
+    },
+    "21": {
+      "name": "Mandarins arrive with their leaves attached",
+      "notice": "Smell the peel on your fingers all day after the first good mandarin.",
+      "phenomena": [
+        "mandarin harvest",
+        "cool days"
+      ],
+      "flora": [
+        "mandarin"
+      ],
+      "energy": "harvest"
+    },
+    "22": {
+      "name": "Cold sun draws people to benches",
+      "notice": "Notice the sunny side of every plaza fill at noon while the shaded side stays empty.",
+      "phenomena": [
+        "weak sunshine",
+        "cold shade"
+      ],
+      "energy": "rest"
+    },
+    "23": {
+      "name": "Bare branches uncover the old nests",
+      "notice": "Look for round mud ovens on poles and forks, now easy to see without leaves.",
+      "phenomena": [
+        "bare trees",
+        "grey light"
+      ],
+      "fauna": [
+        "rufous hornero"
+      ],
+      "energy": "rest"
+    },
+    "24": {
+      "name": "Parakeets screech from their stick nests",
+      "notice": "Listen for green parakeets around bulky twig nests in the park eucalyptus.",
+      "phenomena": [
+        "noisy colonies",
+        "clear cold"
+      ],
+      "fauna": [
+        "monk parakeet"
+      ],
+      "energy": "rest"
+    },
+    "25": {
+      "name": "The sun sets before six",
+      "notice": "Watch for the earliest dusk of the year, with a pink band over the western roofs.",
+      "phenomena": [
+        "early sunset",
+        "short days"
+      ],
+      "energy": "turn"
+    },
+    "26": {
+      "name": "A few mild days interrupt winter",
+      "notice": "Notice windows open and coats unbuttoned when a north wind brings soft, damp air.",
+      "phenomena": [
+        "mild spell",
+        "north wind"
+      ],
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Condensation streams down the kitchen tiles",
+      "notice": "Touch a tiled wall indoors on a humid day; damp air on cold tile makes it sweat.",
+      "phenomena": [
+        "high humidity",
+        "cold walls"
+      ],
+      "energy": "rest"
+    },
+    "28": {
+      "name": "Long nights settle on the river",
+      "notice": "Walk the Costanera at dusk and notice lights doubled in the flat brown water.",
+      "phenomena": [
+        "winter solstice",
+        "cold air"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "The latest sunrise waits until eight",
+      "notice": "Look east from an open corner; morning coffee still comes before the light.",
+      "phenomena": [
+        "late sunrise",
+        "cold mornings"
+      ],
+      "energy": "wait"
+    },
+    "30": {
+      "name": "Frost whitens grass beyond the city",
+      "notice": "Look at open lawns before the sun reaches them, especially away from the buildings.",
+      "phenomena": [
+        "light frost",
+        "clear cold nights"
+      ],
+      "energy": "rest"
+    },
+    "31": {
+      "name": "Breath clouds over the mate gourd",
+      "notice": "Watch steam curl from the kettle and your breath on the coldest mornings of winter.",
+      "phenomena": [
+        "cold dawns",
+        "occasional frost"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Coots and ducks fill the lagoons",
+      "notice": "Look over the Costanera Sur lagoons for black coots with yellow bills among the ducks.",
+      "phenomena": [
+        "wintering waterbirds",
+        "pale sun"
+      ],
+      "fauna": [
+        "red gartered coot",
+        "ducks"
+      ],
+      "energy": "rest"
+    },
+    "33": {
+      "name": "Yellow acacias break the winter grey",
+      "notice": "Look for aromos covered in tiny yellow puffs, and smell their powdery sweetness.",
+      "phenomena": [
+        "acacia bloom",
+        "light rain"
+      ],
+      "flora": [
+        "silver wattle"
+      ],
+      "energy": "turn"
+    },
+    "34": {
+      "name": "Magnolias swell in grey fur buds",
+      "notice": "Touch the soft pointed buds on bare garden magnolias; a few already show pink.",
+      "phenomena": [
+        "swelling buds",
+        "cool sun"
+      ],
+      "flora": [
+        "saucer magnolia"
+      ],
+      "energy": "wait"
+    },
+    "35": {
+      "name": "The first thrush tries his song",
+      "notice": "Listen before dawn for a few hesitant whistled phrases from a rufous bellied thrush.",
+      "phenomena": [
+        "dawn song",
+        "longer evenings"
+      ],
+      "fauna": [
+        "rufous bellied thrush"
+      ],
+      "energy": "turn"
+    },
+    "36": {
+      "name": "Garden plums bloom on dark twigs",
+      "notice": "Look for pale pink flowers on purple leaved plums, often the first street tree out.",
+      "phenomena": [
+        "plum bloom",
+        "passing showers"
+      ],
+      "flora": [
+        "purple leaf plum"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "turn"
+    },
+    "37": {
+      "name": "A polar wind scours the sky",
+      "notice": "Feel the cold dry southerly on your face, and look for stars after it drops.",
+      "phenomena": [
+        "cold southerly",
+        "clear nights"
+      ],
+      "energy": "rest"
+    },
+    "38": {
+      "name": "Floss drifts from the palo borrachos",
+      "notice": "Look for split pods high in the thorny trees and white tufts along the kerb.",
+      "phenomena": [
+        "drifting floss",
+        "dry air"
+      ],
+      "flora": [
+        "palo borracho"
+      ],
+      "energy": "turn"
+    },
+    "39": {
+      "name": "Willows green first along the water",
+      "notice": "Look at the weeping willows by the park lakes for a haze of yellow green.",
+      "phenomena": [
+        "willow leaf out",
+        "grey rain"
+      ],
+      "flora": [
+        "willow"
+      ],
+      "energy": "build"
+    },
+    "40": {
+      "name": "Horneros patch their mud ovens",
+      "notice": "Watch a brown bird carry wet mud from a puddle to a post, trip after trip.",
+      "phenomena": [
+        "nest building",
+        "cool mornings"
+      ],
+      "fauna": [
+        "rufous hornero"
+      ],
+      "energy": "build"
+    },
+    "41": {
+      "name": "Late August thunder shakes the windows",
+      "notice": "Listen for the first proper storm after winter, with warm wind before and cold behind.",
+      "phenomena": [
+        "thunderstorm",
+        "shifting wind"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Lapachos flower pink without leaves",
+      "notice": "Look for leafless crowns of bright pink trumpets in Palermo and along Figueroa Alcorta.",
+      "phenomena": [
+        "lapacho bloom",
+        "cool sun"
+      ],
+      "flora": [
+        "pink lapacho"
+      ],
+      "energy": "build"
+    },
+    "43": {
+      "name": "Orange blossom scents the quiet pavements",
+      "notice": "Smell for sharp sweetness near street orange trees, strongest in still evening air.",
+      "phenomena": [
+        "citrus bloom",
+        "mild evenings"
+      ],
+      "flora": [
+        "bitter orange"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "44": {
+      "name": "Wisteria hangs over the garden walls",
+      "notice": "Look for long lilac clusters on old fences, opening before the leaves.",
+      "phenomena": [
+        "wisteria bloom",
+        "dry days"
+      ],
+      "flora": [
+        "wisteria"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "45": {
+      "name": "Thrushes sing through the whole night",
+      "notice": "Listen at three in the morning under the streetlights, when the song carries for blocks.",
+      "phenomena": [
+        "night song",
+        "mild air"
+      ],
+      "fauna": [
+        "rufous bellied thrush"
+      ],
+      "energy": "build"
+    },
+    "46": {
+      "name": "New leaves close over the avenues",
+      "notice": "Look up on a tree lined street, where the sky narrows a little each day.",
+      "phenomena": [
+        "leaf out",
+        "fresh green light"
+      ],
+      "flora": [
+        "London plane",
+        "ash"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "Plane tree fluff makes everyone sneeze",
+      "notice": "Look for golden dust and hairs in the sunlight from the crumbling round seed balls.",
+      "phenomena": [
+        "drifting pollen",
+        "warm breeze"
+      ],
+      "flora": [
+        "London plane"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Swallows hunt over the lakes again",
+      "notice": "Look low over the water in Palermo for white rumped birds skimming insects.",
+      "phenomena": [
+        "returning swallows",
+        "mild sun"
+      ],
+      "fauna": [
+        "white rumped swallow"
+      ],
+      "energy": "build"
+    },
+    "49": {
+      "name": "Paraíso trees smell of lilac",
+      "notice": "Stop under the lacy lilac flower clusters and breathe in; the scent is honeyed.",
+      "phenomena": [
+        "chinaberry bloom",
+        "passing rain"
+      ],
+      "flora": [
+        "chinaberry"
+      ],
+      "energy": "build"
+    },
+    "50": {
+      "name": "The Rosedal reaches full bloom",
+      "notice": "Walk between the beds after a shower, when thousands of roses smell strongest.",
+      "phenomena": [
+        "peak rose bloom",
+        "spring showers"
+      ],
+      "flora": [
+        "rose"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Fork tailed flycatchers return from the north",
+      "notice": "Look on fences and open grass for a small bird with absurdly long tail streamers.",
+      "phenomena": [
+        "spring arrivals",
+        "warm days"
+      ],
+      "fauna": [
+        "fork tailed flycatcher"
+      ],
+      "energy": "turn"
+    },
+    "52": {
+      "name": "A southeaster pushes the river upward",
+      "notice": "Look over the coastal railings when the wind turns southeast and brown water climbs the steps.",
+      "phenomena": [
+        "sudestada wind",
+        "high river"
+      ],
+      "energy": "wait"
+    },
+    "53": {
+      "name": "Jacarandas show their first violet",
+      "notice": "Scan the bare crowns on the plazas for one branch that has opened early.",
+      "phenomena": [
+        "first jacaranda bloom",
+        "warm sun"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "turn"
+    },
+    "54": {
+      "name": "Mulberries purple the soles of shoes",
+      "notice": "Look down for the stain, then up for black berries within arm's reach.",
+      "phenomena": [
+        "mulberry harvest",
+        "spring rain"
+      ],
+      "flora": [
+        "mulberry"
+      ],
+      "fauna": [
+        "thrushes"
+      ],
+      "energy": "harvest"
+    },
+    "55": {
+      "name": "Violet crowns line the avenues",
+      "notice": "Look along 9 de Julio or Figueroa Alcorta, where the jacarandas are all open at once.",
+      "phenomena": [
+        "peak jacaranda bloom",
+        "mild air"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Violet petals cover cars and tiles",
+      "notice": "Look early, before the sweepers, for unbroken violet under each jacaranda.",
+      "phenomena": [
+        "petal fall",
+        "early heat"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "turn"
+    },
+    "57": {
+      "name": "Ceibos open their red flowers",
+      "notice": "Look near the river for coral red, boat shaped blooms, Argentina's national flower.",
+      "phenomena": [
+        "ceibo bloom",
+        "warm showers"
+      ],
+      "flora": [
+        "ceibo"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Fireflies spark in the dark gardens",
+      "notice": "Look over unmown grass on the city's edge once full night has fallen.",
+      "phenomena": [
+        "firefly light",
+        "warm nights"
+      ],
+      "fauna": [
+        "firefly"
+      ],
+      "energy": "rest"
+    },
+    "59": {
+      "name": "Lindens sweeten the first hot nights",
+      "notice": "Smell for honey and hay on the evening air, then find the pale hanging blossoms.",
+      "phenomena": [
+        "linden bloom",
+        "humid evenings"
+      ],
+      "flora": [
+        "linden"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "60": {
+      "name": "Tipas rain yellow on the streets",
+      "notice": "Look for small golden flowers drifting down onto the paving and parked cars.",
+      "phenomena": [
+        "tipa bloom",
+        "clear heat"
+      ],
+      "flora": [
+        "tipa"
+      ],
+      "energy": "build"
+    },
+    "61": {
+      "name": "Tipa trees drip on dry days",
+      "notice": "Feel for drops under the branches; tiny sap feeding froghoppers are making the rain.",
+      "phenomena": [
+        "dripping trees",
+        "warm afternoons"
+      ],
+      "flora": [
+        "tipa"
+      ],
+      "fauna": [
+        "froghopper"
+      ],
+      "energy": "build"
+    },
+    "62": {
+      "name": "The first chicharra tunes up",
+      "notice": "Listen in the afternoon heat for a single cicada winding up and stopping short.",
+      "phenomena": [
+        "first cicadas",
+        "strong sun"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "turn"
+    },
+    "63": {
+      "name": "Peaches from San Pedro perfume the crates",
+      "notice": "Smell the peaches at the greengrocer before you buy; ripe ones need no pressing.",
+      "phenomena": [
+        "peach harvest",
+        "sudden storms"
+      ],
+      "flora": [
+        "peach"
+      ],
+      "energy": "harvest"
+    },
+    "64": {
+      "name": "Late daylight lingers past eight",
+      "notice": "Look west after supper, when the summer sky still holds pale green above the roofs.",
+      "phenomena": [
+        "summer solstice light",
+        "warm evenings"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Asphalt shimmers in the empty afternoon",
+      "notice": "Look down a long avenue at three for the wavering air just above the road.",
+      "phenomena": [
+        "heat shimmer",
+        "hot sun"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Magnolias open white among dark leaves",
+      "notice": "Look for flowers as big as plates on southern magnolias, smelling of lemon.",
+      "phenomena": [
+        "magnolia bloom",
+        "slow streets"
+      ],
+      "flora": [
+        "southern magnolia"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Daylight stays on the highest balconies",
+      "notice": "Watch the light leave the rooftops shortly after eight, on the latest sunsets of the year.",
+      "phenomena": [
+        "late sunset",
+        "warm walls"
+      ],
+      "energy": "turn"
+    },
+    "68": {
+      "name": "Crape myrtles ruffle pink and white",
+      "notice": "Look for papery flowers on small street trees, and run a hand over the smooth bark.",
+      "phenomena": [
+        "crape myrtle bloom",
+        "hot days"
+      ],
+      "flora": [
+        "crape myrtle"
+      ],
+      "energy": "build"
+    },
+    "69": {
+      "name": "Thunderstorms break the heavy heat",
+      "notice": "Smell the rain a minute before it lands, then notice how fast the air cools.",
+      "phenomena": [
+        "summer thunderstorm",
+        "cooling gust"
+      ],
+      "energy": "turn"
+    },
+    "70": {
+      "name": "Young herons stalk the lagoon edges",
+      "notice": "Look at the Costanera Sur wetlands for white birds standing still in shallow water.",
+      "phenomena": [
+        "low water",
+        "bright mornings"
+      ],
+      "fauna": [
+        "great egret",
+        "snowy egret"
+      ],
+      "energy": "build"
+    },
+    "71": {
+      "name": "Water hyacinths float down the river",
+      "notice": "Look over the brown water for green rafts of camalotes drifting from the Paraná.",
+      "phenomena": [
+        "floating plants",
+        "wide warm river"
+      ],
+      "flora": [
+        "water hyacinth"
+      ],
+      "energy": "wait"
+    },
+    "72": {
+      "name": "Nights stay hot until morning",
+      "notice": "Notice open balcony doors and voices at midnight as the pavement keeps its warmth.",
+      "phenomena": [
+        "warm nights",
+        "peak summer heat"
+      ],
+      "energy": "wait"
+    }
+  }
+}

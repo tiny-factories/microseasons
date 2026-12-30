@@ -1,31 +1,48 @@
 {
-  "name": "japan-microseasons-api",
-  "version": "1.0.0",
+  "name": "tiny-seasons",
+  "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev -p 3172",
+    "build": "npm run products:build && next build",
     "start": "next start",
-    "lint": "next lint",
-    "generate-sitemap": "node scripts/generate-sitemap.js",
-    "generate-rss": "node scripts/generate-rss.js"
+    "lint": "eslint .",
+    "core:build": "npm --prefix products/core run build",
+    "arena:build": "npm --prefix products/arena-publisher run build",
+    "bluesky:build": "npm --prefix products/bluesky-bot run build",
+    "watcher:build": "npm --prefix products/watcher run build",
+    "cli:build": "npm --prefix products/cli run build",
+    "products:build": "npm run core:build && npm run arena:build && npm run bluesky:build && npm run watcher:build && npm run cli:build",
+    "cli:start": "npm --prefix products/cli run start --",
+    "test": "npm --prefix products/core run build && npm run test:core && npm run test:app",
+    "seed": "node scripts/seed-ko-data.mjs",
+    "test:core": "npm --prefix products/core run test",
+    "test:app": "node --test 'src/lib/test/*.test.ts' 'products/extension/test/*.test.mjs'",
+    "almanac": "node scripts/generate-almanac.ts",
+    "history": "node scripts/update-history.ts"
   },
   "dependencies": {
-    "@radix-ui/react-icons": "^1.3.0",
-    "ical-generator": "^7.1.0",
-    "next": "14.1.4",
-    "react": "^18",
-    "react-dom": "^18"
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@tiny-seasons/arena-publisher": "file:products/arena-publisher",
+    "@tiny-seasons/bluesky-bot": "file:products/bluesky-bot",
+    "@tiny-seasons/core": "file:products/core",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "autoprefixer": "^10.0.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.1.4",
-    "postcss": "^8",
-    "tailwindcss": "^3.3.0",
-    "typescript": "^5"
+    "@eslint/eslintrc": "^3.0.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.3.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

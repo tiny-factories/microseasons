@@ -1,0 +1,1899 @@
+[
+  {
+    "id": "lagos",
+    "name": "Lagos",
+    "country": "Nigeria",
+    "continent": "africa",
+    "lat": 6.5244,
+    "lon": 3.3792,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "cairo",
+    "name": "Cairo",
+    "country": "Egypt",
+    "continent": "africa",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "kinshasa",
+    "name": "Kinshasa",
+    "country": "DR Congo",
+    "continent": "africa",
+    "lat": -4.4419,
+    "lon": 15.2663,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "johannesburg",
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "continent": "africa",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "biome": "southern_africa",
+    "aliases": [
+      "joburg"
+    ]
+  },
+  {
+    "id": "nairobi",
+    "name": "Nairobi",
+    "country": "Kenya",
+    "continent": "africa",
+    "lat": -1.2921,
+    "lon": 36.8219,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo",
+    "country": "Japan",
+    "continent": "asia",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "biome": "japan",
+    "aliases": [
+      "japan"
+    ]
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "country": "India",
+    "continent": "asia",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "biome": "south_asia",
+    "aliases": [
+      "new delhi"
+    ]
+  },
+  {
+    "id": "shanghai",
+    "name": "Shanghai",
+    "country": "China",
+    "continent": "asia",
+    "lat": 31.2304,
+    "lon": 121.4737,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "dhaka",
+    "name": "Dhaka",
+    "country": "Bangladesh",
+    "continent": "asia",
+    "lat": 23.8103,
+    "lon": 90.4125,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "country": "India",
+    "continent": "asia",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "biome": "south_asia",
+    "aliases": [
+      "bombay"
+    ]
+  },
+  {
+    "id": "istanbul",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "continent": "europe",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "moscow",
+    "name": "Moscow",
+    "country": "Russia",
+    "continent": "europe",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "country": "United Kingdom",
+    "continent": "europe",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "country": "France",
+    "continent": "europe",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "madrid",
+    "name": "Madrid",
+    "country": "Spain",
+    "continent": "europe",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "mexico-city",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "continent": "north_america",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "biome": "subtropical",
+    "aliases": [
+      "mexico city",
+      "cdmx"
+    ]
+  },
+  {
+    "id": "new-york",
+    "name": "New York",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "biome": "northeast_us",
+    "aliases": [
+      "new york",
+      "nyc",
+      "new york city"
+    ]
+  },
+  {
+    "id": "los-angeles",
+    "name": "Los Angeles",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "biome": "southern_california",
+    "aliases": [
+      "los angeles",
+      "la"
+    ]
+  },
+  {
+    "id": "chicago",
+    "name": "Chicago",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 41.8781,
+    "lon": -87.6298,
+    "biome": "midwest_us",
+    "aliases": []
+  },
+  {
+    "id": "toronto",
+    "name": "Toronto",
+    "country": "Canada",
+    "continent": "north_america",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "biome": "northeast_us",
+    "aliases": []
+  },
+  {
+    "id": "sao-paulo",
+    "name": "São Paulo",
+    "country": "Brazil",
+    "continent": "south_america",
+    "lat": -23.5505,
+    "lon": -46.6333,
+    "biome": "southern_cone",
+    "aliases": [
+      "sao paulo"
+    ]
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "continent": "south_america",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "biome": "southern_cone",
+    "aliases": [
+      "buenos aires"
+    ]
+  },
+  {
+    "id": "rio-de-janeiro",
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "continent": "south_america",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "biome": "tropical_coastal",
+    "aliases": [
+      "rio",
+      "rio de janeiro"
+    ]
+  },
+  {
+    "id": "lima",
+    "name": "Lima",
+    "country": "Peru",
+    "continent": "south_america",
+    "lat": -12.0464,
+    "lon": -77.0428,
+    "biome": "pacific_coast_arid",
+    "aliases": []
+  },
+  {
+    "id": "bogota",
+    "name": "Bogotá",
+    "country": "Colombia",
+    "continent": "south_america",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "biome": "tropical_highland",
+    "aliases": [
+      "bogota"
+    ]
+  },
+  {
+    "id": "sydney",
+    "name": "Sydney",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "melbourne",
+    "name": "Melbourne",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -37.8136,
+    "lon": 144.9631,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "brisbane",
+    "name": "Brisbane",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -27.4698,
+    "lon": 153.0251,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "auckland",
+    "name": "Auckland",
+    "country": "New Zealand",
+    "continent": "oceania",
+    "lat": -36.8509,
+    "lon": 174.7645,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "perth",
+    "name": "Perth",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -31.9505,
+    "lon": 115.8605,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "casablanca",
+    "name": "Casablanca",
+    "country": "Morocco",
+    "continent": "africa",
+    "lat": 33.573,
+    "lon": -7.59,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "algiers",
+    "name": "Algiers",
+    "country": "Algeria",
+    "continent": "africa",
+    "lat": 36.754,
+    "lon": 3.059,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "tunis",
+    "name": "Tunis",
+    "country": "Tunisia",
+    "continent": "africa",
+    "lat": 36.806,
+    "lon": 10.182,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "accra",
+    "name": "Accra",
+    "country": "Ghana",
+    "continent": "africa",
+    "lat": 5.604,
+    "lon": -0.187,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "abidjan",
+    "name": "Abidjan",
+    "country": "Ivory Coast",
+    "continent": "africa",
+    "lat": 5.36,
+    "lon": -4.008,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "dakar",
+    "name": "Dakar",
+    "country": "Senegal",
+    "continent": "africa",
+    "lat": 14.717,
+    "lon": -17.467,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "addis-ababa",
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "continent": "africa",
+    "lat": 9.03,
+    "lon": 38.74,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "dar-es-salaam",
+    "name": "Dar es Salaam",
+    "country": "Tanzania",
+    "continent": "africa",
+    "lat": -6.792,
+    "lon": 39.208,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "kampala",
+    "name": "Kampala",
+    "country": "Uganda",
+    "continent": "africa",
+    "lat": 0.348,
+    "lon": 32.582,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "luanda",
+    "name": "Luanda",
+    "country": "Angola",
+    "continent": "africa",
+    "lat": -8.839,
+    "lon": 13.289,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "khartoum",
+    "name": "Khartoum",
+    "country": "Sudan",
+    "continent": "africa",
+    "lat": 15.5,
+    "lon": 32.56,
+    "biome": "tropical_africa",
+    "aliases": []
+  },
+  {
+    "id": "cape-town",
+    "name": "Cape Town",
+    "country": "South Africa",
+    "continent": "africa",
+    "lat": -33.925,
+    "lon": 18.424,
+    "biome": "southern_africa",
+    "aliases": []
+  },
+  {
+    "id": "durban",
+    "name": "Durban",
+    "country": "South Africa",
+    "continent": "africa",
+    "lat": -29.859,
+    "lon": 31.022,
+    "biome": "southern_africa",
+    "aliases": []
+  },
+  {
+    "id": "antananarivo",
+    "name": "Antananarivo",
+    "country": "Madagascar",
+    "continent": "africa",
+    "lat": -18.879,
+    "lon": 47.508,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "osaka",
+    "name": "Osaka",
+    "country": "Japan",
+    "continent": "asia",
+    "lat": 34.694,
+    "lon": 135.502,
+    "biome": "japan",
+    "aliases": []
+  },
+  {
+    "id": "sapporo",
+    "name": "Sapporo",
+    "country": "Japan",
+    "continent": "asia",
+    "lat": 43.062,
+    "lon": 141.354,
+    "biome": "japan",
+    "aliases": []
+  },
+  {
+    "id": "fukuoka",
+    "name": "Fukuoka",
+    "country": "Japan",
+    "continent": "asia",
+    "lat": 33.59,
+    "lon": 130.402,
+    "biome": "japan",
+    "aliases": []
+  },
+  {
+    "id": "seoul",
+    "name": "Seoul",
+    "country": "South Korea",
+    "continent": "asia",
+    "lat": 37.567,
+    "lon": 126.978,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "busan",
+    "name": "Busan",
+    "country": "South Korea",
+    "continent": "asia",
+    "lat": 35.18,
+    "lon": 129.076,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "beijing",
+    "name": "Beijing",
+    "country": "China",
+    "continent": "asia",
+    "lat": 39.904,
+    "lon": 116.407,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "guangzhou",
+    "name": "Guangzhou",
+    "country": "China",
+    "continent": "asia",
+    "lat": 23.129,
+    "lon": 113.264,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "chengdu",
+    "name": "Chengdu",
+    "country": "China",
+    "continent": "asia",
+    "lat": 30.573,
+    "lon": 104.067,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "wuhan",
+    "name": "Wuhan",
+    "country": "China",
+    "continent": "asia",
+    "lat": 30.593,
+    "lon": 114.306,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "harbin",
+    "name": "Harbin",
+    "country": "China",
+    "continent": "asia",
+    "lat": 45.804,
+    "lon": 126.535,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "urumqi",
+    "name": "Urumqi",
+    "country": "China",
+    "continent": "asia",
+    "lat": 43.825,
+    "lon": 87.617,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "hong-kong",
+    "name": "Hong Kong",
+    "country": "China",
+    "continent": "asia",
+    "lat": 22.319,
+    "lon": 114.169,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "taipei",
+    "name": "Taipei",
+    "country": "Taiwan",
+    "continent": "asia",
+    "lat": 25.033,
+    "lon": 121.565,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "manila",
+    "name": "Manila",
+    "country": "Philippines",
+    "continent": "asia",
+    "lat": 14.6,
+    "lon": 120.984,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "hanoi",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "continent": "asia",
+    "lat": 21.028,
+    "lon": 105.854,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "ho-chi-minh-city",
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "continent": "asia",
+    "lat": 10.823,
+    "lon": 106.63,
+    "biome": "tropical_coastal",
+    "aliases": [
+      "saigon"
+    ]
+  },
+  {
+    "id": "bangkok",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "continent": "asia",
+    "lat": 13.756,
+    "lon": 100.502,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "yangon",
+    "name": "Yangon",
+    "country": "Myanmar",
+    "continent": "asia",
+    "lat": 16.866,
+    "lon": 96.195,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "continent": "asia",
+    "lat": 1.352,
+    "lon": 103.82,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "kuala-lumpur",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "continent": "asia",
+    "lat": 3.139,
+    "lon": 101.687,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "jakarta",
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "continent": "asia",
+    "lat": -6.208,
+    "lon": 106.846,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "kolkata",
+    "name": "Kolkata",
+    "country": "India",
+    "continent": "asia",
+    "lat": 22.573,
+    "lon": 88.364,
+    "biome": "south_asia",
+    "aliases": [
+      "calcutta"
+    ]
+  },
+  {
+    "id": "bengaluru",
+    "name": "Bengaluru",
+    "country": "India",
+    "continent": "asia",
+    "lat": 12.972,
+    "lon": 77.595,
+    "biome": "south_asia",
+    "aliases": [
+      "bangalore"
+    ]
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "country": "India",
+    "continent": "asia",
+    "lat": 13.083,
+    "lon": 80.271,
+    "biome": "south_asia",
+    "aliases": [
+      "madras"
+    ]
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "country": "India",
+    "continent": "asia",
+    "lat": 17.385,
+    "lon": 78.487,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "karachi",
+    "name": "Karachi",
+    "country": "Pakistan",
+    "continent": "asia",
+    "lat": 24.861,
+    "lon": 67.01,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "lahore",
+    "name": "Lahore",
+    "country": "Pakistan",
+    "continent": "asia",
+    "lat": 31.55,
+    "lon": 74.344,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "kathmandu",
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "continent": "asia",
+    "lat": 27.717,
+    "lon": 85.324,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "colombo",
+    "name": "Colombo",
+    "country": "Sri Lanka",
+    "continent": "asia",
+    "lat": 6.927,
+    "lon": 79.861,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "kabul",
+    "name": "Kabul",
+    "country": "Afghanistan",
+    "continent": "asia",
+    "lat": 34.555,
+    "lon": 69.207,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "tashkent",
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "continent": "asia",
+    "lat": 41.299,
+    "lon": 69.24,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "almaty",
+    "name": "Almaty",
+    "country": "Kazakhstan",
+    "continent": "asia",
+    "lat": 43.238,
+    "lon": 76.946,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "tehran",
+    "name": "Tehran",
+    "country": "Iran",
+    "continent": "asia",
+    "lat": 35.689,
+    "lon": 51.389,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "baghdad",
+    "name": "Baghdad",
+    "country": "Iraq",
+    "continent": "asia",
+    "lat": 33.315,
+    "lon": 44.366,
+    "biome": "west_asia_arid",
+    "aliases": []
+  },
+  {
+    "id": "riyadh",
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "continent": "asia",
+    "lat": 24.714,
+    "lon": 46.675,
+    "biome": "west_asia_arid",
+    "aliases": []
+  },
+  {
+    "id": "dubai",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "continent": "asia",
+    "lat": 25.205,
+    "lon": 55.271,
+    "biome": "west_asia_arid",
+    "aliases": []
+  },
+  {
+    "id": "tel-aviv",
+    "name": "Tel Aviv",
+    "country": "Israel",
+    "continent": "asia",
+    "lat": 32.085,
+    "lon": 34.782,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "beirut",
+    "name": "Beirut",
+    "country": "Lebanon",
+    "continent": "asia",
+    "lat": 33.894,
+    "lon": 35.502,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "ulaanbaatar",
+    "name": "Ulaanbaatar",
+    "country": "Mongolia",
+    "continent": "asia",
+    "lat": 47.886,
+    "lon": 106.906,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "novosibirsk",
+    "name": "Novosibirsk",
+    "country": "Russia",
+    "continent": "asia",
+    "lat": 55.008,
+    "lon": 82.936,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "vladivostok",
+    "name": "Vladivostok",
+    "country": "Russia",
+    "continent": "asia",
+    "lat": 43.115,
+    "lon": 131.886,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "lisbon",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "continent": "europe",
+    "lat": 38.722,
+    "lon": -9.139,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "continent": "europe",
+    "lat": 41.387,
+    "lon": 2.17,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "country": "Italy",
+    "continent": "europe",
+    "lat": 41.903,
+    "lon": 12.496,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "milan",
+    "name": "Milan",
+    "country": "Italy",
+    "continent": "europe",
+    "lat": 45.464,
+    "lon": 9.19,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "athens",
+    "name": "Athens",
+    "country": "Greece",
+    "continent": "europe",
+    "lat": 37.984,
+    "lon": 23.728,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "country": "France",
+    "continent": "europe",
+    "lat": 43.296,
+    "lon": 5.37,
+    "biome": "mediterranean",
+    "aliases": []
+  },
+  {
+    "id": "lyon",
+    "name": "Lyon",
+    "country": "France",
+    "continent": "europe",
+    "lat": 45.764,
+    "lon": 4.836,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "dublin",
+    "name": "Dublin",
+    "country": "Ireland",
+    "continent": "europe",
+    "lat": 53.35,
+    "lon": -6.26,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "manchester",
+    "name": "Manchester",
+    "country": "United Kingdom",
+    "continent": "europe",
+    "lat": 53.481,
+    "lon": -2.242,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "continent": "europe",
+    "lat": 55.953,
+    "lon": -3.188,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "amsterdam",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "continent": "europe",
+    "lat": 52.368,
+    "lon": 4.904,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "brussels",
+    "name": "Brussels",
+    "country": "Belgium",
+    "continent": "europe",
+    "lat": 50.85,
+    "lon": 4.352,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "country": "Germany",
+    "continent": "europe",
+    "lat": 52.52,
+    "lon": 13.405,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "hamburg",
+    "name": "Hamburg",
+    "country": "Germany",
+    "continent": "europe",
+    "lat": 53.551,
+    "lon": 9.994,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "munich",
+    "name": "Munich",
+    "country": "Germany",
+    "continent": "europe",
+    "lat": 48.135,
+    "lon": 11.582,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "zurich",
+    "name": "Zurich",
+    "country": "Switzerland",
+    "continent": "europe",
+    "lat": 47.377,
+    "lon": 8.542,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "country": "Austria",
+    "continent": "europe",
+    "lat": 48.208,
+    "lon": 16.374,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "prague",
+    "name": "Prague",
+    "country": "Czechia",
+    "continent": "europe",
+    "lat": 50.076,
+    "lon": 14.438,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "warsaw",
+    "name": "Warsaw",
+    "country": "Poland",
+    "continent": "europe",
+    "lat": 52.23,
+    "lon": 21.012,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "country": "Hungary",
+    "continent": "europe",
+    "lat": 47.498,
+    "lon": 19.04,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "bucharest",
+    "name": "Bucharest",
+    "country": "Romania",
+    "continent": "europe",
+    "lat": 44.427,
+    "lon": 26.103,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "belgrade",
+    "name": "Belgrade",
+    "country": "Serbia",
+    "continent": "europe",
+    "lat": 44.787,
+    "lon": 20.457,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "sofia",
+    "name": "Sofia",
+    "country": "Bulgaria",
+    "continent": "europe",
+    "lat": 42.698,
+    "lon": 23.322,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "kyiv",
+    "name": "Kyiv",
+    "country": "Ukraine",
+    "continent": "europe",
+    "lat": 50.45,
+    "lon": 30.524,
+    "biome": "continental",
+    "aliases": [
+      "kiev"
+    ]
+  },
+  {
+    "id": "copenhagen",
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "continent": "europe",
+    "lat": 55.676,
+    "lon": 12.568,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "stockholm",
+    "name": "Stockholm",
+    "country": "Sweden",
+    "continent": "europe",
+    "lat": 59.329,
+    "lon": 18.069,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "oslo",
+    "name": "Oslo",
+    "country": "Norway",
+    "continent": "europe",
+    "lat": 59.914,
+    "lon": 10.752,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "bergen",
+    "name": "Bergen",
+    "country": "Norway",
+    "continent": "europe",
+    "lat": 60.393,
+    "lon": 5.324,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "helsinki",
+    "name": "Helsinki",
+    "country": "Finland",
+    "continent": "europe",
+    "lat": 60.17,
+    "lon": 24.938,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "saint-petersburg",
+    "name": "Saint Petersburg",
+    "country": "Russia",
+    "continent": "europe",
+    "lat": 59.934,
+    "lon": 30.335,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "reykjavik",
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "continent": "europe",
+    "lat": 64.147,
+    "lon": -21.943,
+    "biome": "northwest_europe",
+    "aliases": []
+  },
+  {
+    "id": "portland",
+    "name": "Portland",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 45.515,
+    "lon": -122.678,
+    "biome": "pacific_nw",
+    "aliases": [
+      "pdx"
+    ]
+  },
+  {
+    "id": "seattle",
+    "name": "Seattle",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 47.606,
+    "lon": -122.332,
+    "biome": "pacific_nw",
+    "aliases": []
+  },
+  {
+    "id": "vancouver",
+    "name": "Vancouver",
+    "country": "Canada",
+    "continent": "north_america",
+    "lat": 49.283,
+    "lon": -123.121,
+    "biome": "pacific_nw",
+    "aliases": []
+  },
+  {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 37.775,
+    "lon": -122.419,
+    "biome": "northern_california",
+    "aliases": [
+      "sf",
+      "bay area",
+      "oakland",
+      "san jose"
+    ]
+  },
+  {
+    "id": "sacramento",
+    "name": "Sacramento",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 38.582,
+    "lon": -121.494,
+    "biome": "northern_california",
+    "aliases": []
+  },
+  {
+    "id": "san-diego",
+    "name": "San Diego",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 32.716,
+    "lon": -117.161,
+    "biome": "southern_california",
+    "aliases": []
+  },
+  {
+    "id": "las-vegas",
+    "name": "Las Vegas",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 36.17,
+    "lon": -115.14,
+    "biome": "sonoran_mojave",
+    "aliases": []
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 33.448,
+    "lon": -112.074,
+    "biome": "sonoran_mojave",
+    "aliases": []
+  },
+  {
+    "id": "salt-lake-city",
+    "name": "Salt Lake City",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 40.761,
+    "lon": -111.891,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "denver",
+    "name": "Denver",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 39.739,
+    "lon": -104.99,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "albuquerque",
+    "name": "Albuquerque",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 35.084,
+    "lon": -106.65,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "dallas",
+    "name": "Dallas",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 32.777,
+    "lon": -96.797,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "houston",
+    "name": "Houston",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 29.76,
+    "lon": -95.37,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "austin",
+    "name": "Austin",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 30.267,
+    "lon": -97.743,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "new-orleans",
+    "name": "New Orleans",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 29.951,
+    "lon": -90.072,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "atlanta",
+    "name": "Atlanta",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 33.749,
+    "lon": -84.388,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "nashville",
+    "name": "Nashville",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 36.163,
+    "lon": -86.781,
+    "biome": "midwest_us",
+    "aliases": []
+  },
+  {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 35.227,
+    "lon": -80.843,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "miami",
+    "name": "Miami",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 25.762,
+    "lon": -80.192,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "tampa",
+    "name": "Tampa",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 27.951,
+    "lon": -82.457,
+    "biome": "gulf_south_us",
+    "aliases": []
+  },
+  {
+    "id": "washington",
+    "name": "Washington",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 38.907,
+    "lon": -77.037,
+    "biome": "northeast_us",
+    "aliases": [
+      "washington dc",
+      "dc"
+    ]
+  },
+  {
+    "id": "philadelphia",
+    "name": "Philadelphia",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 39.953,
+    "lon": -75.165,
+    "biome": "northeast_us",
+    "aliases": []
+  },
+  {
+    "id": "boston",
+    "name": "Boston",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 42.36,
+    "lon": -71.059,
+    "biome": "northeast_us",
+    "aliases": []
+  },
+  {
+    "id": "pittsburgh",
+    "name": "Pittsburgh",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 40.441,
+    "lon": -79.996,
+    "biome": "northeast_us",
+    "aliases": []
+  },
+  {
+    "id": "detroit",
+    "name": "Detroit",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 42.331,
+    "lon": -83.046,
+    "biome": "midwest_us",
+    "aliases": []
+  },
+  {
+    "id": "minneapolis",
+    "name": "Minneapolis",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 44.978,
+    "lon": -93.265,
+    "biome": "midwest_us",
+    "aliases": []
+  },
+  {
+    "id": "st-louis",
+    "name": "St. Louis",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 38.627,
+    "lon": -90.199,
+    "biome": "midwest_us",
+    "aliases": [
+      "st louis",
+      "saint louis"
+    ]
+  },
+  {
+    "id": "kansas-city",
+    "name": "Kansas City",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 39.1,
+    "lon": -94.578,
+    "biome": "midwest_us",
+    "aliases": []
+  },
+  {
+    "id": "anchorage",
+    "name": "Anchorage",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 61.218,
+    "lon": -149.9,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "honolulu",
+    "name": "Honolulu",
+    "country": "United States",
+    "continent": "north_america",
+    "lat": 21.307,
+    "lon": -157.858,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "montreal",
+    "name": "Montreal",
+    "country": "Canada",
+    "continent": "north_america",
+    "lat": 45.502,
+    "lon": -73.567,
+    "biome": "northeast_us",
+    "aliases": []
+  },
+  {
+    "id": "halifax",
+    "name": "Halifax",
+    "country": "Canada",
+    "continent": "north_america",
+    "lat": 44.649,
+    "lon": -63.575,
+    "biome": "northeast_us",
+    "aliases": []
+  },
+  {
+    "id": "calgary",
+    "name": "Calgary",
+    "country": "Canada",
+    "continent": "north_america",
+    "lat": 51.045,
+    "lon": -114.072,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "winnipeg",
+    "name": "Winnipeg",
+    "country": "Canada",
+    "continent": "north_america",
+    "lat": 49.895,
+    "lon": -97.138,
+    "biome": "continental",
+    "aliases": []
+  },
+  {
+    "id": "guadalajara",
+    "name": "Guadalajara",
+    "country": "Mexico",
+    "continent": "north_america",
+    "lat": 20.66,
+    "lon": -103.35,
+    "biome": "subtropical",
+    "aliases": []
+  },
+  {
+    "id": "monterrey",
+    "name": "Monterrey",
+    "country": "Mexico",
+    "continent": "north_america",
+    "lat": 25.687,
+    "lon": -100.316,
+    "biome": "subtropical",
+    "aliases": []
+  },
+  {
+    "id": "tijuana",
+    "name": "Tijuana",
+    "country": "Mexico",
+    "continent": "north_america",
+    "lat": 32.515,
+    "lon": -117.038,
+    "biome": "southern_california",
+    "aliases": []
+  },
+  {
+    "id": "havana",
+    "name": "Havana",
+    "country": "Cuba",
+    "continent": "north_america",
+    "lat": 23.114,
+    "lon": -82.367,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "san-juan",
+    "name": "San Juan",
+    "country": "Puerto Rico",
+    "continent": "north_america",
+    "lat": 18.466,
+    "lon": -66.106,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "santo-domingo",
+    "name": "Santo Domingo",
+    "country": "Dominican Republic",
+    "continent": "north_america",
+    "lat": 18.486,
+    "lon": -69.931,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "guatemala-city",
+    "name": "Guatemala City",
+    "country": "Guatemala",
+    "continent": "north_america",
+    "lat": 14.635,
+    "lon": -90.507,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "san-jose-cr",
+    "name": "San Jose",
+    "country": "Costa Rica",
+    "continent": "north_america",
+    "lat": 9.928,
+    "lon": -84.091,
+    "biome": "tropical_highland",
+    "aliases": [
+      "san jose costa rica"
+    ]
+  },
+  {
+    "id": "panama-city",
+    "name": "Panama City",
+    "country": "Panama",
+    "continent": "north_america",
+    "lat": 8.983,
+    "lon": -79.517,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "medellin",
+    "name": "Medellin",
+    "country": "Colombia",
+    "continent": "south_america",
+    "lat": 6.244,
+    "lon": -75.581,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "caracas",
+    "name": "Caracas",
+    "country": "Venezuela",
+    "continent": "south_america",
+    "lat": 10.48,
+    "lon": -66.904,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "quito",
+    "name": "Quito",
+    "country": "Ecuador",
+    "continent": "south_america",
+    "lat": -0.181,
+    "lon": -78.468,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "la-paz",
+    "name": "La Paz",
+    "country": "Bolivia",
+    "continent": "south_america",
+    "lat": -16.49,
+    "lon": -68.119,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "santiago",
+    "name": "Santiago",
+    "country": "Chile",
+    "continent": "south_america",
+    "lat": -33.449,
+    "lon": -70.669,
+    "biome": "southern_cone",
+    "aliases": []
+  },
+  {
+    "id": "montevideo",
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "continent": "south_america",
+    "lat": -34.901,
+    "lon": -56.165,
+    "biome": "southern_cone",
+    "aliases": []
+  },
+  {
+    "id": "cordoba-ar",
+    "name": "Cordoba",
+    "country": "Argentina",
+    "continent": "south_america",
+    "lat": -31.42,
+    "lon": -64.189,
+    "biome": "southern_cone",
+    "aliases": [
+      "cordoba argentina"
+    ]
+  },
+  {
+    "id": "porto-alegre",
+    "name": "Porto Alegre",
+    "country": "Brazil",
+    "continent": "south_america",
+    "lat": -30.035,
+    "lon": -51.218,
+    "biome": "southern_cone",
+    "aliases": []
+  },
+  {
+    "id": "brasilia",
+    "name": "Brasilia",
+    "country": "Brazil",
+    "continent": "south_america",
+    "lat": -15.794,
+    "lon": -47.883,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "salvador",
+    "name": "Salvador",
+    "country": "Brazil",
+    "continent": "south_america",
+    "lat": -12.978,
+    "lon": -38.502,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "manaus",
+    "name": "Manaus",
+    "country": "Brazil",
+    "continent": "south_america",
+    "lat": -3.119,
+    "lon": -60.022,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "adelaide",
+    "name": "Adelaide",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -34.929,
+    "lon": 138.601,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "canberra",
+    "name": "Canberra",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -35.281,
+    "lon": 149.13,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "hobart",
+    "name": "Hobart",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -42.882,
+    "lon": 147.327,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "darwin",
+    "name": "Darwin",
+    "country": "Australia",
+    "continent": "oceania",
+    "lat": -12.463,
+    "lon": 130.846,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "wellington",
+    "name": "Wellington",
+    "country": "New Zealand",
+    "continent": "oceania",
+    "lat": -41.287,
+    "lon": 174.776,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "christchurch",
+    "name": "Christchurch",
+    "country": "New Zealand",
+    "continent": "oceania",
+    "lat": -43.532,
+    "lon": 172.637,
+    "biome": "oceania",
+    "aliases": []
+  },
+  {
+    "id": "suva",
+    "name": "Suva",
+    "country": "Fiji",
+    "continent": "oceania",
+    "lat": -18.142,
+    "lon": 178.442,
+    "biome": "tropical_coastal",
+    "aliases": []
+  },
+  {
+    "id": "shenzhen",
+    "name": "Shenzhen",
+    "country": "China",
+    "continent": "asia",
+    "lat": 22.543,
+    "lon": 114.058,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "bandung",
+    "name": "Bandung",
+    "country": "Indonesia",
+    "continent": "asia",
+    "lat": -6.917,
+    "lon": 107.619,
+    "biome": "tropical_highland",
+    "aliases": []
+  },
+  {
+    "id": "suzhou",
+    "name": "Suzhou",
+    "country": "China",
+    "continent": "asia",
+    "lat": 31.299,
+    "lon": 120.585,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "ahmedabad",
+    "name": "Ahmedabad",
+    "country": "India",
+    "continent": "asia",
+    "lat": 23.023,
+    "lon": 72.571,
+    "biome": "south_asia",
+    "aliases": []
+  },
+  {
+    "id": "hangzhou",
+    "name": "Hangzhou",
+    "country": "China",
+    "continent": "asia",
+    "lat": 30.274,
+    "lon": 120.155,
+    "biome": "east_asia",
+    "aliases": []
+  },
+  {
+    "id": "xian",
+    "name": "Xi'an",
+    "country": "China",
+    "continent": "asia",
+    "lat": 34.342,
+    "lon": 108.94,
+    "biome": "continental",
+    "aliases": [
+      "xi an",
+      "xian"
+    ]
+  },
+  {
+    "id": "dongguan",
+    "name": "Dongguan",
+    "country": "China",
+    "continent": "asia",
+    "lat": 23.021,
+    "lon": 113.752,
+    "biome": "east_asia",
+    "aliases": []
+  }
+]

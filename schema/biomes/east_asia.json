@@ -1,0 +1,10 @@
+{
+  "id": "east_asia",
+  "name": "East Asia",
+  "bounds": { "minLat": 22, "maxLat": 42, "minLon": 110, "maxLon": 125 },
+  "ko": {
+    "1": { "phenomena": ["plum rain approaching", "camellia bloom"], "localFlora": ["camellia"], "localWeatherCue": "Damp coastal chill" },
+    "14": { "phenomena": ["canola fields gold"], "localFlora": ["rapeseed", "magnolia"], "localFauna": ["swallows return"] },
+    "33": { "phenomena": ["lotus season peak"], "localFlora": ["lotus ponds"], "localWeatherCue": "Humid plum rain" }
+  }
+}

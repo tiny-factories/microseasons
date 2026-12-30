@@ -1,0 +1,892 @@
+{
+  "id": "los-angeles",
+  "name": "Los Angeles",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:43:22.686Z",
+  "seasons": {
+    "1": {
+      "name": "Winter rain wakes the canyon frogs",
+      "notice": "After a wet evening, stand near a canyon creek and listen for a two note chorus.",
+      "phenomena": [
+        "winter storms",
+        "frog chorus"
+      ],
+      "fauna": [
+        "Pacific chorus frog"
+      ],
+      "energy": "build"
+    },
+    "2": {
+      "name": "Ceanothus clouds the hillsides blue",
+      "notice": "Look for smoky blue patches in the chaparral and smell honey as you pass.",
+      "phenomena": [
+        "native bloom",
+        "green slopes"
+      ],
+      "flora": [
+        "ceanothus"
+      ],
+      "energy": "build"
+    },
+    "3": {
+      "name": "Hillsides turn briefly, brightly green",
+      "notice": "Look up at slopes that were straw brown in autumn and find new grass.",
+      "phenomena": [
+        "soaked soil",
+        "new grass"
+      ],
+      "flora": [
+        "wild oats"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "Coral trees flower on bare branches",
+      "notice": "Look along wide street medians for scarlet spikes on thick, leafless limbs.",
+      "phenomena": [
+        "red bloom",
+        "clear air"
+      ],
+      "flora": [
+        "coral tree"
+      ],
+      "energy": "turn"
+    },
+    "5": {
+      "name": "Pink trumpet trees colour the streets",
+      "notice": "Find a leafless tree covered in pink, then the matching circle beneath it.",
+      "phenomena": [
+        "street blossom",
+        "warm sun"
+      ],
+      "flora": [
+        "pink trumpet tree"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Crane flies bump against porch lights",
+      "notice": "Watch for long, harmless legs drifting along stucco walls after damp nights.",
+      "phenomena": [
+        "damp soil",
+        "insect hatch"
+      ],
+      "fauna": [
+        "crane fly"
+      ],
+      "energy": "turn"
+    },
+    "7": {
+      "name": "Sycamores unfold their woolly new leaves",
+      "notice": "Feel a young leaf by a creek path and notice its soft, pale fuzz.",
+      "phenomena": [
+        "new leaves",
+        "running creeks"
+      ],
+      "flora": [
+        "western sycamore"
+      ],
+      "energy": "build"
+    },
+    "8": {
+      "name": "Hooded orioles return to fan palms",
+      "notice": "Look for a flash of yellow orange beneath the shaggy skirts of tall palms.",
+      "phenomena": [
+        "returning birds",
+        "mild sun"
+      ],
+      "flora": [
+        "fan palm"
+      ],
+      "fauna": [
+        "hooded oriole"
+      ],
+      "energy": "turn"
+    },
+    "9": {
+      "name": "Poppies open once the sun arrives",
+      "notice": "Visit a sunny slope at noon, since the orange cups stay furled in shade.",
+      "phenomena": [
+        "wildflower bloom",
+        "dry sunshine"
+      ],
+      "flora": [
+        "California poppy",
+        "lupine"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Orange blossom drifts over backyard walls",
+      "notice": "After sunset, stop where the air turns sweet and look for waxy white stars.",
+      "phenomena": [
+        "citrus scent",
+        "warm nights"
+      ],
+      "flora": [
+        "orange"
+      ],
+      "energy": "rest"
+    },
+    "11": {
+      "name": "Fence lizards do pushups on walls",
+      "notice": "Watch sunny blocks for a small grey lizard flashing a blue belly.",
+      "phenomena": [
+        "basking",
+        "territorial display"
+      ],
+      "fauna": [
+        "western fence lizard"
+      ],
+      "energy": "build"
+    },
+    "12": {
+      "name": "Late showers rinse the mountain views",
+      "notice": "After rain, look north for sharp ridgelines and every fold in the San Gabriels.",
+      "phenomena": [
+        "spring showers",
+        "clear views"
+      ],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Mustard stands tall on the slopes",
+      "notice": "Look for yellow stalks higher than your head along hillside trails and freeway cuts.",
+      "phenomena": [
+        "yellow hills",
+        "warm days"
+      ],
+      "flora": [
+        "black mustard"
+      ],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Gray whales pass close with calves",
+      "notice": "From Point Vicente, watch the kelp line for a low, heart shaped spout.",
+      "phenomena": [
+        "whale migration",
+        "spring wind"
+      ],
+      "fauna": [
+        "gray whale"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "Bush sunflowers gild the coastal bluffs",
+      "notice": "Look for low mounds of yellow daisies between the road and the sea.",
+      "phenomena": [
+        "coastal bloom",
+        "sea breeze"
+      ],
+      "flora": [
+        "California brittlebush"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Mockingbirds sing through the night",
+      "notice": "Lie awake and count how many borrowed songs one bird strings together.",
+      "phenomena": [
+        "night song",
+        "cool nights"
+      ],
+      "fauna": [
+        "northern mockingbird"
+      ],
+      "energy": "build"
+    },
+    "17": {
+      "name": "Strawberries scent the market aisles",
+      "notice": "Follow the smell, then choose fruit that is red right up to the leaves.",
+      "phenomena": [
+        "berry harvest",
+        "mild sun"
+      ],
+      "flora": [
+        "strawberry"
+      ],
+      "energy": "harvest"
+    },
+    "18": {
+      "name": "Sticky monkeyflowers line the canyon trails",
+      "notice": "Look for apricot trumpets on shrubs whose leaves cling lightly to your fingers.",
+      "phenomena": [
+        "trailside bloom",
+        "drying creeks"
+      ],
+      "flora": [
+        "sticky monkeyflower",
+        "black sage"
+      ],
+      "fauna": [
+        "Anna's hummingbird"
+      ],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Green hills fade back to straw",
+      "notice": "Compare slopes facing north and south, and see which one loses its green first.",
+      "phenomena": [
+        "drying grass",
+        "steady sun"
+      ],
+      "flora": [
+        "wild oats"
+      ],
+      "energy": "turn"
+    },
+    "20": {
+      "name": "Chaparral yuccas raise tall white candles",
+      "notice": "Scan rocky slopes for creamy flower towers standing far above the grey brush.",
+      "phenomena": [
+        "flower spikes",
+        "dry hills"
+      ],
+      "flora": [
+        "chaparral yucca"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Jacarandas open violet over parked cars",
+      "notice": "Look down a residential street for a purple ceiling and sticky bells underfoot.",
+      "phenomena": [
+        "violet bloom",
+        "soft light"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "turn"
+    },
+    "22": {
+      "name": "Morning cloud settles over the basin",
+      "notice": "Notice a flat white sky at breakfast, then the first blue hole after lunch.",
+      "phenomena": [
+        "marine layer",
+        "grey mornings"
+      ],
+      "energy": "wait"
+    },
+    "23": {
+      "name": "Matilija poppies unfold crumpled white petals",
+      "notice": "Look on dry banks for huge papery flowers with a yolk yellow centre.",
+      "phenomena": [
+        "native bloom",
+        "hazy sun"
+      ],
+      "flora": [
+        "Matilija poppy"
+      ],
+      "energy": "build"
+    },
+    "24": {
+      "name": "Grunion ride the night tides ashore",
+      "notice": "After a full or new moon high tide, look for silver fish wriggling on sand.",
+      "phenomena": [
+        "night tides",
+        "spawning"
+      ],
+      "fauna": [
+        "California grunion"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Purple petals carpet the grey pavements",
+      "notice": "Walk under a jacaranda and hear the fallen bells pop softly beneath your shoes.",
+      "phenomena": [
+        "fallen blossom",
+        "overcast"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "rest"
+    },
+    "26": {
+      "name": "June gloom hides the ocean",
+      "notice": "At the beach, listen for surf you cannot see beyond the pale edge of fog.",
+      "phenomena": [
+        "low cloud",
+        "coastal fog"
+      ],
+      "fauna": [
+        "western gull"
+      ],
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Southern magnolias open wide white bowls",
+      "notice": "Look among glossy leaves for a flower larger than your hand, smelling of lemon.",
+      "phenomena": [
+        "lemon scent",
+        "late sun"
+      ],
+      "flora": [
+        "southern magnolia"
+      ],
+      "energy": "rest"
+    },
+    "28": {
+      "name": "Cloud burns back to the coast",
+      "notice": "From a hill in the afternoon, look west for a white wall resting offshore.",
+      "phenomena": [
+        "retreating cloud",
+        "long days"
+      ],
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Agapanthus globes line the driveways",
+      "notice": "Look for blue and white flower heads bobbing on tall stems along the strip.",
+      "phenomena": [
+        "garden bloom",
+        "warm afternoons"
+      ],
+      "flora": [
+        "agapanthus"
+      ],
+      "energy": "build"
+    },
+    "30": {
+      "name": "Buckwheat domes hum on dry hillsides",
+      "notice": "Bend close to pinkish white flower clusters and count the different small bees.",
+      "phenomena": [
+        "insect hum",
+        "dry heat"
+      ],
+      "flora": [
+        "California buckwheat"
+      ],
+      "fauna": [
+        "native bee"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Sage scents the hot canyon air",
+      "notice": "Brush past grey leaves at the trail edge and smell your sleeve afterward.",
+      "phenomena": [
+        "resinous heat",
+        "still air"
+      ],
+      "flora": [
+        "white sage",
+        "California sagebrush"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Green fig beetles blunder through yards",
+      "notice": "Listen for a loud, clumsy buzz and look for a metallic green flash.",
+      "phenomena": [
+        "beetle flight",
+        "ripe fruit"
+      ],
+      "fauna": [
+        "figeater beetle"
+      ],
+      "energy": "turn"
+    },
+    "33": {
+      "name": "Crape myrtles bloom in the heat",
+      "notice": "Look for crinkled pink and white clusters where most street trees are only green.",
+      "phenomena": [
+        "summer bloom",
+        "strong sun"
+      ],
+      "flora": [
+        "crape myrtle"
+      ],
+      "energy": "build"
+    },
+    "34": {
+      "name": "Shorebirds return to the Los Angeles River",
+      "notice": "In the shallow lower channel, look for small birds hurrying over the wet concrete.",
+      "phenomena": [
+        "southbound migration",
+        "warm shallows"
+      ],
+      "fauna": [
+        "western sandpiper",
+        "black necked stilt"
+      ],
+      "energy": "turn"
+    },
+    "35": {
+      "name": "Peaches soften in the market crates",
+      "notice": "Smell the stem end and choose one that gives slightly near the seam.",
+      "phenomena": [
+        "stone fruit harvest",
+        "warm mornings"
+      ],
+      "flora": [
+        "peach",
+        "plum",
+        "nectarine"
+      ],
+      "energy": "harvest"
+    },
+    "36": {
+      "name": "Night jasmine floats over warm fences",
+      "notice": "Walk after dark and find where the sweetness begins, then where it ends.",
+      "phenomena": [
+        "night scent",
+        "warm evenings"
+      ],
+      "flora": [
+        "night blooming jasmine"
+      ],
+      "energy": "rest"
+    },
+    "37": {
+      "name": "Ants march indoors looking for water",
+      "notice": "Follow the thin moving line back along the skirting to its smallest crack.",
+      "phenomena": [
+        "household trails",
+        "dry soil"
+      ],
+      "fauna": [
+        "Argentine ant"
+      ],
+      "energy": "wait"
+    },
+    "38": {
+      "name": "Sea swimming turns easy and mild",
+      "notice": "Wade in at midday and notice how little your shoulders rise at the first wave.",
+      "phenomena": [
+        "warm sea",
+        "gentle surf"
+      ],
+      "fauna": [
+        "brown pelican"
+      ],
+      "energy": "rest"
+    },
+    "39": {
+      "name": "Grass hills bleach almost to white",
+      "notice": "Look at noon slopes and find dark oaks holding the only deep shade.",
+      "phenomena": [
+        "bleached grass",
+        "high heat"
+      ],
+      "flora": [
+        "coast live oak"
+      ],
+      "energy": "wait"
+    },
+    "40": {
+      "name": "Figs split on backyard branches",
+      "notice": "Look for a drop of syrup at the base and wasps already waiting.",
+      "phenomena": [
+        "fig harvest",
+        "hot days"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "fauna": [
+        "paper wasp"
+      ],
+      "energy": "harvest"
+    },
+    "41": {
+      "name": "California fuchsia feeds the hummingbirds",
+      "notice": "In native gardens, look for scarlet tubes blazing above grey, thirsty leaves.",
+      "phenomena": [
+        "late bloom",
+        "dry ground"
+      ],
+      "flora": [
+        "California fuchsia"
+      ],
+      "fauna": [
+        "Allen's hummingbird"
+      ],
+      "energy": "build"
+    },
+    "42": {
+      "name": "Heat stays trapped in valley walls",
+      "notice": "Touch a stucco wall in the Valley after dinner and feel the day still inside.",
+      "phenomena": [
+        "hot nights",
+        "baked concrete"
+      ],
+      "energy": "wait"
+    },
+    "43": {
+      "name": "High clouds bring sticky desert air",
+      "notice": "Look east in the afternoon for white towers building behind the mountains.",
+      "phenomena": [
+        "humid heat",
+        "distant thunderheads"
+      ],
+      "energy": "wait"
+    },
+    "44": {
+      "name": "Poison oak reddens in dry gullies",
+      "notice": "Admire the scarlet leaves in threes from the middle of the trail.",
+      "phenomena": [
+        "red leaves",
+        "drying brush"
+      ],
+      "flora": [
+        "poison oak"
+      ],
+      "energy": "turn"
+    },
+    "45": {
+      "name": "Silk floss trees open pink stars",
+      "notice": "Look up a thorn studded green trunk to wide pink flowers against blue sky.",
+      "phenomena": [
+        "street bloom",
+        "even day and night"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "energy": "turn"
+    },
+    "46": {
+      "name": "White crowned sparrows return to hedges",
+      "notice": "Listen near weedy lots for a thin, sweet whistle that ends in a trill.",
+      "phenomena": [
+        "winter visitors",
+        "clear mornings"
+      ],
+      "fauna": [
+        "white crowned sparrow"
+      ],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Tarantulas wander the dusty fire roads",
+      "notice": "Near sunset in the Santa Monica Mountains, watch the trail for a slow dark walker.",
+      "phenomena": [
+        "evening warmth",
+        "dusty trails"
+      ],
+      "fauna": [
+        "tarantula"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Hot east wind rattles the palms",
+      "notice": "Listen for dry fronds scraping, and feel your lips and hands go tight.",
+      "phenomena": [
+        "desert wind",
+        "very dry air"
+      ],
+      "flora": [
+        "Mexican fan palm"
+      ],
+      "energy": "wait"
+    },
+    "49": {
+      "name": "Acorn woodpeckers fill their storage trees",
+      "notice": "Listen for laughing calls and look for bark drilled with rows of neat holes.",
+      "phenomena": [
+        "acorn harvest",
+        "brief showers"
+      ],
+      "flora": [
+        "oak"
+      ],
+      "fauna": [
+        "acorn woodpecker"
+      ],
+      "energy": "harvest"
+    },
+    "50": {
+      "name": "Yellow rumped warblers flit through palms",
+      "notice": "Listen for a sharp, dry chip and watch for a yellow patch above the tail.",
+      "phenomena": [
+        "arriving birds",
+        "milder days"
+      ],
+      "fauna": [
+        "yellow rumped warbler"
+      ],
+      "energy": "turn"
+    },
+    "51": {
+      "name": "Buckwheat rusts across the canyons",
+      "notice": "Look for dark cinnamon seed heads among grey sage in the low sun.",
+      "phenomena": [
+        "rust colours",
+        "ripe seed"
+      ],
+      "flora": [
+        "California buckwheat"
+      ],
+      "energy": "turn"
+    },
+    "52": {
+      "name": "Santa Ana winds sharpen every ridge",
+      "notice": "Look for ocean islands standing clear on the horizon, and smell for smoke.",
+      "phenomena": [
+        "offshore wind",
+        "long views"
+      ],
+      "energy": "wait"
+    },
+    "53": {
+      "name": "Pomegranates crack above the garden walls",
+      "notice": "Look for a jagged red split and finches or squirrels working at the seeds.",
+      "phenomena": [
+        "fruit harvest",
+        "cooler dusk"
+      ],
+      "flora": [
+        "pomegranate"
+      ],
+      "fauna": [
+        "house finch"
+      ],
+      "energy": "harvest"
+    },
+    "54": {
+      "name": "Coyote brush sends silk downwind",
+      "notice": "Shake a twig lightly and watch white tufts lift across the trail.",
+      "phenomena": [
+        "drifting seed",
+        "still sunshine"
+      ],
+      "flora": [
+        "coyote brush"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Persimmons hang like small lanterns",
+      "notice": "Look for orange fruit glowing on branches that are losing their leaves.",
+      "phenomena": [
+        "persimmon harvest",
+        "warm dry days"
+      ],
+      "flora": [
+        "persimmon"
+      ],
+      "energy": "harvest"
+    },
+    "56": {
+      "name": "First rain lifts the dust smell",
+      "notice": "Open a window as it starts and breathe in wet earth, asphalt and sage.",
+      "phenomena": [
+        "first storms",
+        "wet earth"
+      ],
+      "flora": [
+        "California sagebrush"
+      ],
+      "energy": "turn"
+    },
+    "57": {
+      "name": "Sycamore leaves clatter down the washes",
+      "notice": "Walk a creek path and hear brown leaves as broad as plates scrape and roll.",
+      "phenomena": [
+        "leaf fall",
+        "cooler nights"
+      ],
+      "flora": [
+        "western sycamore"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Sweetgums redden along suburban streets",
+      "notice": "Look for star leaves in crimson and plum, bright against dark green ficus.",
+      "phenomena": [
+        "street colour",
+        "gentle sun"
+      ],
+      "flora": [
+        "sweetgum"
+      ],
+      "energy": "turn"
+    },
+    "59": {
+      "name": "Monarchs cluster in coastal eucalyptus",
+      "notice": "On a cool morning, look for dull hanging leaves that open into orange wings.",
+      "phenomena": [
+        "wintering butterflies",
+        "sheltered groves"
+      ],
+      "flora": [
+        "eucalyptus"
+      ],
+      "fauna": [
+        "monarch butterfly"
+      ],
+      "energy": "rest"
+    },
+    "60": {
+      "name": "Toyon berries redden the canyons",
+      "notice": "Look for heavy scarlet clusters among leathery leaves on the shaded slopes.",
+      "phenomena": [
+        "red berries",
+        "mild days"
+      ],
+      "flora": [
+        "toyon"
+      ],
+      "fauna": [
+        "cedar waxwing"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Sunsets burn early over the Pacific",
+      "notice": "Reach the shore well before five and watch pink climb the mountains behind you.",
+      "phenomena": [
+        "earliest sunsets",
+        "clear air"
+      ],
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Great horned owls duet in eucalyptus",
+      "notice": "Soon after dark, listen for two voices, one deeper, trading soft hoots.",
+      "phenomena": [
+        "owl calls",
+        "cool nights"
+      ],
+      "flora": [
+        "eucalyptus"
+      ],
+      "fauna": [
+        "great horned owl"
+      ],
+      "energy": "build"
+    },
+    "63": {
+      "name": "Parrots shout over the winter dusk",
+      "notice": "In Pasadena and the San Gabriel Valley, look for loud green flocks heading to roost.",
+      "phenomena": [
+        "evening roosts",
+        "short days"
+      ],
+      "fauna": [
+        "red crowned parrot"
+      ],
+      "energy": "rest"
+    },
+    "64": {
+      "name": "Navel oranges glow on dark trees",
+      "notice": "Look over garden fences for bright fruit, and smell the oil on a scratched peel.",
+      "phenomena": [
+        "citrus harvest",
+        "cool air"
+      ],
+      "flora": [
+        "navel orange"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "Highest tides swallow the winter beaches",
+      "notice": "Around the new or full moon, watch waves reach steps that usually stay dry.",
+      "phenomena": [
+        "king tides",
+        "winter swell"
+      ],
+      "fauna": [
+        "sanderling"
+      ],
+      "energy": "wait"
+    },
+    "66": {
+      "name": "Storms send brown water seaward",
+      "notice": "From a bridge, watch the river run fast between its banks after steady rain.",
+      "phenomena": [
+        "winter storms",
+        "fast runoff"
+      ],
+      "energy": "turn"
+    },
+    "67": {
+      "name": "Manzanita bells open in cold air",
+      "notice": "Look beneath stiff leaves for tiny pink urns on smooth, dark red branches.",
+      "phenomena": [
+        "winter bloom",
+        "crisp mornings"
+      ],
+      "flora": [
+        "manzanita"
+      ],
+      "fauna": [
+        "Anna's hummingbird"
+      ],
+      "energy": "build"
+    },
+    "68": {
+      "name": "Southbound whales spout past the cliffs",
+      "notice": "From Palos Verdes, scan the flat morning sea for a brief white puff.",
+      "phenomena": [
+        "whale migration",
+        "calm sea"
+      ],
+      "fauna": [
+        "gray whale"
+      ],
+      "energy": "turn"
+    },
+    "69": {
+      "name": "Hummingbirds weave nests of spider silk",
+      "notice": "Follow a female carrying fluff to a cup no wider than a walnut.",
+      "phenomena": [
+        "nest building",
+        "dry sunshine"
+      ],
+      "fauna": [
+        "Anna's hummingbird",
+        "Allen's hummingbird"
+      ],
+      "energy": "build"
+    },
+    "70": {
+      "name": "Rain leaves snow on distant peaks",
+      "notice": "When the storm clears, look beyond the skyline for white along the San Gabriels.",
+      "phenomena": [
+        "clearing storms",
+        "distant snow"
+      ],
+      "energy": "rest"
+    },
+    "71": {
+      "name": "Aloes light their torches in gardens",
+      "notice": "Look for red and orange spikes above fleshy rosettes, busy with small birds.",
+      "phenomena": [
+        "winter bloom",
+        "bright mornings"
+      ],
+      "flora": [
+        "tree aloe"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "72": {
+      "name": "Acacias dust the roadsides yellow",
+      "notice": "Look for clouds of tiny soft pompoms, and notice pollen gathering at the kerb.",
+      "phenomena": [
+        "yellow bloom",
+        "lengthening days"
+      ],
+      "flora": [
+        "acacia"
+      ],
+      "energy": "turn"
+    }
+  }
+}

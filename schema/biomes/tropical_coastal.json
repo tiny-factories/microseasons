@@ -1,0 +1,10 @@
+{
+  "id": "tropical_coastal",
+  "name": "Tropical coastal",
+  "bounds": { "minLat": -25, "maxLat": -15, "minLon": -45, "maxLon": -40 },
+  "ko": {
+    "1": { "phenomena": ["ipê trees bloom"], "localFlora": ["ipê yellow", "frangipani"], "localFauna": ["toucan calls"] },
+    "14": { "phenomena": ["atlantic warmth"], "localWeatherCue": "Beach season opens" },
+    "33": { "phenomena": ["tropical afternoon storms"], "localWeatherCue": "Humid summer peak" }
+  }
+}

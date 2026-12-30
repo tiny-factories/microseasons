@@ -1,0 +1,17 @@
+{
+  "name": "@tiny-seasons/arena-publisher",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/publish.js",
+  "types": "./dist/publish.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@tiny-seasons/core": "file:../core"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "tropical_highland",
+  "name": "Tropical highland",
+  "bounds": { "minLat": 3, "maxLat": 7, "minLon": -76, "maxLon": -73 },
+  "ko": {
+    "1": { "phenomena": ["eternal spring flowers"], "localFlora": ["bougainvillea", "tree fern"], "localWeatherCue": "Cool mornings, warm afternoons" },
+    "14": { "phenomena": ["fern unfurling"], "localFlora": ["orchids", "chrysanthemums"], "localWeatherCue": "Afternoon showers" },
+    "33": { "phenomena": ["cloud forest mist"], "localWeatherCue": "Two rainy seasons" }
+  }
+}

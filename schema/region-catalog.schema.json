@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tiny-seasons.dev/schema/region-catalog.json",
+  "title": "RegionCatalog",
+  "description": "A region-native microseason catalog: 72 seasons keyed to the canonical kō calendar slots, with local names, phenomena, and optional date offsets.",
+  "type": "object",
+  "required": ["id", "name", "hemisphere", "version", "generator", "reviewed", "seasons"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "name": { "type": "string" },
+    "hemisphere": { "enum": ["north", "south", "equatorial"] },
+    "version": { "type": "integer", "minimum": 1 },
+    "generator": {
+      "type": "string",
+      "description": "How this catalog was produced: 'hand-authored' or a model id"
+    },
+    "reviewed": {
+      "type": "boolean",
+      "description": "True once a human maintainer has reviewed and approved the catalog"
+    },
+    "notes": { "type": "string" },
+    "seasons": {
+      "type": "object",
+      "minProperties": 72,
+      "maxProperties": 72,
+      "patternProperties": {
+        "^([1-9]|[1-6][0-9]|7[0-2])$": {
+          "type": "object",
+          "required": ["name", "phenomena", "energy"],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Region-native season name in the spirit of the kō, e.g. 'Chinook winds soften the frost'"
+            },
+            "phenomena": {
+              "type": "array",
+              "items": { "type": "string" },
+              "minItems": 1,
+              "maxItems": 3
+            },
+            "flora": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
+            "fauna": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
+            "weatherCue": { "type": "string" },
+            "notice": {
+              "type": "string",
+              "description": "One sentence on what to look, listen or smell for"
+            },
+            "energy": { "enum": ["rest", "build", "harvest", "turn", "wait"] },
+            "dateOffsetDays": {
+              "type": "integer",
+              "minimum": -20,
+              "maximum": 20,
+              "description": "Shift of this season's window relative to the canonical kō dates (positive = later than Japan)"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

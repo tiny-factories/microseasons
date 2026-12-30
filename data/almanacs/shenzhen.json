@@ -1,0 +1,849 @@
+{
+  "id": "shenzhen",
+  "name": "Shenzhen",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:49:16.426Z",
+  "seasons": {
+    "1": {
+      "name": "Black faced spoonbills sweep the bay",
+      "notice": "From the bay promenade, look for white birds swinging flat bills through shallow water.",
+      "phenomena": [
+        "feeding waders",
+        "cool haze"
+      ],
+      "fauna": [
+        "black faced spoonbill"
+      ],
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Mangrove seedlings dangle like green pencils",
+      "notice": "Look along the Futian shore for slender seedlings hanging from their parent branches.",
+      "phenomena": [
+        "ripening propagules",
+        "low tide"
+      ],
+      "flora": [
+        "kandelia mangrove"
+      ],
+      "energy": "build"
+    },
+    "3": {
+      "name": "Bougainvillea spills over footbridge rails",
+      "notice": "Look up at the overpasses, where magenta bracts surround tiny cream flowers.",
+      "phenomena": [
+        "bright bracts",
+        "dry warmth"
+      ],
+      "flora": [
+        "bougainvillea"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "Morning haze hides the far shore",
+      "notice": "Stand by the bay and see whether the hills across the water have edges.",
+      "phenomena": [
+        "coastal haze",
+        "mild dawns"
+      ],
+      "energy": "wait"
+    },
+    "5": {
+      "name": "Gulls grow dark hoods for spring",
+      "notice": "Look for winter gulls whose white heads are turning chocolate brown.",
+      "phenomena": [
+        "changing plumage",
+        "light breeze"
+      ],
+      "fauna": [
+        "black headed gull"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Sea fog climbs the glass towers",
+      "notice": "Watch upper floors vanish, reappear and vanish again as damp air crosses the bay.",
+      "phenomena": [
+        "sea fog",
+        "drizzle"
+      ],
+      "energy": "wait"
+    },
+    "7": {
+      "name": "Pink trumpet trees flower on bare wood",
+      "notice": "Look for clusters of pale pink trumpets, and whole blooms scattered on wet paving.",
+      "phenomena": [
+        "pink blossom",
+        "grey showers"
+      ],
+      "flora": [
+        "pink trumpet tree"
+      ],
+      "energy": "build"
+    },
+    "8": {
+      "name": "Mudskippers return to warm mud",
+      "notice": "Watch the mangrove edge at low tide for small fish skipping between puddles.",
+      "phenomena": [
+        "warming mud",
+        "low tide"
+      ],
+      "fauna": [
+        "mudskipper"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Bees work the Nanshan lychee groves",
+      "notice": "Listen beneath old lychees on the lower slopes for a hum from the cream sprays.",
+      "phenomena": [
+        "orchard bloom",
+        "mild breeze"
+      ],
+      "flora": [
+        "lychee"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Rhododendrons flush high on Wutong Mountain",
+      "notice": "Look up the slopes for tall evergreen shrubs clouded in pale pink bloom.",
+      "phenomena": [
+        "hillside blossom",
+        "warm clear days"
+      ],
+      "flora": [
+        "rhododendron"
+      ],
+      "energy": "build"
+    },
+    "11": {
+      "name": "Cuckoos call over the reservoirs",
+      "notice": "Listen for a loud three note phrase climbing the scale until it breaks off.",
+      "phenomena": [
+        "rising calls",
+        "hazy warmth"
+      ],
+      "fauna": [
+        "large hawk cuckoo"
+      ],
+      "energy": "turn"
+    },
+    "12": {
+      "name": "Balconies drip in the southerly damp",
+      "notice": "Notice laundry that never quite dries and windows fogged on the outside.",
+      "phenomena": [
+        "humid southerlies",
+        "condensation"
+      ],
+      "energy": "wait"
+    },
+    "13": {
+      "name": "Shorebirds redden on the mudflats",
+      "notice": "Scan the bay at falling tide for small waders in fresh rusty breeding plumage.",
+      "phenomena": [
+        "spring passage",
+        "ebb tide"
+      ],
+      "fauna": [
+        "curlew sandpiper"
+      ],
+      "energy": "turn"
+    },
+    "14": {
+      "name": "Fiddler crabs wave from the banks",
+      "notice": "Crouch by the mangrove boardwalk and watch males lift one oversized claw.",
+      "phenomena": [
+        "crab display",
+        "warm mud"
+      ],
+      "fauna": [
+        "fiddler crab"
+      ],
+      "energy": "build"
+    },
+    "15": {
+      "name": "Jacarandas haze the side roads violet",
+      "notice": "Look for blue violet bells overhead and a second carpet forming below.",
+      "phenomena": [
+        "violet blossom",
+        "first hot days"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Waterfalls find their voice at Wutong",
+      "notice": "After rain, listen on the mountain trail for streams hidden all winter.",
+      "phenomena": [
+        "running streams",
+        "warm rain"
+      ],
+      "flora": [
+        "fern"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Tree frogs answer from park ponds",
+      "notice": "Stand by dark water after a shower and listen for short, knocking calls.",
+      "phenomena": [
+        "frog calls",
+        "wet nights"
+      ],
+      "fauna": [
+        "brown tree frog"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Fishing boats rest in Yantian harbour",
+      "notice": "Look for trawlers moored side by side as the summer closed season begins.",
+      "phenomena": [
+        "quiet harbour",
+        "muggy showers"
+      ],
+      "energy": "rest"
+    },
+    "19": {
+      "name": "Black rain clouds swallow Ping An tower",
+      "notice": "Watch the tallest tower lose its top, then its middle, before rain arrives.",
+      "phenomena": [
+        "cloudbursts",
+        "low cloud"
+      ],
+      "energy": "turn"
+    },
+    "20": {
+      "name": "Sea hibiscus drops orange flowers",
+      "notice": "Look for yellow blooms on the tree and orange ones, a day older, underneath.",
+      "phenomena": [
+        "daily blossom",
+        "sea breeze"
+      ],
+      "flora": [
+        "sea hibiscus"
+      ],
+      "energy": "turn"
+    },
+    "21": {
+      "name": "Rose myrtle pinks the coastal hills",
+      "notice": "Look beside sunny trails for low shrubs with flowers fading from rose to white.",
+      "phenomena": [
+        "hillside bloom",
+        "steamy sun"
+      ],
+      "flora": [
+        "rose myrtle"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "22": {
+      "name": "Flame of the forest roofs the avenues",
+      "notice": "Look down a wide road for broad crowns turning from fern green to scarlet.",
+      "phenomena": [
+        "scarlet canopy",
+        "hot showers"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Beach morning glory runs down the sand",
+      "notice": "Search the upper beach for purple trumpets on vines creeping toward the tide.",
+      "phenomena": [
+        "dune flowers",
+        "warm sea"
+      ],
+      "flora": [
+        "beach morning glory"
+      ],
+      "fauna": [
+        "ghost crab"
+      ],
+      "energy": "build"
+    },
+    "24": {
+      "name": "Cicadas drown out the metro exits",
+      "notice": "Notice the shrill wall of sound each time you climb from a station.",
+      "phenomena": [
+        "cicada chorus",
+        "heavy heat"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Yellow flame trees dust the kerbs",
+      "notice": "Look for upright yellow flower spikes and fine petals lining the wet gutters.",
+      "phenomena": [
+        "yellow petals",
+        "passing storms"
+      ],
+      "flora": [
+        "yellow flame tree"
+      ],
+      "energy": "turn"
+    },
+    "26": {
+      "name": "Rain hammers the handshake buildings",
+      "notice": "In the urban village lanes, listen to rain falling from awning to awning.",
+      "phenomena": [
+        "persistent rain",
+        "dripping lanes"
+      ],
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Dasha River runs brown to the bay",
+      "notice": "Follow the river path and watch pale silt spread where fresh water meets salt.",
+      "phenomena": [
+        "high water",
+        "silt plumes"
+      ],
+      "fauna": [
+        "little egret"
+      ],
+      "energy": "turn"
+    },
+    "28": {
+      "name": "Nanshan lychees colour between showers",
+      "notice": "Look for red fruit among dark leaves, and roadside baskets lined with fresh sprigs.",
+      "phenomena": [
+        "lychee harvest",
+        "bursts of sun"
+      ],
+      "flora": [
+        "lychee"
+      ],
+      "energy": "harvest"
+    },
+    "29": {
+      "name": "Mangroves flower in warm downpours",
+      "notice": "Look for small pale stars among leathery leaves, noisy with bees between showers.",
+      "phenomena": [
+        "mangrove bloom",
+        "heavy showers"
+      ],
+      "flora": [
+        "kandelia mangrove"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "30": {
+      "name": "Bats skim the lychee park lake",
+      "notice": "After sunset, watch the lit water for quick dark shapes chasing insects.",
+      "phenomena": [
+        "warm dusk",
+        "insect flight"
+      ],
+      "fauna": [
+        "pipistrelle bat"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Swell booms along the Xichong beach",
+      "notice": "Listen for longer pauses between waves when a distant storm is pushing the sea.",
+      "phenomena": [
+        "southerly swell",
+        "spray"
+      ],
+      "flora": [
+        "screw pine"
+      ],
+      "energy": "wait"
+    },
+    "32": {
+      "name": "Dragonflies patrol before the storms",
+      "notice": "Watch open lawns for orange gliders circling low as the light turns yellow.",
+      "phenomena": [
+        "sultry air",
+        "building storms"
+      ],
+      "fauna": [
+        "wandering glider"
+      ],
+      "energy": "wait"
+    },
+    "33": {
+      "name": "Rain curtains cross the container port",
+      "notice": "From a Yantian hill, watch cranes fade one row at a time.",
+      "phenomena": [
+        "marching showers",
+        "grey sea"
+      ],
+      "energy": "wait"
+    },
+    "34": {
+      "name": "Tarmac steams after the noon shower",
+      "notice": "Watch vapour curl from hot roads minutes after the sun returns.",
+      "phenomena": [
+        "rising steam",
+        "fierce sun"
+      ],
+      "energy": "turn"
+    },
+    "35": {
+      "name": "Fungi push through sodden park mulch",
+      "notice": "Look under trees for pale caps that were not there yesterday.",
+      "phenomena": [
+        "mushroom flush",
+        "saturated ground"
+      ],
+      "flora": [
+        "fungi"
+      ],
+      "energy": "build"
+    },
+    "36": {
+      "name": "Storm wind combs the coconut palms",
+      "notice": "Look at which way the fronds stream, and listen to their hard rattle.",
+      "phenomena": [
+        "gusty wind",
+        "ragged cloud"
+      ],
+      "flora": [
+        "coconut palm"
+      ],
+      "energy": "turn"
+    },
+    "37": {
+      "name": "Heat shimmers over the Dameisha sand",
+      "notice": "Notice the horizon wobble, and how early swimmers crowd into the shade.",
+      "phenomena": [
+        "heat haze",
+        "warm sea"
+      ],
+      "energy": "rest"
+    },
+    "38": {
+      "name": "Trawlers head out as the ban lifts",
+      "notice": "Look for boats leaving in lines, and live prawns returning to harbour tanks.",
+      "phenomena": [
+        "boats departing",
+        "warm rain"
+      ],
+      "fauna": [
+        "prawn"
+      ],
+      "energy": "harvest"
+    },
+    "39": {
+      "name": "Rose myrtle berries turn dark and sweet",
+      "notice": "Look on hill paths for velvety purple berries wearing small leafy crowns.",
+      "phenomena": [
+        "ripe berries",
+        "humid slopes"
+      ],
+      "flora": [
+        "rose myrtle"
+      ],
+      "fauna": [
+        "light vented bulbul"
+      ],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "Moss greens the Wutong stone steps",
+      "notice": "Touch a shaded step and feel the wet velvet covering its edges.",
+      "phenomena": [
+        "dripping forest",
+        "mountain cloud"
+      ],
+      "flora": [
+        "moss"
+      ],
+      "energy": "rest"
+    },
+    "41": {
+      "name": "Early waders drop onto the bay",
+      "notice": "Scan exposed mud for brown streaked birds, newly down from northern breeding grounds.",
+      "phenomena": [
+        "southbound passage",
+        "low tide"
+      ],
+      "fauna": [
+        "whimbrel",
+        "common redshank"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Orb weavers string the hill trails",
+      "notice": "Look between shrubs for wide golden webs, with a long legged spider at centre.",
+      "phenomena": [
+        "giant webs",
+        "hot sun"
+      ],
+      "fauna": [
+        "golden orb weaver"
+      ],
+      "energy": "build"
+    },
+    "43": {
+      "name": "Sunset burns red between typhoons",
+      "notice": "Watch the western bay for a deep glow when high cloud streams overhead.",
+      "phenomena": [
+        "vivid sunsets",
+        "restless air"
+      ],
+      "energy": "wait"
+    },
+    "44": {
+      "name": "Night showers rinse the bus stops",
+      "notice": "Listen for sudden rain after dark, gone before the next bus arrives.",
+      "phenomena": [
+        "night showers",
+        "wet pavements"
+      ],
+      "energy": "wait"
+    },
+    "45": {
+      "name": "Mud crabs grow heavy at market",
+      "notice": "Look for tied crabs with broad shells, sold by weight beside running water.",
+      "phenomena": [
+        "crab season",
+        "warm tides"
+      ],
+      "fauna": [
+        "mud crab"
+      ],
+      "energy": "harvest"
+    },
+    "46": {
+      "name": "Rice whitens the Guangming fields",
+      "notice": "Look for tiny pale flowers on rice heads at the farms northwest of town.",
+      "phenomena": [
+        "rice flowering",
+        "moist heat"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "Dapeng water turns clear and green",
+      "notice": "Look down from a coastal path and count the rocks beneath the surface.",
+      "phenomena": [
+        "clearer sea",
+        "late summer sun"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Tibouchina purples the hillside parks",
+      "notice": "Look for rich violet petals dropped whole along park steps.",
+      "phenomena": [
+        "violet flowers",
+        "easing humidity"
+      ],
+      "flora": [
+        "tibouchina"
+      ],
+      "energy": "build"
+    },
+    "49": {
+      "name": "Devil trees sharpen the evening air",
+      "notice": "Notice a heavy, spicy smell near tall trees topped with small greenish flower balls.",
+      "phenomena": [
+        "strong scent",
+        "dry evenings"
+      ],
+      "flora": [
+        "devil tree"
+      ],
+      "energy": "build"
+    },
+    "50": {
+      "name": "Dry wind polishes the eastern ridges",
+      "notice": "Pick out separate trees on Wutong that were only a green mass last month.",
+      "phenomena": [
+        "clear views",
+        "dry breeze"
+      ],
+      "energy": "turn"
+    },
+    "51": {
+      "name": "First ducks raft beyond the mangroves",
+      "notice": "Scan the middle of the bay for long dark lines riding the swell.",
+      "phenomena": [
+        "winter arrivals",
+        "calm water"
+      ],
+      "fauna": [
+        "northern pintail",
+        "northern shoveler"
+      ],
+      "energy": "turn"
+    },
+    "52": {
+      "name": "Pink muhly grass clouds the parks",
+      "notice": "Look through low sun at soft pink plumes, brightest when lit from behind.",
+      "phenomena": [
+        "pink plumes",
+        "mellow light"
+      ],
+      "flora": [
+        "pink muhly grass"
+      ],
+      "energy": "rest"
+    },
+    "53": {
+      "name": "Swimmers have Dapeng coves almost alone",
+      "notice": "Wade in and notice the sea still holds summer while the evening does not.",
+      "phenomena": [
+        "warm sea",
+        "cooler evenings"
+      ],
+      "energy": "rest"
+    },
+    "54": {
+      "name": "Floss silks blush along the expressway",
+      "notice": "Look for bottle shaped trunks topped with pink, often before the leaves have gone.",
+      "phenomena": [
+        "roadside blossom",
+        "mild days"
+      ],
+      "flora": [
+        "floss silk tree"
+      ],
+      "energy": "build"
+    },
+    "55": {
+      "name": "Spoonbills come back to the bay",
+      "notice": "Look for white birds asleep on one leg, black bills tucked behind them.",
+      "phenomena": [
+        "winter return",
+        "soft sun"
+      ],
+      "fauna": [
+        "black faced spoonbill"
+      ],
+      "energy": "turn"
+    },
+    "56": {
+      "name": "Bougainvillea colours up again after rain",
+      "notice": "Compare sunny balconies with shaded ones, where the same vine stays mostly green.",
+      "phenomena": [
+        "new bracts",
+        "gentle showers"
+      ],
+      "flora": [
+        "bougainvillea"
+      ],
+      "energy": "build"
+    },
+    "57": {
+      "name": "Cormorants dry their wings on poles",
+      "notice": "Look offshore for black birds holding wings half open in the wind.",
+      "phenomena": [
+        "north wind",
+        "grey bay"
+      ],
+      "fauna": [
+        "great cormorant"
+      ],
+      "energy": "rest"
+    },
+    "58": {
+      "name": "Redstarts flick tails in Fairy Lake",
+      "notice": "Look low in the botanical garden for an orange bird quivering its tail.",
+      "phenomena": [
+        "winter birds",
+        "fresh mornings"
+      ],
+      "fauna": [
+        "Daurian redstart"
+      ],
+      "energy": "rest"
+    },
+    "59": {
+      "name": "Sweetgum leaves redden on Wutong",
+      "notice": "Search the forest edge for three pointed leaves among the mountain's evergreens.",
+      "phenomena": [
+        "patchy leaf colour",
+        "dry air"
+      ],
+      "flora": [
+        "Chinese sweetgum"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Shajing oysters fatten in cold water",
+      "notice": "Look in western seafood lanes for plump oysters, grey frilled and smelling of tide.",
+      "phenomena": [
+        "oyster season",
+        "cooler sea"
+      ],
+      "fauna": [
+        "oyster"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Avocets sew the shallows with upturned bills",
+      "notice": "Watch elegant pied birds sweep side to side in one moving line.",
+      "phenomena": [
+        "feeding flocks",
+        "low tide"
+      ],
+      "fauna": [
+        "pied avocet"
+      ],
+      "energy": "build"
+    },
+    "62": {
+      "name": "Oysters dry golden on bamboo racks",
+      "notice": "Smell brine and sunlight where shucked oysters turn amber in the northerly.",
+      "phenomena": [
+        "drying wind",
+        "salty air"
+      ],
+      "fauna": [
+        "oyster"
+      ],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Short grey days hush the beaches",
+      "notice": "Listen to small waves at Dameisha with no crowd or cicadas over them.",
+      "phenomena": [
+        "weak light",
+        "quiet shore"
+      ],
+      "energy": "rest"
+    },
+    "64": {
+      "name": "Winter light picks out Hong Kong hills",
+      "notice": "Look south across the bay and count the ridges, one behind another.",
+      "phenomena": [
+        "sharp visibility",
+        "dry cold"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Sea almond leaves flush crimson",
+      "notice": "Look by the shore for tiered branches where big green leaves turn red.",
+      "phenomena": [
+        "red leaves",
+        "bright sun"
+      ],
+      "flora": [
+        "sea almond"
+      ],
+      "energy": "turn"
+    },
+    "66": {
+      "name": "Gulls circle the bay promenade",
+      "notice": "Listen for harsh cries as pale birds turn together over the railings.",
+      "phenomena": [
+        "wheeling flocks",
+        "cool breeze"
+      ],
+      "fauna": [
+        "black headed gull"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Reeds rattle beside the Futian marsh",
+      "notice": "Stand still and hear papery stems knocking whenever the dry wind lifts.",
+      "phenomena": [
+        "dry stems",
+        "marsh wind"
+      ],
+      "flora": [
+        "reed"
+      ],
+      "energy": "wait"
+    },
+    "68": {
+      "name": "African tulip trees hold orange cups",
+      "notice": "Look high in dark crowns for upright flowers like small flames against blue.",
+      "phenomena": [
+        "orange blossom",
+        "clear sky"
+      ],
+      "flora": [
+        "African tulip tree"
+      ],
+      "energy": "build"
+    },
+    "69": {
+      "name": "Sunbirds probe the hanging blooms",
+      "notice": "Listen for sharp ticks, then find a tiny bird curved around a flower.",
+      "phenomena": [
+        "nectar feeding",
+        "warm noon"
+      ],
+      "flora": [
+        "Hong Kong orchid tree"
+      ],
+      "fauna": [
+        "fork tailed sunbird"
+      ],
+      "energy": "build"
+    },
+    "70": {
+      "name": "Egrets hunch against the bay wind",
+      "notice": "Look for white birds with necks folded away on the sheltered mangrove side.",
+      "phenomena": [
+        "cold wind",
+        "choppy water"
+      ],
+      "fauna": [
+        "great egret",
+        "little egret"
+      ],
+      "energy": "rest"
+    },
+    "71": {
+      "name": "Strawberries redden on Guangming farms",
+      "notice": "Lift the leaves in a raised bed and smell sweet fruit warming in weak sun.",
+      "phenomena": [
+        "strawberry picking",
+        "cool sunshine"
+      ],
+      "flora": [
+        "strawberry"
+      ],
+      "energy": "harvest"
+    },
+    "72": {
+      "name": "Wild azaleas test their first buds",
+      "notice": "Look on sunny Wutong slopes for sticky tips and one or two early red flowers.",
+      "phenomena": [
+        "early buds",
+        "warming days"
+      ],
+      "flora": [
+        "red azalea"
+      ],
+      "energy": "turn"
+    }
+  }
+}

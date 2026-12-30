@@ -1,0 +1,10 @@
+{
+  "id": "subtropical",
+  "name": "Subtropical highland",
+  "bounds": { "minLat": 15, "maxLat": 25, "minLon": -105, "maxLon": -95 },
+  "ko": {
+    "1": { "phenomena": ["jacaranda buds"], "localFlora": ["jacaranda", "bougainvillea"], "localWeatherCue": "Dry season warmth" },
+    "14": { "phenomena": ["jacaranda purple"], "localFlora": ["jacaranda"], "localWeatherCue": "Afternoon showers begin" },
+    "33": { "phenomena": ["rainy season peak"], "localWeatherCue": "Daily downpours" }
+  }
+}

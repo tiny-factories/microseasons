@@ -1,0 +1,12 @@
+{
+  "id": "pacific_nw",
+  "name": "Pacific Northwest",
+  "bounds": { "minLat": 42, "maxLat": 50, "minLon": -125, "maxLon": -116 },
+  "ko": {
+    "1": { "phenomena": ["cold rain", "low snowpack"], "localWeatherCue": "Cabin fever breaks" },
+    "14": { "phenomena": ["early plum"], "localFlora": ["Oregon plum", "hazelnut catkins"], "localFauna": ["Anna's hummingbird"] },
+    "15": { "phenomena": ["cherry & plum bloom"], "localFlora": ["cherry trees", "red flowering currant"], "localWeatherCue": "Still cool; layers required" },
+    "33": { "phenomena": ["cicada season"], "localFauna": ["evening cicada"], "localWeatherCue": "Dry summer evenings" },
+    "49": { "phenomena": ["first frost in valleys"], "localWeatherCue": "Morning fog in Willamette" }
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "id": "oceania",
+  "name": "Temperate Australia & New Zealand",
+  "hemisphere": "south",
+  "version": 1,
+  "generator": "claude-fable-5-draft",
+  "reviewed": false,
+  "notes": "Covers the temperate southeast of Australia (Sydney, Melbourne, Adelaide, the Tablelands and Alps) and lowland Aotearoa New Zealand (Auckland, Wellington, the South Island fringe); content is seasonally inverted against the canonical slots.",
+  "seasons": {
+    "1": {
+      "name": "Cicadas ring in the dry heat",
+      "phenomena": ["heat shimmer", "cicada chorus", "browned lawns"],
+      "flora": ["river red gum"],
+      "fauna": ["greengrocer cicada"],
+      "weatherCue": "Swim before the southerly",
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Southerly buster breaks the evening heat",
+      "phenomena": ["sudden cool change", "banked southern cloud", "wind-flipped leaves"],
+      "fauna": ["flying-fox"],
+      "weatherCue": "Watch the southern horizon after a scorcher",
+      "energy": "wait"
+    },
+    "3": {
+      "name": "Figs ripen against hot brick walls",
+      "phenomena": ["splitting fruit", "wasps at windfalls"],
+      "flora": ["fig", "passionfruit"],
+      "fauna": ["grey-headed flying-fox"],
+      "energy": "harvest"
+    },
+    "4": {
+      "name": "Vintage begins in the warm valleys",
+      "phenomena": ["picking crews at dawn", "sweet ferment on the air"],
+      "flora": ["shiraz grape"],
+      "weatherCue": "Pick before the heat of the day",
+      "energy": "harvest"
+    },
+    "5": {
+      "name": "Last beach days glow long and gold",
+      "phenomena": ["warm sea", "late golden evenings"],
+      "fauna": ["silver gull"],
+      "weatherCue": "The water is warmer than the air",
+      "energy": "wait"
+    },
+    "6": {
+      "name": "Autumn arrives on a cooler breeze",
+      "phenomena": ["fresher mornings", "softer light"],
+      "flora": ["sedum in late flower"],
+      "energy": "turn"
+    },
+    "7": {
+      "name": "Belladonna lilies rise from bare earth",
+      "phenomena": ["naked pink stems", "dew on spider webs"],
+      "flora": ["belladonna lily"],
+      "fauna": ["orb-weaver spider"],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Apple bins stack in cool orchards",
+      "phenomena": ["laden trees", "orchard ladders out"],
+      "flora": ["gala apple", "pear"],
+      "energy": "harvest"
+    },
+    "9": {
+      "name": "Godwits lift away for Alaska",
+      "phenomena": ["flocks massing on estuaries", "northward departure"],
+      "fauna": ["bar-tailed godwit"],
+      "weatherCue": "Watch the harbour flats at high tide",
+      "energy": "turn"
+    },
+    "10": {
+      "name": "Day and night stand in balance",
+      "phenomena": ["autumn equinox", "level golden light"],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Vine leaves rust along the rows",
+      "phenomena": ["reddening vineyards", "late cool-climate picking"],
+      "flora": ["pinot noir grape"],
+      "energy": "wait"
+    },
+    "12": {
+      "name": "First wood smoke on evening air",
+      "phenomena": ["chimney smoke", "early dark", "cold nights"],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Poplars gild the valley roads",
+      "phenomena": ["yellow avenues", "leaves on windscreens"],
+      "flora": ["Lombardy poplar", "elm"],
+      "energy": "turn"
+    },
+    "14": {
+      "name": "Autumn break soaks the thirsty paddocks",
+      "phenomena": ["soaking rain", "green flush on brown hills"],
+      "flora": ["annual ryegrass"],
+      "weatherCue": "Sow when the break has wet the ground",
+      "energy": "build"
+    },
+    "15": {
+      "name": "Saffron milk caps dot the pines",
+      "phenomena": ["fungi in the plantations", "damp needle beds"],
+      "flora": ["saffron milk cap", "slippery jack"],
+      "weatherCue": "Forage three days after rain",
+      "energy": "harvest"
+    },
+    "16": {
+      "name": "Claret ash burns down the avenues",
+      "phenomena": ["deep red streets", "cold-district colour"],
+      "flora": ["claret ash", "pin oak"],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Muttonbirders work the island burrows",
+      "phenomena": ["tītī season on Rakiura", "fat chicks in burrows"],
+      "fauna": ["sooty shearwater"],
+      "energy": "harvest"
+    },
+    "18": {
+      "name": "First frost silvers the Tablelands",
+      "phenomena": ["white paddocks at dawn", "ice on troughs"],
+      "fauna": ["eastern grey kangaroo"],
+      "weatherCue": "Frost on the Tablelands",
+      "energy": "turn"
+    },
+    "19": {
+      "name": "First humpbacks pass heading north",
+      "phenomena": ["blows off the headlands", "northbound migration"],
+      "fauna": ["humpback whale"],
+      "weatherCue": "Take binoculars to the cliff path",
+      "energy": "turn"
+    },
+    "20": {
+      "name": "Leaf fall bares the orchard rows",
+      "phenomena": ["bare branches", "leaves raked to heaps"],
+      "flora": ["apple", "walnut"],
+      "energy": "rest"
+    },
+    "21": {
+      "name": "Fog holds the valleys until noon",
+      "phenomena": ["late-lifting fog", "still cold mornings"],
+      "fauna": ["crimson rosella"],
+      "weatherCue": "Headlights on for the valley road",
+      "energy": "wait"
+    },
+    "22": {
+      "name": "Winter wheat goes into damp ground",
+      "phenomena": ["seeders in the paddocks", "short damp days"],
+      "flora": ["winter wheat", "canola"],
+      "energy": "build"
+    },
+    "23": {
+      "name": "First snow dusts the high country",
+      "phenomena": ["white on the ranges", "cold snaps"],
+      "flora": ["snow gum"],
+      "weatherCue": "Chains required over the passes",
+      "energy": "turn"
+    },
+    "24": {
+      "name": "Winter settles into short grey days",
+      "phenomena": ["early dark", "persistent drizzle"],
+      "fauna": ["pied currawong"],
+      "energy": "rest"
+    },
+    "25": {
+      "name": "Snow deepens on the alpine runs",
+      "phenomena": ["season opening in the Alps", "powder after fronts"],
+      "fauna": ["mountain pygmy-possum"],
+      "energy": "rest"
+    },
+    "26": {
+      "name": "Auckland rain sets in for winter",
+      "phenomena": ["long warm rain", "swollen gutters", "green winter grass"],
+      "flora": ["pūriri in winter flower"],
+      "weatherCue": "Carry the raincoat everywhere",
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Whales stream north past the headlands",
+      "phenomena": ["peak northbound migration", "breaches offshore"],
+      "fauna": ["humpback whale"],
+      "energy": "wait"
+    },
+    "28": {
+      "name": "The sun turns at its lowest",
+      "phenomena": ["winter solstice", "longest night", "low golden noon"],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Matariki rises in the dawn sky",
+      "phenomena": ["star cluster before sunrise", "midwinter gatherings"],
+      "fauna": ["morepork"],
+      "weatherCue": "Look northeast before first light",
+      "energy": "rest",
+      "dateOffsetDays": 10
+    },
+    "30": {
+      "name": "Frost ferns etch the windscreens",
+      "phenomena": ["hard frosts", "scraped glass", "still blue mornings"],
+      "energy": "rest"
+    },
+    "31": {
+      "name": "Silvereyes crowd the winter gardens",
+      "phenomena": ["flocks at feeders", "birds on bare fruit trees"],
+      "fauna": ["silvereye"],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Snow gums bow under settled snow",
+      "phenomena": ["deep snowpack", "muffled quiet on the range"],
+      "flora": ["snow gum"],
+      "fauna": ["wombat"],
+      "energy": "rest"
+    },
+    "33": {
+      "name": "Cootamundra wattle breaks into gold",
+      "phenomena": ["first gold against frost", "pollen on cold air"],
+      "flora": ["Cootamundra wattle"],
+      "energy": "turn"
+    },
+    "34": {
+      "name": "Lyrebirds sing full-throated in the gullies",
+      "phenomena": ["winter display song", "mimicry from the fern gullies"],
+      "fauna": ["superb lyrebird"],
+      "energy": "wait"
+    },
+    "35": {
+      "name": "Daphne and jonquils scent cold air",
+      "phenomena": ["winter perfume at the gate", "bulbs breaking ground"],
+      "flora": ["daphne", "jonquil"],
+      "energy": "wait"
+    },
+    "36": {
+      "name": "Almond orchards froth into blossom",
+      "phenomena": ["first white blossom", "bees on mild days"],
+      "flora": ["almond"],
+      "fauna": ["honey bee"],
+      "weatherCue": "Blossom comes before the leaf",
+      "energy": "turn",
+      "dateOffsetDays": 3
+    },
+    "37": {
+      "name": "August westerlies rattle the fences",
+      "phenomena": ["gusty dry westerlies", "dust off bare paddocks"],
+      "fauna": ["galah"],
+      "weatherCue": "Peg the washing twice",
+      "energy": "wait"
+    },
+    "38": {
+      "name": "Magnolias open on bare branches",
+      "phenomena": ["goblet flowers before leaves", "late frosts risk the show"],
+      "flora": ["magnolia", "flowering quince"],
+      "energy": "build"
+    },
+    "39": {
+      "name": "Lambs arrive in frosted paddocks",
+      "phenomena": ["lambing season", "ewes close to the fence line"],
+      "fauna": ["merino sheep"],
+      "energy": "build"
+    },
+    "40": {
+      "name": "Orchards break into plum blossom",
+      "phenomena": ["white and pink rows", "petal fall on wind"],
+      "flora": ["plum blossom"],
+      "energy": "build"
+    },
+    "41": {
+      "name": "Kōwhai gold rings with tūī song",
+      "phenomena": ["hanging yellow flowers", "nectar feeding frenzy"],
+      "flora": ["kōwhai"],
+      "fauna": ["tūī", "korimako"],
+      "energy": "build"
+    },
+    "42": {
+      "name": "Golden wattle crowns the turning year",
+      "phenomena": ["roadsides gilded", "wattle day", "pollen haze"],
+      "flora": ["golden wattle"],
+      "energy": "build"
+    },
+    "43": {
+      "name": "Magpies begin their swooping season",
+      "phenomena": ["nest defence overhead", "spring song at dawn"],
+      "fauna": ["Australian magpie"],
+      "weatherCue": "Wear a hat past the nest tree",
+      "energy": "build"
+    },
+    "44": {
+      "name": "Welcome swallows return to the eaves",
+      "phenomena": ["mud nests rebuilt", "insects over green paddocks"],
+      "fauna": ["welcome swallow"],
+      "energy": "build"
+    },
+    "45": {
+      "name": "Godwits ride home on spring winds",
+      "phenomena": ["arrivals from Alaska", "estuaries filling with waders"],
+      "fauna": ["bar-tailed godwit"],
+      "energy": "build"
+    },
+    "46": {
+      "name": "Snowmelt swells the mountain rivers",
+      "phenomena": ["spring equinox", "rivers running high and cold"],
+      "flora": ["alpine buttercup"],
+      "weatherCue": "Respect the river crossings",
+      "energy": "turn"
+    },
+    "47": {
+      "name": "The koel calls through warm nights",
+      "phenomena": ["first koel of the season", "night calls in the suburbs"],
+      "fauna": ["eastern koel", "channel-billed cuckoo"],
+      "energy": "build",
+      "dateOffsetDays": 5
+    },
+    "48": {
+      "name": "Waratahs flare in the sandstone bush",
+      "phenomena": ["crimson heads on the ridges", "wildflower tracks busy"],
+      "flora": ["waratah", "flannel flower"],
+      "energy": "build"
+    },
+    "49": {
+      "name": "Long evenings coax the garden on",
+      "phenomena": ["daylight saving begins", "everything growing at once"],
+      "flora": ["tomato seedling"],
+      "weatherCue": "Plant tomatoes after the last frost",
+      "energy": "build"
+    },
+    "50": {
+      "name": "Bogong moths stream toward the Alps",
+      "phenomena": ["night migration", "moths at city lights"],
+      "fauna": ["bogong moth"],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Snakes bask on the warming tracks",
+      "phenomena": ["reptiles out of brumation", "warm stone and dry grass"],
+      "fauna": ["eastern brown snake", "tiger snake"],
+      "weatherCue": "Watch the sunny side of the path",
+      "energy": "build"
+    },
+    "52": {
+      "name": "Whale calves ride the current south",
+      "phenomena": ["southbound mothers and calves", "slow travel close inshore"],
+      "fauna": ["humpback whale"],
+      "energy": "build"
+    },
+    "53": {
+      "name": "Spring storms build over warm afternoons",
+      "phenomena": ["first thunderheads", "hail warnings", "green smell after rain"],
+      "weatherCue": "Move the car under cover by mid-afternoon",
+      "energy": "wait"
+    },
+    "54": {
+      "name": "Bottlebrush hums with honeyeaters",
+      "phenomena": ["crimson brushes full of birds", "nectar flow"],
+      "flora": ["crimson bottlebrush"],
+      "fauna": ["New Holland honeyeater", "rainbow lorikeet"],
+      "energy": "build"
+    },
+    "55": {
+      "name": "Jacarandas break purple over the suburbs",
+      "phenomena": ["purple canopies", "fallen flowers on footpaths"],
+      "flora": ["jacaranda"],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Paddock grasses cure to summer gold",
+      "phenomena": ["grass drying off", "pollen on the north wind"],
+      "flora": ["ryegrass"],
+      "weatherCue": "Hay fever season; check the pollen count",
+      "energy": "turn"
+    },
+    "57": {
+      "name": "First cicadas tune up in the scrub",
+      "phenomena": ["patchy early chorus", "shed skins on bark"],
+      "fauna": ["black prince cicada"],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Fire bans posted; the scrub waits",
+      "phenomena": ["total fire ban days", "dry fuel in the bush"],
+      "flora": ["dry sclerophyll scrub"],
+      "weatherCue": "Clear the gutters before the heat",
+      "energy": "wait"
+    },
+    "59": {
+      "name": "Christmas beetles blunder into porch light",
+      "phenomena": ["metallic beetles at night", "summer insects rising"],
+      "fauna": ["Christmas beetle"],
+      "energy": "build"
+    },
+    "60": {
+      "name": "Pōhutukawa buds redden by the shore",
+      "phenomena": ["buds swelling on coastal trees", "early crimson in the north"],
+      "flora": ["pōhutukawa"],
+      "energy": "build"
+    },
+    "61": {
+      "name": "Summer opens with long bright evenings",
+      "phenomena": ["first hot spells", "evening light past eight"],
+      "fauna": ["rainbow bee-eater"],
+      "energy": "build"
+    },
+    "62": {
+      "name": "Berry stalls open along the highways",
+      "phenomena": ["strawberries and raspberries in", "roadside honesty boxes"],
+      "flora": ["strawberry", "raspberry"],
+      "energy": "harvest"
+    },
+    "63": {
+      "name": "Pōhutukawa crimson lines the coast",
+      "phenomena": ["full crimson bloom", "stamens red on the sand"],
+      "flora": ["pōhutukawa", "NSW Christmas bush"],
+      "energy": "build"
+    },
+    "64": {
+      "name": "Cherries rush ripe to Christmas markets",
+      "phenomena": ["orchards picking flat out", "boxes bound for the holidays"],
+      "flora": ["sweet cherry", "apricot"],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "The sun stands at its highest",
+      "phenomena": ["summer solstice", "longest days", "hard midday light"],
+      "weatherCue": "Slip, slop, slap by ten",
+      "energy": "turn"
+    },
+    "66": {
+      "name": "Beach cricket days between the tides",
+      "phenomena": ["holiday exodus", "hot sand", "queues at the ice-cream van"],
+      "fauna": ["little penguin"],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "The year turns hot over water",
+      "phenomena": ["warm nights", "campgrounds full", "sea breeze afternoons"],
+      "fauna": ["snapper"],
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Cicada chorus swells to full roar",
+      "phenomena": ["deafening midday chorus", "heat pressing down"],
+      "fauna": ["double drummer cicada"],
+      "energy": "wait"
+    },
+    "69": {
+      "name": "Smoke haze whitens the fire-watch sky",
+      "phenomena": ["high fire danger", "distant smoke", "hot dry wind"],
+      "fauna": ["wedge-tailed eagle"],
+      "weatherCue": "Know your fire plan today",
+      "energy": "wait"
+    },
+    "70": {
+      "name": "Brickfielder bakes the southern towns",
+      "phenomena": ["hot dusty north wind", "forty-degree afternoons"],
+      "weatherCue": "North wind, then wait for the cool change",
+      "energy": "wait"
+    },
+    "71": {
+      "name": "Dry lightning crackles over the ranges",
+      "phenomena": ["dry storms", "peak summer heat", "restless hot nights"],
+      "energy": "wait"
+    },
+    "72": {
+      "name": "Heavy air ripens the late stonefruit",
+      "phenomena": ["humid nights", "laden peach trees", "summer running long"],
+      "flora": ["peach", "nectarine"],
+      "fauna": ["king parrot"],
+      "energy": "harvest"
+    }
+  }
+}

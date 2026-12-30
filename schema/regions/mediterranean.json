@@ -1,0 +1,484 @@
+{
+  "id": "mediterranean",
+  "name": "Mediterranean",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-fable-5-draft",
+  "reviewed": false,
+  "notes": "Mediterranean basin: coastal Spain, southern France, Italy, and Greece — olive-and-vine country between the sea and the inland hills.",
+  "seasons": {
+    "1": {
+      "name": "Almond blossom whitens the terraces",
+      "phenomena": ["almond bloom", "bare vines", "cold bright days"],
+      "flora": ["almond"],
+      "fauna": ["honeybee"],
+      "weatherCue": "Pink-white petals against a frost-blue sky",
+      "energy": "turn"
+    },
+    "2": {
+      "name": "Mimosa gold against grey skies",
+      "phenomena": ["mimosa bloom", "wet lanes"],
+      "flora": ["mimosa", "winter jasmine"],
+      "weatherCue": "Yellow branches sold at market stalls",
+      "energy": "build"
+    },
+    "3": {
+      "name": "Lemons heavy on coastal trees",
+      "phenomena": ["lemon harvest", "citrus scent"],
+      "flora": ["lemon"],
+      "fauna": ["blackcap"],
+      "weatherCue": "Crates of lemons by the roadside",
+      "energy": "harvest"
+    },
+    "4": {
+      "name": "Tramontane scours a hard blue sky",
+      "phenomena": ["dry north wind", "cold sunshine"],
+      "weatherCue": "Washing dries sideways on the line",
+      "energy": "wait"
+    },
+    "5": {
+      "name": "Rosemary hums with early bees",
+      "phenomena": ["rosemary bloom", "first foragers"],
+      "flora": ["rosemary"],
+      "fauna": ["honeybee", "bumblebee"],
+      "weatherCue": "South-facing walls warm by noon",
+      "energy": "build"
+    },
+    "6": {
+      "name": "Wild asparagus hides in the hedges",
+      "phenomena": ["asparagus shoots", "greening verges"],
+      "flora": ["wild asparagus"],
+      "fauna": ["serin"],
+      "weatherCue": "Foragers walk the field margins with bundles",
+      "energy": "build"
+    },
+    "7": {
+      "name": "Lizards wake on warm stones",
+      "phenomena": ["lizards basking", "soil warming"],
+      "flora": ["borage"],
+      "fauna": ["wall lizard", "Moorish gecko"],
+      "weatherCue": "First afternoon warm enough for shirtsleeves",
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Apricot and peach flush the orchards",
+      "phenomena": ["stone-fruit blossom", "petal fall on paths"],
+      "flora": ["apricot", "peach"],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Equinox squalls rattle the shutters",
+      "phenomena": ["spring storms", "first thunder"],
+      "weatherCue": "Rain one hour, sun the next",
+      "energy": "turn"
+    },
+    "10": {
+      "name": "Swallows stitch the village sky",
+      "phenomena": ["swallows return", "mud nests repaired"],
+      "fauna": ["barn swallow"],
+      "weatherCue": "Chatter under the eaves again",
+      "energy": "build",
+      "dateOffsetDays": -10
+    },
+    "11": {
+      "name": "Nightingale sings the first warm night",
+      "phenomena": ["nightingale song", "mild evenings"],
+      "flora": ["hawthorn"],
+      "fauna": ["nightingale"],
+      "energy": "build"
+    },
+    "12": {
+      "name": "Orange blossom sweetens the streets",
+      "phenomena": ["azahar scent", "citrus bloom"],
+      "flora": ["bitter orange", "sweet orange"],
+      "weatherCue": "Whole towns smell of orange flower",
+      "energy": "build"
+    },
+    "13": {
+      "name": "Judas trees blaze purple on hillsides",
+      "phenomena": ["judas tree bloom", "fresh green everywhere"],
+      "flora": ["Judas tree", "wisteria"],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Swifts scream back to the rooftops",
+      "phenomena": ["swift arrival", "evening aerial displays"],
+      "fauna": ["common swift"],
+      "weatherCue": "Screaming parties circle the bell tower at dusk",
+      "energy": "build"
+    },
+    "15": {
+      "name": "Poppies redden the young wheat",
+      "phenomena": ["poppy bloom", "green grain fields"],
+      "flora": ["field poppy", "wild oat"],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Vines break bud along the rows",
+      "phenomena": ["budburst", "tender shoots"],
+      "flora": ["grapevine"],
+      "weatherCue": "Growers watch the forecast for late frost",
+      "energy": "build"
+    },
+    "17": {
+      "name": "Bee-eaters arrive in bright chatter",
+      "phenomena": ["bee-eater migration", "warm mornings"],
+      "fauna": ["European bee-eater"],
+      "weatherCue": "Liquid calls overhead before you see them",
+      "energy": "build"
+    },
+    "18": {
+      "name": "Broom sets the hills on fire",
+      "phenomena": ["broom bloom", "yellow hillsides"],
+      "flora": ["Spanish broom", "gorse"],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Caper buds picked from hot walls",
+      "phenomena": ["caper picking", "wild greens"],
+      "flora": ["caper bush", "wild artichoke"],
+      "energy": "build"
+    },
+    "20": {
+      "name": "Olive trees dust the wind with bloom",
+      "phenomena": ["olive flowering", "pollen haze"],
+      "flora": ["olive"],
+      "energy": "build"
+    },
+    "21": {
+      "name": "First cherries hang dark and sweet",
+      "phenomena": ["cherry ripening", "market stalls fill"],
+      "flora": ["cherry"],
+      "fauna": ["golden oriole"],
+      "energy": "harvest"
+    },
+    "22": {
+      "name": "Rock roses open to the sun",
+      "phenomena": ["cistus bloom", "resin scent on the maquis"],
+      "flora": ["rock rose", "thyme"],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Scops owl marks the warm dusk",
+      "phenomena": ["owl calling", "first hot days"],
+      "fauna": ["scops owl"],
+      "weatherCue": "A single flute note repeating after dark",
+      "energy": "wait"
+    },
+    "24": {
+      "name": "Grain fields ripen to gold",
+      "phenomena": ["wheat and barley ripening", "first combines in the south"],
+      "flora": ["durum wheat", "barley"],
+      "energy": "harvest"
+    },
+    "25": {
+      "name": "Bluefin run the ancient nets",
+      "phenomena": ["tuna migration", "almadraba season"],
+      "fauna": ["bluefin tuna"],
+      "weatherCue": "Boats work the straits at first light",
+      "energy": "harvest"
+    },
+    "26": {
+      "name": "Fireflies drift through the olive groves",
+      "phenomena": ["fireflies", "warm still nights"],
+      "fauna": ["firefly"],
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Lavender rows turn purple",
+      "phenomena": ["lavender bloom", "bee hum in the fields"],
+      "flora": ["lavender"],
+      "fauna": ["honeybee"],
+      "energy": "build"
+    },
+    "28": {
+      "name": "First cicadas ratchet the solstice",
+      "phenomena": ["cicada song begins", "longest days"],
+      "fauna": ["cicada"],
+      "weatherCue": "Song starts when the morning truly heats",
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Apricots drop sweet in the heat",
+      "phenomena": ["apricot harvest", "midsummer bonfires on beaches"],
+      "flora": ["apricot"],
+      "energy": "harvest"
+    },
+    "30": {
+      "name": "Threshing heat settles on the plains",
+      "phenomena": ["wheat harvest", "dust and chaff"],
+      "flora": ["durum wheat"],
+      "weatherCue": "Combine dust hangs over stubble fields",
+      "energy": "harvest"
+    },
+    "31": {
+      "name": "Shutters close against the noon",
+      "phenomena": ["full summer heat", "siesta silence"],
+      "weatherCue": "Shutters closed by noon",
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Jellyfish drift on a glassy sea",
+      "phenomena": ["calm sea", "jellyfish blooms"],
+      "fauna": ["mauve stinger"],
+      "weatherCue": "Purple flags along the beaches",
+      "energy": "wait"
+    },
+    "33": {
+      "name": "Cicadas own the afternoon",
+      "phenomena": ["cicada peak", "drought deepens"],
+      "fauna": ["cicada"],
+      "weatherCue": "Song stops only when the sun does",
+      "energy": "rest"
+    },
+    "34": {
+      "name": "Sirocco lays red dust on cars",
+      "phenomena": ["sirocco wind", "saharan dust", "fire danger"],
+      "weatherCue": "Milky sky, dust on every windscreen",
+      "energy": "wait"
+    },
+    "35": {
+      "name": "The sea holds all the day's heat",
+      "phenomena": ["warmest sea of the year", "night swimming"],
+      "weatherCue": "Warm as bathwater after dark",
+      "energy": "rest"
+    },
+    "36": {
+      "name": "Riverbeds crack in the drought",
+      "phenomena": ["dry riverbeds", "parched hills"],
+      "flora": ["oleander"],
+      "weatherCue": "Oleander blooms where the water was",
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Grapes turn color on the vine",
+      "phenomena": ["veraison", "sugars rising"],
+      "flora": ["grapevine"],
+      "energy": "turn"
+    },
+    "38": {
+      "name": "Swifts gone, the evenings fall silent",
+      "phenomena": ["swift departure", "quiet skies"],
+      "fauna": ["common swift"],
+      "weatherCue": "The bell tower circles are empty",
+      "energy": "turn"
+    },
+    "39": {
+      "name": "Figs split their purple skins",
+      "phenomena": ["main-crop figs", "wasps at the fruit"],
+      "flora": ["fig"],
+      "fauna": ["hornet"],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "Almonds rattle down onto the nets",
+      "phenomena": ["almond knocking", "hulls drying in the sun"],
+      "flora": ["almond"],
+      "energy": "harvest"
+    },
+    "41": {
+      "name": "First storms crack the long heat",
+      "phenomena": ["heat breaks", "evening thunderheads"],
+      "weatherCue": "The air smells of rain on dust",
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Grape harvest starts in cool dawns",
+      "phenomena": ["harvest begins", "press rooms open"],
+      "flora": ["grapevine"],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "Must scents every village lane",
+      "phenomena": ["fermentation", "harvest in full swing"],
+      "fauna": ["wasp"],
+      "weatherCue": "Tractors haul grapes through the square",
+      "energy": "harvest"
+    },
+    "44": {
+      "name": "Prickly pears ripen on stone walls",
+      "phenomena": ["prickly pear harvest", "shortening days"],
+      "flora": ["prickly pear"],
+      "fauna": ["Sardinian warbler"],
+      "energy": "harvest"
+    },
+    "45": {
+      "name": "Swallows gather on the wires",
+      "phenomena": ["swallow departure", "restless flocks"],
+      "fauna": ["barn swallow"],
+      "energy": "turn",
+      "dateOffsetDays": 7
+    },
+    "46": {
+      "name": "Equinox rains rinse the dust",
+      "phenomena": ["first autumn rains", "cooler nights"],
+      "weatherCue": "First smell of wet earth since June",
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Raptors stream over the straits",
+      "phenomena": ["raptor migration", "thermals off the headlands"],
+      "fauna": ["honey buzzard", "short-toed eagle"],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Autumn crocus pierces the stubble",
+      "phenomena": ["autumn crocus", "bare stubble fields"],
+      "flora": ["autumn crocus"],
+      "energy": "wait"
+    },
+    "49": {
+      "name": "Quinces perfume the cool kitchens",
+      "phenomena": ["quince harvest", "cool mornings"],
+      "flora": ["quince"],
+      "energy": "harvest"
+    },
+    "50": {
+      "name": "Pomegranates split along their seams",
+      "phenomena": ["pomegranate harvest", "first sweet rain-fed fruit"],
+      "flora": ["pomegranate"],
+      "energy": "harvest"
+    },
+    "51": {
+      "name": "Rains call the mushrooms up",
+      "phenomena": ["mushroom foraging", "damp oak and pine woods"],
+      "flora": ["porcini", "saffron milk cap"],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Warm sea brews violent rain",
+      "phenomena": ["torrential downpours", "flash floods", "medicane season"],
+      "weatherCue": "Watch the dry gullies after storms",
+      "energy": "wait"
+    },
+    "53": {
+      "name": "Hills green again after the rains",
+      "phenomena": ["new grass", "hillsides greening"],
+      "fauna": ["red-legged partridge"],
+      "weatherCue": "Brown slopes turn faintly green in a week",
+      "energy": "turn"
+    },
+    "54": {
+      "name": "Vine leaves burn crimson and gold",
+      "phenomena": ["vineyard color", "leaf fall begins"],
+      "flora": ["grapevine", "sweet chestnut"],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "First olives come to the mill",
+      "phenomena": ["early olive picking", "new oil pressed"],
+      "flora": ["olive"],
+      "weatherCue": "Green-gold oil on toasted bread",
+      "energy": "harvest"
+    },
+    "56": {
+      "name": "First snow whitens the inland peaks",
+      "phenomena": ["snow on high ground", "cold nights arrive"],
+      "weatherCue": "White summits behind the warm coast",
+      "energy": "turn"
+    },
+    "57": {
+      "name": "Sowing wheat between the rains",
+      "phenomena": ["winter sowing", "soft wet soil"],
+      "flora": ["wheat"],
+      "fauna": ["white wagtail"],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Strawberry trees offer red fruit",
+      "phenomena": ["arbutus fruit ripens", "winter robins arrive"],
+      "flora": ["strawberry tree"],
+      "fauna": ["European robin"],
+      "energy": "build"
+    },
+    "59": {
+      "name": "Mistral strips the last vine leaves",
+      "phenomena": ["cold north wind", "leaf fall"],
+      "weatherCue": "Three, six, or nine days of wind",
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Clementines brighten the short days",
+      "phenomena": ["citrus harvest", "market crates of orange"],
+      "flora": ["clementine", "mandarin"],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Woodsmoke settles in the valleys",
+      "phenomena": ["first hard cold", "wood fires lit"],
+      "weatherCue": "First woodsmoke in the hills",
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Starlings swirl over winter cities",
+      "phenomena": ["murmurations", "dusk roosts"],
+      "fauna": ["common starling"],
+      "weatherCue": "The sky folds and unfolds at sunset",
+      "energy": "wait"
+    },
+    "63": {
+      "name": "Nets spread beneath the olive trees",
+      "phenomena": ["main olive harvest", "mills running late"],
+      "flora": ["olive"],
+      "weatherCue": "Ladders lean in every grove",
+      "energy": "harvest"
+    },
+    "64": {
+      "name": "The solstice sun grazes the sea",
+      "phenomena": ["shortest days", "low golden light"],
+      "weatherCue": "Long shadows by mid-afternoon",
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Winter wheat greens the quiet fields",
+      "phenomena": ["green shoots", "frost mornings inland"],
+      "flora": ["wheat"],
+      "energy": "wait"
+    },
+    "66": {
+      "name": "Oranges glow against bare branches",
+      "phenomena": ["bitter oranges ripe", "street trees laden"],
+      "flora": ["bitter orange"],
+      "energy": "harvest"
+    },
+    "67": {
+      "name": "Tramontane polishes the winter stars",
+      "phenomena": ["clear cold nights", "dry wind"],
+      "weatherCue": "Sharp stars, frost by morning",
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Pruning fires smoke in the vineyards",
+      "phenomena": ["vine pruning", "burning of cuttings"],
+      "flora": ["grapevine"],
+      "weatherCue": "Blue smoke rising from the rows",
+      "energy": "build"
+    },
+    "69": {
+      "name": "Snow dusts the olive country",
+      "phenomena": ["coldest days", "flurries on inland hills"],
+      "flora": ["olive"],
+      "weatherCue": "A rare white morning on the groves",
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Paperwhites bloom in cold hollows",
+      "phenomena": ["wild narcissus", "still cold air"],
+      "flora": ["paperwhite narcissus"],
+      "energy": "build"
+    },
+    "71": {
+      "name": "Cranes winter loud on the marshes",
+      "phenomena": ["wintering cranes", "frost mornings"],
+      "fauna": ["common crane", "greylag goose"],
+      "energy": "rest"
+    },
+    "72": {
+      "name": "Wild iris opens in winter grass",
+      "phenomena": ["winter iris bloom", "lengthening light"],
+      "flora": ["Algerian iris"],
+      "weatherCue": "Noticeably more light at dinner",
+      "energy": "wait"
+    }
+  }
+}

@@ -1,0 +1,802 @@
+{
+  "id": "kinshasa",
+  "name": "Kinshasa",
+  "hemisphere": "equatorial",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:15.816Z",
+  "seasons": {
+    "1": {
+      "name": "Safou fruit softens in warm water",
+      "notice": "Look for purple fruit in market bowls; a few minutes in hot water turns the flesh to butter.",
+      "phenomena": [
+        "ripe safou",
+        "warm showers"
+      ],
+      "flora": [
+        "safou"
+      ],
+      "energy": "harvest"
+    },
+    "2": {
+      "name": "Sweet potato vines cover the valley beds",
+      "notice": "Look along the wet lowlands for hands picking tender leaves from a mat of green.",
+      "phenomena": [
+        "leaf harvest",
+        "moist soil"
+      ],
+      "flora": [
+        "sweet potato"
+      ],
+      "energy": "harvest"
+    },
+    "3": {
+      "name": "Frogs hold the night in Limete",
+      "notice": "Listen near any blocked drain and separate the deep voices from the tiny clicking ones.",
+      "phenomena": [
+        "night chorus",
+        "standing water"
+      ],
+      "fauna": [
+        "frog"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "Avocados come down from the hill farms",
+      "notice": "Weigh one in your palm at the market and feel for the slight give at the neck.",
+      "phenomena": [
+        "ripe fruit",
+        "humid heat"
+      ],
+      "flora": [
+        "avocado"
+      ],
+      "energy": "harvest"
+    },
+    "5": {
+      "name": "Mosquitoes rise from the grassy ditches",
+      "notice": "Notice the thin whine at dusk, and tip out any water standing around the yard.",
+      "phenomena": [
+        "warm nights",
+        "still pools"
+      ],
+      "fauna": [
+        "mosquito"
+      ],
+      "energy": "wait"
+    },
+    "6": {
+      "name": "Second maize pushes through sandy soil",
+      "notice": "Look between houses for new green blades, folded like paper, in freshly turned plots.",
+      "phenomena": [
+        "new planting",
+        "afternoon showers"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Noon sun climbs straight overhead",
+      "notice": "Stand in the open at midday and watch your shadow shrink beneath your shoes.",
+      "phenomena": [
+        "vertical sun",
+        "short shadows"
+      ],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Heat builds before the afternoon break",
+      "notice": "Watch cloud heads whiten over the river while the air in the street stops moving.",
+      "phenomena": [
+        "heavy air",
+        "towering cloud"
+      ],
+      "energy": "wait"
+    },
+    "9": {
+      "name": "Guavas scent the backyard walls",
+      "notice": "Look for yellow fruit among peeling trunks, and for small beak holes in the best ones.",
+      "phenomena": [
+        "sweet fruit",
+        "sticky days"
+      ],
+      "flora": [
+        "guava"
+      ],
+      "fauna": [
+        "bulbul"
+      ],
+      "energy": "harvest"
+    },
+    "10": {
+      "name": "Storms return with full force",
+      "notice": "Listen for wind crossing the roofs from the east, a moment before the first big drops.",
+      "phenomena": [
+        "heavy storms",
+        "strong gusts"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Sandy streets run like streams",
+      "notice": "After the rain, look for the new channels cut down the middle of sloping roads.",
+      "phenomena": [
+        "runoff",
+        "moving sand"
+      ],
+      "energy": "wait"
+    },
+    "12": {
+      "name": "Weavers chatter in the palm crowns",
+      "notice": "Look for round grass nests swinging from fronds with their doors facing the ground.",
+      "phenomena": [
+        "busy colonies",
+        "torn fronds"
+      ],
+      "flora": [
+        "oil palm"
+      ],
+      "fauna": [
+        "village weaver"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Ravines widen on the southern hills",
+      "notice": "Notice raw orange earth where yesterday there was grass, and keep well back from the edge.",
+      "phenomena": [
+        "heavy rain",
+        "hillside erosion"
+      ],
+      "energy": "wait"
+    },
+    "14": {
+      "name": "Thunder rolls over Malebo Pool",
+      "notice": "Count between flash and sound, and hear the echo travel along the open water.",
+      "phenomena": [
+        "night thunder",
+        "wide water"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "River swells with its second rise",
+      "notice": "Look at the banks near Ngaliema and see how far the water has climbed the grass.",
+      "phenomena": [
+        "rising river",
+        "grey water"
+      ],
+      "energy": "turn"
+    },
+    "16": {
+      "name": "Dragonflies skim the flooded gardens",
+      "notice": "Watch for a tail tip touching the water again and again as eggs are laid.",
+      "phenomena": [
+        "flooded beds",
+        "hunting insects"
+      ],
+      "fauna": [
+        "dragonfly"
+      ],
+      "energy": "build"
+    },
+    "17": {
+      "name": "Swallows line up to leave",
+      "notice": "Look along the wires in the morning for slim birds restless between showers.",
+      "phenomena": [
+        "departing migrants",
+        "soft rain"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "18": {
+      "name": "Groundnuts are pulled from red soil",
+      "notice": "Pull off a fresh shell and taste the pale nut, crisp and green like a bean.",
+      "phenomena": [
+        "crop harvest",
+        "warm soil"
+      ],
+      "flora": [
+        "groundnut"
+      ],
+      "energy": "harvest"
+    },
+    "19": {
+      "name": "Green maize grills beside the avenue",
+      "notice": "Hear the kernels pop on the coals and smell the husks burning at the edge.",
+      "phenomena": [
+        "charcoal smoke",
+        "fresh corn"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "harvest"
+    },
+    "20": {
+      "name": "Mandarins colour on the roadside trays",
+      "notice": "Look for green skins just turning yellow; inside, the fruit is already sweet.",
+      "phenomena": [
+        "new citrus",
+        "lighter showers"
+      ],
+      "flora": [
+        "mandarin"
+      ],
+      "energy": "harvest"
+    },
+    "21": {
+      "name": "Last big rains flatten the grass",
+      "notice": "Look at the tall verges after a storm and see which way the wind came through.",
+      "phenomena": [
+        "late storms",
+        "bent grass"
+      ],
+      "flora": [
+        "tall grass"
+      ],
+      "energy": "turn"
+    },
+    "22": {
+      "name": "Clouds pass over without breaking",
+      "notice": "Watch a dark sky at four o'clock and notice that this time nothing falls.",
+      "phenomena": [
+        "dry thunder",
+        "fading rains"
+      ],
+      "energy": "turn"
+    },
+    "23": {
+      "name": "Puddles shrink to cracked mud plates",
+      "notice": "Find the lowest spot in your street and see the drying edges curl upward.",
+      "phenomena": [
+        "drying ground",
+        "warm sun"
+      ],
+      "energy": "turn"
+    },
+    "24": {
+      "name": "First rainless week settles the sand",
+      "notice": "Notice the deeper silence of the nights now that roofs and frogs are both quiet.",
+      "phenomena": [
+        "dry air",
+        "quiet nights"
+      ],
+      "energy": "rest"
+    },
+    "25": {
+      "name": "Mornings turn grey without rain",
+      "notice": "Look up at the flat pale cloud and see how often it thins by afternoon.",
+      "phenomena": [
+        "low cloud",
+        "cool dawns"
+      ],
+      "energy": "rest"
+    },
+    "26": {
+      "name": "Gardeners water by can at sunrise",
+      "notice": "Along the Ndjili valley, listen for water pattering on rows of amaranth.",
+      "phenomena": [
+        "hand watering",
+        "green rows"
+      ],
+      "flora": [
+        "amaranth",
+        "sorrel"
+      ],
+      "energy": "build"
+    },
+    "27": {
+      "name": "Oranges peak while the nights cool",
+      "notice": "Smell the oil that sprays from the peel as a seller turns the fruit against her knife.",
+      "phenomena": [
+        "citrus harvest",
+        "cool nights"
+      ],
+      "flora": [
+        "orange"
+      ],
+      "energy": "harvest"
+    },
+    "28": {
+      "name": "Grass turns gold on the plateau",
+      "notice": "From the road toward Maluku, watch the wind move across long pale slopes.",
+      "phenomena": [
+        "drying savanna",
+        "steady breeze"
+      ],
+      "flora": [
+        "savanna grass"
+      ],
+      "energy": "turn"
+    },
+    "29": {
+      "name": "Fine dust climbs the hedges",
+      "notice": "See the line on roadside leaves, brown near the traffic and still green at the top.",
+      "phenomena": [
+        "dry dust",
+        "dull leaves"
+      ],
+      "energy": "wait"
+    },
+    "30": {
+      "name": "River draws back from its banks",
+      "notice": "Look for fresh wet marks on rocks and walls, each one lower than the last.",
+      "phenomena": [
+        "falling river",
+        "bare mud"
+      ],
+      "energy": "turn"
+    },
+    "31": {
+      "name": "Blankets come out before dawn",
+      "notice": "Step outside at five and feel air as cool as this city ever gets.",
+      "phenomena": [
+        "coolest nights",
+        "still mornings"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Mango trees break into cream sprays",
+      "notice": "Look at the outer twigs for upright flower heads, buzzing with flies by mid morning.",
+      "phenomena": [
+        "tree blossom",
+        "insect hum"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "33": {
+      "name": "Rocks stand bare at Kinsuka rapids",
+      "notice": "Visit the river's edge and see dark stone where brown waves broke a few months ago.",
+      "phenomena": [
+        "low water",
+        "exposed rock"
+      ],
+      "energy": "wait"
+    },
+    "34": {
+      "name": "Sandbanks surface in the Congo",
+      "notice": "Scan midstream for long pale islands, and for white birds resting at their tips.",
+      "phenomena": [
+        "low river",
+        "open sand"
+      ],
+      "fauna": [
+        "egret"
+      ],
+      "energy": "rest"
+    },
+    "35": {
+      "name": "Savanna smoke reddens the sunset",
+      "notice": "Look toward the plateau at evening for a brown layer that swallows the sun early.",
+      "phenomena": [
+        "grass fires",
+        "red sun"
+      ],
+      "energy": "turn"
+    },
+    "36": {
+      "name": "Black ash drifts onto the laundry",
+      "notice": "Pick a curled dark thread from a clean sheet; it was plateau grass this morning.",
+      "phenomena": [
+        "falling ash",
+        "dry wind"
+      ],
+      "energy": "wait"
+    },
+    "37": {
+      "name": "Silk cotton trees stand almost bare",
+      "notice": "Look up a giant grey trunk and trace the branches that leaves will hide again later.",
+      "phenomena": [
+        "leafless crowns",
+        "pale sky"
+      ],
+      "flora": [
+        "silk cotton tree"
+      ],
+      "energy": "rest"
+    },
+    "38": {
+      "name": "Fishers work the narrowed channels",
+      "notice": "Watch long canoes hold still at the edge of the current where the fish are crowded.",
+      "phenomena": [
+        "low water",
+        "fishing season"
+      ],
+      "fauna": [
+        "catfish"
+      ],
+      "energy": "harvest"
+    },
+    "39": {
+      "name": "Green blades pierce the burnt ground",
+      "notice": "Look closely at a blackened slope and find bright shoots growing without any rain.",
+      "phenomena": [
+        "new shoots",
+        "charred earth"
+      ],
+      "flora": [
+        "savanna grass"
+      ],
+      "energy": "build"
+    },
+    "40": {
+      "name": "Afternoons lose their cool edge",
+      "notice": "Notice when shade alone is no longer enough and the fan comes back on.",
+      "phenomena": [
+        "returning heat",
+        "hazy light"
+      ],
+      "energy": "turn"
+    },
+    "41": {
+      "name": "First stray drops pock the sand",
+      "notice": "Look for small round craters in the yard, each with a dark centre that soon fades.",
+      "phenomena": [
+        "scattered drops",
+        "dusty ground"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Fields are hoed before the rains",
+      "notice": "Listen at the city's edge for blades striking dry soil, early, before the heat.",
+      "phenomena": [
+        "turned earth",
+        "cool starts"
+      ],
+      "flora": [
+        "cassava"
+      ],
+      "energy": "build"
+    },
+    "43": {
+      "name": "Smoked caterpillars fill the market baskets",
+      "notice": "Look for dark, crisp heaps sold by the cup, brought in from the forest provinces.",
+      "phenomena": [
+        "seasonal food",
+        "smoky smell"
+      ],
+      "fauna": [
+        "edible caterpillar"
+      ],
+      "energy": "harvest"
+    },
+    "44": {
+      "name": "Cloud towers rise but hold their water",
+      "notice": "Watch the sky over Brazzaville swell each afternoon, then melt away by dark.",
+      "phenomena": [
+        "building cloud",
+        "close heat"
+      ],
+      "energy": "wait"
+    },
+    "45": {
+      "name": "New leaves soften the mango crowns",
+      "notice": "Look for limp copper pink tufts hanging among the older dark green leaves.",
+      "phenomena": [
+        "fresh leaves",
+        "hot noon"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "build"
+    },
+    "46": {
+      "name": "First real rain blackens the sand",
+      "notice": "Go to the door and breathe in; months of dust are turning back into earth.",
+      "phenomena": [
+        "opening rains",
+        "wet earth scent"
+      ],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Winged termites spiral around the lamps",
+      "notice": "Look at dusk after a shower for pale wings pouring out of a crack in the ground.",
+      "phenomena": [
+        "insect flight",
+        "damp evenings"
+      ],
+      "fauna": [
+        "winged termite"
+      ],
+      "energy": "build"
+    },
+    "48": {
+      "name": "Shadows vanish again beneath the walkers",
+      "notice": "At midday the sun is overhead once more; look for fence posts with no shadow.",
+      "phenomena": [
+        "vertical sun",
+        "scattered storms"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Maize seed goes into damp furrows",
+      "notice": "Watch for heels closing the soil over two or three grains at each step.",
+      "phenomena": [
+        "planting time",
+        "moist soil"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "build"
+    },
+    "50": {
+      "name": "Flame trees kindle along the avenues",
+      "notice": "Look for a few scarlet blooms at the branch tips before the whole crown follows.",
+      "phenomena": [
+        "red blossom",
+        "washed air"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Mushrooms are sold in leaf parcels",
+      "notice": "Smell the forest floor in each bundle and look for soil still clinging to the stems.",
+      "phenomena": [
+        "wild mushrooms",
+        "wet woods"
+      ],
+      "flora": [
+        "mushroom"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Swallows arrive ahead of the storms",
+      "notice": "Watch them fly low and fast along the street as the wind begins to turn cool.",
+      "phenomena": [
+        "arriving migrants",
+        "storm wind"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Night rain rattles the metal roofs",
+      "notice": "Listen for the storm approaching roof by roof until it reaches your own.",
+      "phenomena": [
+        "loud rain",
+        "cool gusts"
+      ],
+      "energy": "wait"
+    },
+    "54": {
+      "name": "Toads gather beneath the street lamps",
+      "notice": "Look for squat shapes sitting in the ring of light, waiting for insects to drop.",
+      "phenomena": [
+        "wet nights",
+        "fallen insects"
+      ],
+      "fauna": [
+        "toad"
+      ],
+      "energy": "harvest"
+    },
+    "55": {
+      "name": "Green weeds swallow the vacant plots",
+      "notice": "Find a corner that was bare sand in August and see how tall it stands now.",
+      "phenomena": [
+        "rapid growth",
+        "soft light"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Rain cloud hides the far bank",
+      "notice": "Look for Brazzaville across the water and watch it fade behind a moving curtain.",
+      "phenomena": [
+        "heavy rain",
+        "grey river"
+      ],
+      "energy": "wait"
+    },
+    "57": {
+      "name": "First mangoes thud into the yards",
+      "notice": "Listen at night for the drop, then for footsteps going out early to collect them.",
+      "phenomena": [
+        "falling fruit",
+        "wet leaves"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "harvest"
+    },
+    "58": {
+      "name": "Hyacinth islands ride the great river",
+      "notice": "Pick one green raft at Ngaliema and time how quickly the current carries it past.",
+      "phenomena": [
+        "rising water",
+        "floating plants"
+      ],
+      "flora": [
+        "water hyacinth"
+      ],
+      "energy": "turn"
+    },
+    "59": {
+      "name": "Congo climbs toward its yearly crest",
+      "notice": "Look at a mooring post or stairway and see how many steps have gone under.",
+      "phenomena": [
+        "river flood",
+        "fast current"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Mango juice runs to the elbow",
+      "notice": "Lean forward as you bite, and notice the fibres left between your teeth.",
+      "phenomena": [
+        "peak fruit",
+        "warm rain"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Floodwater enters the riverside gardens",
+      "notice": "Look for bean poles and fence tops marking plots that now lie under brown water.",
+      "phenomena": [
+        "high river",
+        "drowned gardens"
+      ],
+      "energy": "wait"
+    },
+    "62": {
+      "name": "Clouds of midges hang by the river",
+      "notice": "Walk the bank before sunset and see them rise and sink like smoke without wind.",
+      "phenomena": [
+        "insect swarms",
+        "swollen river"
+      ],
+      "fauna": [
+        "midge"
+      ],
+      "energy": "build"
+    },
+    "63": {
+      "name": "Pineapples sweeten the crossroads",
+      "notice": "Notice the smell from stacked fruit when the sun returns after a morning shower.",
+      "phenomena": [
+        "sweet scent",
+        "sun breaks"
+      ],
+      "flora": [
+        "pineapple"
+      ],
+      "energy": "harvest"
+    },
+    "64": {
+      "name": "Flame tree petals float in puddles",
+      "notice": "Look down for red spoon shaped petals, one of them streaked with white.",
+      "phenomena": [
+        "falling petals",
+        "flooded kerbs"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "turn"
+    },
+    "65": {
+      "name": "Bananas unfurl torn green sails",
+      "notice": "Find the newest leaf, still whole and shining, before the next wind splits it.",
+      "phenomena": [
+        "broad leaves",
+        "steady growth"
+      ],
+      "flora": [
+        "banana"
+      ],
+      "energy": "build"
+    },
+    "66": {
+      "name": "Rains pause long enough for drying",
+      "notice": "Look for cassava spread white on roofs and mats, turned by hand while the sun lasts.",
+      "phenomena": [
+        "sun breaks",
+        "drying cassava"
+      ],
+      "flora": [
+        "cassava"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "River begins its slow retreat",
+      "notice": "Look for a brown line on tree trunks and walls above the present water.",
+      "phenomena": [
+        "falling water",
+        "muddy banks"
+      ],
+      "energy": "turn"
+    },
+    "68": {
+      "name": "Snails graze the soaked cassava leaves",
+      "notice": "Search the undersides after rain for spiral shells and holes with neat edges.",
+      "phenomena": [
+        "wet leaves",
+        "slow grazing"
+      ],
+      "flora": [
+        "cassava"
+      ],
+      "fauna": [
+        "land snail"
+      ],
+      "energy": "build"
+    },
+    "69": {
+      "name": "Short dry spell quiets the drains",
+      "notice": "Notice whole days without thunder and the return of footballers to the sandy pitches.",
+      "phenomena": [
+        "rain pause",
+        "firm sand"
+      ],
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Maize silks brown on the stalk",
+      "notice": "Feel through the husk for full rows, the sign that the ears are ready.",
+      "phenomena": [
+        "ripening ears",
+        "humid air"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "harvest"
+    },
+    "71": {
+      "name": "Papyrus stands tall around the Pool",
+      "notice": "Look for green mop heads swaying above the marsh, higher than the fishers' canoes.",
+      "phenomena": [
+        "marsh growth",
+        "still channels"
+      ],
+      "flora": [
+        "papyrus"
+      ],
+      "energy": "build"
+    },
+    "72": {
+      "name": "First safou colours the market mats",
+      "notice": "See which fruit has gone from pink to deep blue, for only those are ready.",
+      "phenomena": [
+        "first fruit",
+        "evening storms"
+      ],
+      "flora": [
+        "safou"
+      ],
+      "energy": "turn"
+    }
+  }
+}

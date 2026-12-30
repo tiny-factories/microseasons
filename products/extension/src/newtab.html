@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>New Tab</title>
+    <link rel="stylesheet" href="season.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body class="newtab">
+    <header>
+      <form id="search" role="search">
+        <label for="query">Search or enter an address</label>
+        <input id="query" type="text" placeholder="Search or enter an address" autocomplete="off" spellcheck="false" />
+      </form>
+      <button type="button" id="place-button" title="Change place">Set your place</button>
+    </header>
+    <main>
+      <div>
+        <h1 id="name"></h1>
+        <p id="notice"></p>
+        <p id="aside"></p>
+        <p id="status" role="status"></p>
+      </div>
+      <div id="plate">
+        <img id="art" alt="" hidden />
+        <p id="kanji" lang="ja"></p>
+      </div>
+    </main>
+    <footer>
+      <div id="scrubber">
+        <ol id="ruler" aria-hidden="true"></ol>
+        <input id="scrub" type="range" min="1" max="72" aria-label="Season of the last year" disabled />
+      </div>
+      <p id="facts"><span id="dates"></span><span id="weather"></span><button type="button" id="today" hidden>Back to today</button></p>
+    </footer>
+    <dialog id="settings" aria-labelledby="settings-title">
+      <h2 id="settings-title">Where are you?</h2>
+      <form id="place-form">
+        <label for="place-input">City</label>
+        <div class="row">
+          <input id="place-input" autocomplete="off" required />
+          <button type="submit">Save</button>
+        </div>
+      </form>
+      <button type="button" id="locate">Use my location</button>
+      <p id="place-status" role="status"></p>
+      <p id="engine-field" hidden>
+        <label for="engine">Search with</label>
+        <select id="engine"></select>
+      </p>
+      <button type="button" id="settings-close">Close</button>
+    </dialog>
+  </body>
+</html>

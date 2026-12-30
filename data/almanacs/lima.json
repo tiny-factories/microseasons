@@ -1,0 +1,812 @@
+{
+  "id": "lima",
+  "name": "Lima",
+  "hemisphere": "south",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:43.427Z",
+  "seasons": {
+    "1": {
+      "name": "Beach sand burns bare feet by noon",
+      "notice": "Walk the Costa Verde stones at midday, then feel how cool the sea still is.",
+      "phenomena": [
+        "strong sun",
+        "warm nights"
+      ],
+      "energy": "build"
+    },
+    "2": {
+      "name": "Figs and grapes sweeten the markets",
+      "notice": "Look for dark figs in shallow trays beside grapes from the Ica valley.",
+      "phenomena": [
+        "fig harvest",
+        "grape harvest"
+      ],
+      "flora": [
+        "fig",
+        "grape"
+      ],
+      "energy": "harvest"
+    },
+    "3": {
+      "name": "The summer sun passes directly overhead",
+      "notice": "Look at your feet around twelve twenty; the shadow has shrunk to a small dark patch.",
+      "phenomena": [
+        "zenith sun",
+        "humid heat"
+      ],
+      "energy": "turn"
+    },
+    "4": {
+      "name": "The Rímac runs brown and loud",
+      "notice": "Look down from a bridge at muddy water carrying rain that fell in the Andes.",
+      "phenomena": [
+        "river in flood",
+        "hot afternoons"
+      ],
+      "energy": "build"
+    },
+    "5": {
+      "name": "Mountain clouds build above dry streets",
+      "notice": "Look up the valley in late afternoon, where storm clouds stop short of the city.",
+      "phenomena": [
+        "Andean storm clouds",
+        "warm haze"
+      ],
+      "energy": "wait"
+    },
+    "6": {
+      "name": "Red blossoms crown the poncianas",
+      "notice": "Look for flat, wide crowns of scarlet, with long brown pods hanging among the flowers.",
+      "phenomena": [
+        "ponciana bloom",
+        "hot sun"
+      ],
+      "flora": [
+        "ponciana"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Franklin's gulls crowd the shoreline",
+      "notice": "Look for large flocks of small, dark hooded gulls bathing where the Rímac meets the sea.",
+      "phenomena": [
+        "gathering gulls",
+        "warm sea"
+      ],
+      "fauna": [
+        "Franklin's gull"
+      ],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Evening breezes smell of warm seaweed",
+      "notice": "Stand on the malecón at dusk and breathe in salt, weed and drying stones.",
+      "phenomena": [
+        "sea breeze",
+        "calm water"
+      ],
+      "flora": [
+        "seaweed"
+      ],
+      "energy": "rest"
+    },
+    "9": {
+      "name": "Pink ceibo flowers open in the parks",
+      "notice": "Look for a swollen, spiny trunk with large pink flowers scattered through the crown.",
+      "phenomena": [
+        "ceibo bloom",
+        "late summer sun"
+      ],
+      "flora": [
+        "silk floss tree"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Mole crabs vanish under each wave",
+      "notice": "Stand at the wave line and watch small grey crabs dig backwards as the water leaves.",
+      "phenomena": [
+        "low surf",
+        "warm sand"
+      ],
+      "fauna": [
+        "mole crab"
+      ],
+      "energy": "build"
+    },
+    "11": {
+      "name": "Orange sunsets linger past the islands",
+      "notice": "Look west after six for colour behind San Lorenzo, before winter cloud takes it away.",
+      "phenomena": [
+        "clear sunsets",
+        "calm evenings"
+      ],
+      "energy": "rest"
+    },
+    "12": {
+      "name": "Shorebirds fatten before flying north",
+      "notice": "Watch small pale birds run back and forth with the waves, feeding without pause.",
+      "phenomena": [
+        "shorebird migration",
+        "easing heat"
+      ],
+      "fauna": [
+        "sanderling",
+        "whimbrel"
+      ],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Chirimoyas soften in the market baskets",
+      "notice": "Press a green scaly fruit gently; when it gives, the white flesh is ready.",
+      "phenomena": [
+        "chirimoya harvest",
+        "milder nights"
+      ],
+      "flora": [
+        "chirimoya"
+      ],
+      "energy": "harvest"
+    },
+    "14": {
+      "name": "Mornings turn hazy above the cliffs",
+      "notice": "Look down from Miraflores or Barranco before nine, when sea and sky blur together.",
+      "phenomena": [
+        "coastal haze",
+        "soft light"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "The last hooded gulls head north",
+      "notice": "Look over the beaches; the noisy summer flocks have shrunk to the gulls that stay.",
+      "phenomena": [
+        "departing gulls",
+        "cooling sea"
+      ],
+      "fauna": [
+        "Franklin's gull",
+        "belcher's gull"
+      ],
+      "energy": "turn"
+    },
+    "16": {
+      "name": "Avocados ripen green on the coast",
+      "notice": "Look for heaps of Hass and fuerte avocados as the coastal harvest gets going.",
+      "phenomena": [
+        "avocado harvest",
+        "mild afternoons"
+      ],
+      "flora": [
+        "avocado"
+      ],
+      "energy": "harvest"
+    },
+    "17": {
+      "name": "The first grey morning stays grey",
+      "notice": "Notice the day the sun fails to appear by ten, and nobody is surprised.",
+      "phenomena": [
+        "low stratus",
+        "cooler sea"
+      ],
+      "energy": "turn"
+    },
+    "18": {
+      "name": "Olives darken in the old grove",
+      "notice": "Look up among the twisted trees of El Olivar in San Isidro for ripening fruit.",
+      "phenomena": [
+        "olive harvest",
+        "pale sun"
+      ],
+      "flora": [
+        "olive"
+      ],
+      "fauna": [
+        "eared dove"
+      ],
+      "energy": "harvest"
+    },
+    "19": {
+      "name": "Mandarins pile up on the street carts",
+      "notice": "Follow the sharp smell of peel to a pyramid of small bright fruit.",
+      "phenomena": [
+        "mandarin harvest",
+        "soft grey light"
+      ],
+      "flora": [
+        "mandarin"
+      ],
+      "energy": "harvest"
+    },
+    "20": {
+      "name": "Long southern swells pound the shingle",
+      "notice": "Listen below the cliffs for stones rattling as each large wave drags back.",
+      "phenomena": [
+        "southern swell",
+        "grinding stones"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Low cloud settles against the cliffs",
+      "notice": "Look for the tops of tall buildings by the sea, erased by grey before breakfast.",
+      "phenomena": [
+        "stratus deck",
+        "damp breeze"
+      ],
+      "energy": "rest"
+    },
+    "22": {
+      "name": "Jackets come out for good",
+      "notice": "Feel how sixteen degrees bites here, because the air is so full of water.",
+      "phenomena": [
+        "damp chill",
+        "grey skies"
+      ],
+      "energy": "turn"
+    },
+    "23": {
+      "name": "The sun sets early behind cloud",
+      "notice": "Notice the grey deepening before six, on the earliest dusks of the year.",
+      "phenomena": [
+        "early dusk",
+        "thick cloud"
+      ],
+      "energy": "rest"
+    },
+    "24": {
+      "name": "Laundry refuses to dry on rooftops",
+      "notice": "Touch a shirt that has hung since yesterday; the air has kept it damp.",
+      "phenomena": [
+        "saturated air",
+        "still cloud"
+      ],
+      "energy": "wait"
+    },
+    "25": {
+      "name": "Fine garúa freckles the windscreens",
+      "notice": "Look for tiny dots on car glass, though you never saw or heard rain.",
+      "phenomena": [
+        "garúa mist",
+        "wet glass"
+      ],
+      "energy": "rest"
+    },
+    "26": {
+      "name": "Green returns to the desert hills",
+      "notice": "Look at the bare slopes on the city's edge for a faint wash of green.",
+      "phenomena": [
+        "hill fog",
+        "first seedlings"
+      ],
+      "flora": [
+        "lomas herbs"
+      ],
+      "energy": "build"
+    },
+    "27": {
+      "name": "Yellow amancaes open in the fog",
+      "notice": "Look on the foggy hills near Pachacámac for large yellow flowers on leafless stalks.",
+      "phenomena": [
+        "amancaes bloom",
+        "fog drip"
+      ],
+      "flora": [
+        "amancaes"
+      ],
+      "energy": "build"
+    },
+    "28": {
+      "name": "San Cristóbal hill disappears by day",
+      "notice": "Look for the big cross above the old centre; on many days there is only grey.",
+      "phenomena": [
+        "low cloud ceiling",
+        "short days"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Pavements shine without any rain",
+      "notice": "Watch your step on polished tiles and painted crossings, slick with settled mist.",
+      "phenomena": [
+        "garúa film",
+        "slippery paving"
+      ],
+      "energy": "wait"
+    },
+    "30": {
+      "name": "Snails wake on the misty hills",
+      "notice": "Look closely at lomas rocks and stems, where small land snails feed in the fog.",
+      "phenomena": [
+        "hill fog",
+        "soaked rocks"
+      ],
+      "flora": [
+        "lomas herbs"
+      ],
+      "fauna": [
+        "land snail"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Cuculíes coo through the grey mornings",
+      "notice": "Listen for a repeated, hollow cu cu lí from wires, ledges and garden trees.",
+      "phenomena": [
+        "dove song",
+        "muted light"
+      ],
+      "fauna": [
+        "West Peruvian dove"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "The latest dawn hides in mist",
+      "notice": "Notice streetlights still on after six, when the light seeps in without a sunrise.",
+      "phenomena": [
+        "late sunrise",
+        "morning mist"
+      ],
+      "energy": "wait"
+    },
+    "33": {
+      "name": "Begonias bloom among the loma rocks",
+      "notice": "Look on shaded boulders in the fog hills for soft white flowers over round leaves.",
+      "phenomena": [
+        "loma bloom",
+        "fog drip"
+      ],
+      "flora": [
+        "begonia"
+      ],
+      "energy": "build"
+    },
+    "34": {
+      "name": "Foghorns answer from the harbour",
+      "notice": "Listen toward Callao on the thickest mornings for a long low note over the water.",
+      "phenomena": [
+        "sea fog",
+        "light wind"
+      ],
+      "energy": "rest"
+    },
+    "35": {
+      "name": "Dust turns to paste on the leaves",
+      "notice": "Rub a ficus leaf and look at your thumb; mist wets the dust but never washes it.",
+      "phenomena": [
+        "damp dust",
+        "faint drizzle"
+      ],
+      "flora": [
+        "ficus"
+      ],
+      "energy": "wait"
+    },
+    "36": {
+      "name": "Drizzle drips from every molle tree",
+      "notice": "Stand under a molle on a wet morning, where fine leaves comb drops from the air.",
+      "phenomena": [
+        "canopy drip",
+        "garúa mist"
+      ],
+      "flora": [
+        "molle"
+      ],
+      "energy": "rest"
+    },
+    "37": {
+      "name": "Fog hills reach their deepest green",
+      "notice": "Look at the slopes above Villa María or Pachacámac, green against the bare desert behind.",
+      "phenomena": [
+        "loma peak",
+        "thick fog"
+      ],
+      "flora": [
+        "lomas herbs",
+        "wild tobacco"
+      ],
+      "energy": "build"
+    },
+    "38": {
+      "name": "The coldest nights creep indoors",
+      "notice": "Notice the chill of tile and concrete, since few homes here have any heating.",
+      "phenomena": [
+        "cold damp nights",
+        "grey days"
+      ],
+      "energy": "rest"
+    },
+    "39": {
+      "name": "Red sparks flash over grey lawns",
+      "notice": "Look for a small scarlet bird dropping from a fence to the grass and back.",
+      "phenomena": [
+        "muted light",
+        "garden insects"
+      ],
+      "fauna": [
+        "vermilion flycatcher"
+      ],
+      "energy": "build"
+    },
+    "40": {
+      "name": "Strawberries from Huaral redden the carts",
+      "notice": "Smell for ripe strawberries in the grey air, heaped high and sold by the kilo.",
+      "phenomena": [
+        "strawberry harvest",
+        "cold drizzle"
+      ],
+      "flora": [
+        "strawberry"
+      ],
+      "energy": "harvest"
+    },
+    "41": {
+      "name": "Pelicans glide low along grey swells",
+      "notice": "Watch a line of big birds rise and dip together, just above the breaking waves.",
+      "phenomena": [
+        "steady swell",
+        "cold sea"
+      ],
+      "fauna": [
+        "Peruvian pelican"
+      ],
+      "energy": "rest"
+    },
+    "42": {
+      "name": "Artichokes and broad beans fill the markets",
+      "notice": "Look for tight green artichokes and long pods, cool season crops from coast and hills.",
+      "phenomena": [
+        "artichoke harvest",
+        "cool days"
+      ],
+      "flora": [
+        "artichoke",
+        "broad bean"
+      ],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "A pale disc shows through cloud",
+      "notice": "Look up around noon for a white sun you can glance at without squinting.",
+      "phenomena": [
+        "thinning cloud",
+        "brief brightness"
+      ],
+      "energy": "turn"
+    },
+    "44": {
+      "name": "Small waders return to the shore",
+      "notice": "Look along the wet stones and sand for grey birds newly arrived from the north.",
+      "phenomena": [
+        "autumn arrivals",
+        "cold surf"
+      ],
+      "fauna": [
+        "sanderling",
+        "ruddy turnstone"
+      ],
+      "energy": "turn"
+    },
+    "45": {
+      "name": "Wild nolanas open violet on slopes",
+      "notice": "Look in the lomas for low plants with violet blue bells facing the light.",
+      "phenomena": [
+        "loma bloom",
+        "lighter fog"
+      ],
+      "flora": [
+        "nolana"
+      ],
+      "energy": "build"
+    },
+    "46": {
+      "name": "Olive trees dust the grass cream",
+      "notice": "Look under the old olives of San Isidro for tiny pale flowers fallen on the lawn.",
+      "phenomena": [
+        "olive bloom",
+        "mild mist"
+      ],
+      "flora": [
+        "olive"
+      ],
+      "energy": "build"
+    },
+    "47": {
+      "name": "An hour of sun empties offices",
+      "notice": "Notice faces turned upward in the parks when the cloud finally opens at midday.",
+      "phenomena": [
+        "midday sun",
+        "cool breeze"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "House wrens sing from the walls",
+      "notice": "Listen for a fast, bubbling song from a tiny brown bird near pots and pipes.",
+      "phenomena": [
+        "nesting season",
+        "mild mornings"
+      ],
+      "fauna": [
+        "house wren"
+      ],
+      "energy": "build"
+    },
+    "49": {
+      "name": "The hills fade from green to straw",
+      "notice": "Look back at the foggy slopes, where grasses are setting seed and turning yellow.",
+      "phenomena": [
+        "drying hills",
+        "thinner fog"
+      ],
+      "flora": [
+        "lomas herbs"
+      ],
+      "energy": "turn"
+    },
+    "50": {
+      "name": "Jacarandas open lilac on grey streets",
+      "notice": "Look for lilac clusters on nearly bare branches, bright against a white sky.",
+      "phenomena": [
+        "jacaranda bloom",
+        "soft light"
+      ],
+      "flora": [
+        "jacaranda"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Asparagus and blueberries leave the desert fields",
+      "notice": "Look at the market for thick green spears and punnets grown on irrigated coastal sand.",
+      "phenomena": [
+        "desert harvest",
+        "mild afternoons"
+      ],
+      "flora": [
+        "asparagus",
+        "blueberry"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Noon sun climbs overhead behind cloud",
+      "notice": "If the sky clears just before noon, look for the smallest shadow of the season.",
+      "phenomena": [
+        "zenith sun",
+        "patchy cloud"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Hummingbirds visit the red hibiscus hedges",
+      "notice": "Look for a green blur at the cucarda flowers, then a pause on a bare twig.",
+      "phenomena": [
+        "garden nectar",
+        "warmer noon"
+      ],
+      "flora": [
+        "hibiscus"
+      ],
+      "fauna": [
+        "amazilia hummingbird"
+      ],
+      "energy": "build"
+    },
+    "54": {
+      "name": "Afternoon sun reaches the sea cliffs",
+      "notice": "Look at the brown cliffs about three, when light breaks through and swallows circle.",
+      "phenomena": [
+        "afternoon clearing",
+        "light breeze"
+      ],
+      "fauna": [
+        "blue and white swallow"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Dark hooded travellers reach the beaches",
+      "notice": "Look for the first small gulls from North America among the big local ones.",
+      "phenomena": [
+        "arriving gulls",
+        "mild sea"
+      ],
+      "fauna": [
+        "Franklin's gull"
+      ],
+      "energy": "turn"
+    },
+    "56": {
+      "name": "Ducklings follow through the Villa reeds",
+      "notice": "Look along the open channels at Pantanos de Villa for small broods behind the adults.",
+      "phenomena": [
+        "wetland broods",
+        "soft sun"
+      ],
+      "flora": [
+        "totora reed"
+      ],
+      "fauna": [
+        "white cheeked pintail"
+      ],
+      "energy": "build"
+    },
+    "57": {
+      "name": "Yellow tipa petals gather in kerbs",
+      "notice": "Look for small crinkled flowers on the pavement beneath tall, spreading street trees.",
+      "phenomena": [
+        "tipa bloom",
+        "clearing afternoons"
+      ],
+      "flora": [
+        "tipa"
+      ],
+      "energy": "build"
+    },
+    "58": {
+      "name": "Vultures circle the warm city air",
+      "notice": "Look above the old centre for black gallinazos rising without a wingbeat.",
+      "phenomena": [
+        "warm updrafts",
+        "longer sunshine"
+      ],
+      "fauna": [
+        "black vulture"
+      ],
+      "energy": "build"
+    },
+    "59": {
+      "name": "Mornings brighten before the coffee cools",
+      "notice": "Notice cloud thinning by ten instead of noon, with blue showing over the sea.",
+      "phenomena": [
+        "earlier clearing",
+        "mild nights"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "First mangoes arrive from the north",
+      "notice": "Smell the stalk end of a mango; Piura's early fruit is resinous and sweet.",
+      "phenomena": [
+        "mango harvest",
+        "warm sun"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "Inca terns scream around the piers",
+      "notice": "Look for slate grey birds with curling white moustaches near fishing boats and jetties.",
+      "phenomena": [
+        "busy seabirds",
+        "brighter sea"
+      ],
+      "fauna": [
+        "Inca tern"
+      ],
+      "energy": "build"
+    },
+    "62": {
+      "name": "Poncianas light their first red branches",
+      "notice": "Scan the feathery green crowns for one limb that has flowered ahead of the rest.",
+      "phenomena": [
+        "first ponciana bloom",
+        "hazy sun"
+      ],
+      "flora": [
+        "ponciana"
+      ],
+      "energy": "turn"
+    },
+    "63": {
+      "name": "Sunlight finally wins the afternoon",
+      "notice": "Look for hard edged shadows on the pavement, missing for most of the winter.",
+      "phenomena": [
+        "solstice sun",
+        "blue afternoons"
+      ],
+      "energy": "turn"
+    },
+    "64": {
+      "name": "Bougainvillea spills over the adobe walls",
+      "notice": "Look for magenta and orange bracts on old walls in Barranco, brightest in full sun.",
+      "phenomena": [
+        "bougainvillea colour",
+        "warm days"
+      ],
+      "flora": [
+        "bougainvillea"
+      ],
+      "energy": "build"
+    },
+    "65": {
+      "name": "The sea breeze freshens after lunch",
+      "notice": "Feel the wind come off the water about two and watch paragliders lift from the cliffs.",
+      "phenomena": [
+        "onshore breeze",
+        "clear afternoons"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Peaches and plums scent the stalls",
+      "notice": "Look for stone fruit from the warm valleys behind the city, fragrant and bruised.",
+      "phenomena": [
+        "stone fruit harvest",
+        "mild nights"
+      ],
+      "flora": [
+        "peach",
+        "plum"
+      ],
+      "energy": "harvest"
+    },
+    "67": {
+      "name": "Red tuna fruits sting careless fingers",
+      "notice": "Ask the seller to peel a prickly pear, since the fine hairs stay in skin.",
+      "phenomena": [
+        "tuna harvest",
+        "strong sun"
+      ],
+      "flora": [
+        "prickly pear"
+      ],
+      "energy": "harvest"
+    },
+    "68": {
+      "name": "Anis hop through the dusty hedges",
+      "notice": "Look for floppy black birds with heavy bills, moving in small whining groups.",
+      "phenomena": [
+        "dusty heat",
+        "light wind"
+      ],
+      "fauna": [
+        "groove billed ani"
+      ],
+      "energy": "build"
+    },
+    "69": {
+      "name": "Humidity thickens the summer nights",
+      "notice": "Notice sheets clinging and windows open as warm air sits still after dark.",
+      "phenomena": [
+        "humid nights",
+        "hazy mornings"
+      ],
+      "energy": "wait"
+    },
+    "70": {
+      "name": "The Pacific glitters below the malecón",
+      "notice": "Look down at noon for a hard white dazzle where winter showed only grey.",
+      "phenomena": [
+        "sun glitter",
+        "cloudless noon"
+      ],
+      "energy": "rest"
+    },
+    "71": {
+      "name": "The longest evenings reach the cliffs",
+      "notice": "Watch from the malecón around six forty as the sun drops toward the sea.",
+      "phenomena": [
+        "late sunset",
+        "warm sea wind"
+      ],
+      "energy": "turn"
+    },
+    "72": {
+      "name": "Drops of mountain cloud drift over",
+      "notice": "Look up at night for stray cloud from the Andes, and feel a few fat drops.",
+      "phenomena": [
+        "stray raindrops",
+        "muggy evening"
+      ],
+      "energy": "wait"
+    }
+  }
+}

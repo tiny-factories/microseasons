@@ -1,0 +1,806 @@
+{
+  "id": "bogota",
+  "name": "Bogotá",
+  "hemisphere": "equatorial",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:43.357Z",
+  "seasons": {
+    "1": {
+      "name": "Morning sun burns off the savanna mist",
+      "notice": "Look west early for a white layer lying low over the flat green savanna.",
+      "phenomena": [
+        "morning mist",
+        "brief showers"
+      ],
+      "flora": [
+        "kikuyo grass"
+      ],
+      "energy": "turn"
+    },
+    "2": {
+      "name": "Plums from Boyacá fill the crates",
+      "notice": "Look for small red and yellow plums at the market, from orchards northeast of the city.",
+      "phenomena": [
+        "plum harvest",
+        "mild afternoons"
+      ],
+      "flora": [
+        "plum"
+      ],
+      "energy": "harvest"
+    },
+    "3": {
+      "name": "Sparkling violetears chatter from the treetops",
+      "notice": "Listen for a dry, endless chipping from a green hummingbird on a high bare twig.",
+      "phenomena": [
+        "hummingbird song",
+        "changeable sky"
+      ],
+      "fauna": [
+        "sparkling violetear"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "Haze softens the western mountains",
+      "notice": "Look across the savanna at noon; the far cordillera is paler than it was in January.",
+      "phenomena": [
+        "savanna haze",
+        "strong sun"
+      ],
+      "energy": "wait"
+    },
+    "5": {
+      "name": "Clouds spill over Monserrate",
+      "notice": "Watch grey cloud slide down the eastern hills and stop just above the rooftops.",
+      "phenomena": [
+        "hill cloud",
+        "passing rain"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Warm noon sun turns to showers",
+      "notice": "Notice how fast the light goes; sunglasses at one, umbrella by three.",
+      "phenomena": [
+        "strong sun",
+        "afternoon showers"
+      ],
+      "energy": "turn"
+    },
+    "7": {
+      "name": "Cucarrones thump against the lit windows",
+      "notice": "Listen after dark for clumsy brown beetles drawn to lamps as the soil turns wet.",
+      "phenomena": [
+        "beetle emergence",
+        "moist soil"
+      ],
+      "fauna": [
+        "scarab beetle"
+      ],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Kikuyo grass thickens on the verges",
+      "notice": "Look at parks and medians, where runners of bright grass creep over the kerb.",
+      "phenomena": [
+        "grass growth",
+        "frequent showers"
+      ],
+      "flora": [
+        "kikuyo grass"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Eucalyptus smells strongest after rain",
+      "notice": "Breathe in along the eastern hill paths, where wet bark and leaves sharpen the air.",
+      "phenomena": [
+        "eucalyptus scent",
+        "wet hillsides"
+      ],
+      "flora": [
+        "eucalyptus"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Migrant hawks circle north along the hills",
+      "notice": "Scan the sky above the eastern hills around noon for broad winged birds circling together.",
+      "phenomena": [
+        "spring migration",
+        "rising air"
+      ],
+      "fauna": [
+        "broad winged hawk"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Hail whitens the lawns for minutes",
+      "notice": "Listen for a sudden rattle on skylights, then look out before the pellets melt.",
+      "phenomena": [
+        "hailstorm",
+        "cold downdraft"
+      ],
+      "energy": "turn"
+    },
+    "12": {
+      "name": "The equatorial sun stands straight overhead",
+      "notice": "If the sky opens at midday, look for your shadow pooled beneath your shoes.",
+      "phenomena": [
+        "zenith sun",
+        "building rains"
+      ],
+      "energy": "turn"
+    },
+    "13": {
+      "name": "Streams run loud off the eastern hills",
+      "notice": "Stand by the Quebrada La Vieja or the Arzobispo and listen to the rain arriving.",
+      "phenomena": [
+        "full streams",
+        "steady rain"
+      ],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Warblers feed up before leaving",
+      "notice": "Look in the park trees for tiny orange throated birds gleaning insects before flying north.",
+      "phenomena": [
+        "migrating songbirds",
+        "bright intervals"
+      ],
+      "fauna": [
+        "Blackburnian warbler"
+      ],
+      "energy": "turn"
+    },
+    "15": {
+      "name": "Rainbows stand against the eastern hills",
+      "notice": "Look east when low afternoon sun comes under the cloud while rain still falls.",
+      "phenomena": [
+        "rainbow",
+        "sun and showers"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Teal slip away from the wetlands",
+      "notice": "Look across the open water at Córdoba or La Conejera; fewer small ducks each week.",
+      "phenomena": [
+        "departing ducks",
+        "grey skies"
+      ],
+      "fauna": [
+        "blue winged teal"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Rain falls on every rooftop",
+      "notice": "Listen at your window; at this time of year hardly an afternoon passes without it.",
+      "phenomena": [
+        "daily rain",
+        "cold evenings"
+      ],
+      "energy": "wait"
+    },
+    "18": {
+      "name": "Treefrogs call from the flooded edges",
+      "notice": "Stand near a wetland after dark and listen for short, creaking notes in the reeds.",
+      "phenomena": [
+        "frog calls",
+        "high water"
+      ],
+      "flora": [
+        "bulrush"
+      ],
+      "fauna": [
+        "green dotted treefrog"
+      ],
+      "energy": "build"
+    },
+    "19": {
+      "name": "Mushrooms ring the park pines",
+      "notice": "Look under pines and eucalyptus after rain for caps pushing through the needles.",
+      "phenomena": [
+        "fungi",
+        "damp soil"
+      ],
+      "flora": [
+        "pine"
+      ],
+      "energy": "build"
+    },
+    "20": {
+      "name": "Mangoes climb from the warm valleys",
+      "notice": "Smell the ripe crates at Paloquemao, brought up from the hot lowlands of the Magdalena.",
+      "phenomena": [
+        "mango harvest",
+        "cool showers"
+      ],
+      "flora": [
+        "mango"
+      ],
+      "energy": "harvest"
+    },
+    "21": {
+      "name": "Moss swells on the tiled roofs",
+      "notice": "Look at old clay tiles in La Candelaria, padded with bright green cushions.",
+      "phenomena": [
+        "moss growth",
+        "soaked roofs"
+      ],
+      "flora": [
+        "moss"
+      ],
+      "energy": "rest"
+    },
+    "22": {
+      "name": "Coots raise chicks among the reeds",
+      "notice": "Look along the wetland margins for black birds trailing small, scruffy chicks.",
+      "phenomena": [
+        "wetland nesting",
+        "high water"
+      ],
+      "flora": [
+        "bulrush"
+      ],
+      "fauna": [
+        "American coot"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Low cloud hides the hills all day",
+      "notice": "Look for Monserrate at noon; some days the white church simply is not there.",
+      "phenomena": [
+        "low cloud",
+        "persistent rain"
+      ],
+      "energy": "rest"
+    },
+    "24": {
+      "name": "Sun returns between lighter rains",
+      "notice": "Notice coats coming off for an hour, then going back on as the cloud closes.",
+      "phenomena": [
+        "sunny intervals",
+        "easing rain"
+      ],
+      "energy": "turn"
+    },
+    "25": {
+      "name": "Páramo drizzle blows over the hills",
+      "notice": "Feel the fine cold rain that arrives sideways from the east, hardly wetting the ground.",
+      "phenomena": [
+        "páramo drizzle",
+        "easterly wind"
+      ],
+      "energy": "rest"
+    },
+    "26": {
+      "name": "Low clouds race toward the west",
+      "notice": "Look up and follow one cloud from the hills to the savanna; it crosses in minutes.",
+      "phenomena": [
+        "fast clouds",
+        "easterly wind"
+      ],
+      "energy": "turn"
+    },
+    "27": {
+      "name": "Frailejones hold drops above the city",
+      "notice": "Look closely at a páramo leaf on Chingaza or Sumapaz, where wool holds each drop.",
+      "phenomena": [
+        "páramo fog",
+        "cold wind"
+      ],
+      "flora": [
+        "frailejón"
+      ],
+      "energy": "rest"
+    },
+    "28": {
+      "name": "Mandarins brighten the grey street corners",
+      "notice": "Smell the peel at a fruit cart, sharp and sweet in the cold wet air.",
+      "phenomena": [
+        "mandarin harvest",
+        "light drizzle"
+      ],
+      "flora": [
+        "mandarin"
+      ],
+      "energy": "harvest"
+    },
+    "29": {
+      "name": "Wind works through the urapán crowns",
+      "notice": "Listen under the tall street ashes for a rush like surf as the gusts pass.",
+      "phenomena": [
+        "strong gusts",
+        "passing drizzle"
+      ],
+      "flora": [
+        "urapán ash"
+      ],
+      "energy": "turn"
+    },
+    "30": {
+      "name": "The coldest afternoons reach the city",
+      "notice": "Notice hands in pockets at three o'clock, when the sun never quite breaks through.",
+      "phenomena": [
+        "cold afternoons",
+        "thin drizzle"
+      ],
+      "energy": "rest"
+    },
+    "31": {
+      "name": "Steam rises from the evening arepas",
+      "notice": "Look for charcoal glowing on corners, and smell corn and cheese in the cold.",
+      "phenomena": [
+        "cold evenings",
+        "charcoal smoke"
+      ],
+      "flora": [
+        "corn"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Gusts chase the rain off the plateau",
+      "notice": "Watch a shower cross the savanna as a leaning grey curtain, then sun behind it.",
+      "phenomena": [
+        "gusty wind",
+        "short showers"
+      ],
+      "energy": "turn"
+    },
+    "33": {
+      "name": "Sparrows sing through the grey dawn",
+      "notice": "Listen for a clear whistle and a trill from a small crested bird at your feet.",
+      "phenomena": [
+        "dawn song",
+        "mild nights"
+      ],
+      "fauna": [
+        "rufous collared sparrow"
+      ],
+      "energy": "build"
+    },
+    "34": {
+      "name": "Fallen twigs litter the park paths",
+      "notice": "Look beneath eucalyptus and ash after a windy night for fresh leaves and peeled bark.",
+      "phenomena": [
+        "windfall",
+        "cool gusts"
+      ],
+      "flora": [
+        "eucalyptus",
+        "urapán ash"
+      ],
+      "energy": "turn"
+    },
+    "35": {
+      "name": "A drier wind clears the evening sky",
+      "notice": "Look up after eight; stars show between the clouds for the first time in weeks.",
+      "phenomena": [
+        "clearing sky",
+        "dry breeze"
+      ],
+      "energy": "turn"
+    },
+    "36": {
+      "name": "Kites climb over the open parks",
+      "notice": "Look above Simón Bolívar park, where the steady wind lifts paper and nylon all afternoon.",
+      "phenomena": [
+        "steady wind",
+        "bright afternoons"
+      ],
+      "energy": "build"
+    },
+    "37": {
+      "name": "Hummingbirds work the abutilon lanterns",
+      "notice": "Look in front gardens for red and yellow bells swinging as a small beak probes.",
+      "phenomena": [
+        "garden bloom",
+        "breezy sun"
+      ],
+      "flora": [
+        "abutilon"
+      ],
+      "fauna": [
+        "hummingbird"
+      ],
+      "energy": "build"
+    },
+    "38": {
+      "name": "Dust lifts from the football pitches",
+      "notice": "Watch bare ground in the parks smoke with every gust when no rain has fallen.",
+      "phenomena": [
+        "blowing dust",
+        "light showers"
+      ],
+      "energy": "wait"
+    },
+    "39": {
+      "name": "Cold clear dawns bead the savanna grass",
+      "notice": "Walk an open lawn at six and notice your shoes soaked, though no rain fell.",
+      "phenomena": [
+        "heavy dew",
+        "clear nights"
+      ],
+      "flora": [
+        "kikuyo grass"
+      ],
+      "energy": "rest"
+    },
+    "40": {
+      "name": "Yellow chicalá trumpets litter the pavement",
+      "notice": "Look for a small street tree with clusters of yellow bells, and hummingbirds or bees inside.",
+      "phenomena": [
+        "chicalá bloom",
+        "soft wind"
+      ],
+      "flora": [
+        "chicalá"
+      ],
+      "fauna": [
+        "bees"
+      ],
+      "energy": "build"
+    },
+    "41": {
+      "name": "Kestrels hover over the vacant lots",
+      "notice": "Look for a small falcon hanging in the wind, tail spread, above rough grass.",
+      "phenomena": [
+        "steady breeze",
+        "open sky"
+      ],
+      "fauna": [
+        "American kestrel"
+      ],
+      "energy": "wait"
+    },
+    "42": {
+      "name": "Afternoon light turns gold on brick",
+      "notice": "Look at the eastern neighbourhoods near five, when low sun warms the brick towers.",
+      "phenomena": [
+        "golden light",
+        "fewer showers"
+      ],
+      "energy": "rest"
+    },
+    "43": {
+      "name": "Noon shadows disappear a second time",
+      "notice": "Look at a signpost near noon; the sun stands overhead as it did in April.",
+      "phenomena": [
+        "zenith sun",
+        "bright intervals"
+      ],
+      "energy": "turn"
+    },
+    "44": {
+      "name": "Dry grass yellows on the slopes",
+      "notice": "Look at sunny banks on the eastern hills, faded beside the dark green of the woods.",
+      "phenomena": [
+        "fading grass",
+        "warm noon"
+      ],
+      "energy": "wait"
+    },
+    "45": {
+      "name": "Equal days feel suddenly warm",
+      "notice": "Notice the sharp mountain sun on your neck at midday and the chill in the shade.",
+      "phenomena": [
+        "strong sun",
+        "deep shade"
+      ],
+      "energy": "wait"
+    },
+    "46": {
+      "name": "White towers grow over the savanna",
+      "notice": "Watch the western horizon after lunch for clouds climbing higher than they have in weeks.",
+      "phenomena": [
+        "building clouds",
+        "warm noon"
+      ],
+      "energy": "wait"
+    },
+    "47": {
+      "name": "The second rains reach the streets",
+      "notice": "Smell the wet brick and asphalt as steady rain comes back after the windy months.",
+      "phenomena": [
+        "returning rain",
+        "wet brick smell"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Northern warblers return to the park trees",
+      "notice": "Look in alders and oaks for small striped birds moving with the local flocks.",
+      "phenomena": [
+        "autumn arrivals",
+        "passing rain"
+      ],
+      "flora": [
+        "alder"
+      ],
+      "fauna": [
+        "Blackburnian warbler",
+        "black and white warbler"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Teal settle back on the wetlands",
+      "notice": "Look among the coots for small brown ducks showing a pale blue wing in flight.",
+      "phenomena": [
+        "returning ducks",
+        "rising water"
+      ],
+      "fauna": [
+        "blue winged teal"
+      ],
+      "energy": "turn"
+    },
+    "50": {
+      "name": "Lightning flickers beyond the savanna",
+      "notice": "Look west after dark for silent flashes from storms over the Magdalena valley.",
+      "phenomena": [
+        "distant lightning",
+        "evening showers"
+      ],
+      "energy": "wait"
+    },
+    "51": {
+      "name": "Great thrushes tug worms from wet lawns",
+      "notice": "Look for a big dark bird with an orange bill, running, stopping and pulling.",
+      "phenomena": [
+        "soft soil",
+        "mild sun"
+      ],
+      "fauna": [
+        "great thrush",
+        "earthworm"
+      ],
+      "energy": "build"
+    },
+    "52": {
+      "name": "Siete cueros flower purple and magenta",
+      "notice": "Look for a small tree with velvet flowers in two shades and red peeling bark.",
+      "phenomena": [
+        "siete cueros bloom",
+        "scattered showers"
+      ],
+      "flora": [
+        "siete cueros"
+      ],
+      "energy": "build"
+    },
+    "53": {
+      "name": "New shoots redden the elder and ash",
+      "notice": "Look at the tips of garden trees, where soft new leaves catch the wet light.",
+      "phenomena": [
+        "new leaves",
+        "regular showers"
+      ],
+      "flora": [
+        "elder",
+        "urapán ash"
+      ],
+      "energy": "build"
+    },
+    "54": {
+      "name": "Umbrellas bloom at three every afternoon",
+      "notice": "Watch street sellers bring out umbrellas minutes before the first drops land.",
+      "phenomena": [
+        "afternoon rain",
+        "dark clouds"
+      ],
+      "energy": "wait"
+    },
+    "55": {
+      "name": "Borrachero flowers perfume the wet dusk",
+      "notice": "Look for long hanging trumpets in gardens, and notice the scent grow after sunset.",
+      "phenomena": [
+        "evening fragrance",
+        "cool showers"
+      ],
+      "flora": [
+        "angel's trumpet"
+      ],
+      "fauna": [
+        "moths"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Water pools under the willow trees",
+      "notice": "Look at the wetland paths, where willow roots and grass now stand in brown water.",
+      "phenomena": [
+        "flooded margins",
+        "full wetlands"
+      ],
+      "flora": [
+        "willow"
+      ],
+      "energy": "wait"
+    },
+    "57": {
+      "name": "Thunder rolls back off the hills",
+      "notice": "Listen for each clap twice, once from the cloud and again from Monserrate.",
+      "phenomena": [
+        "thunderstorm",
+        "echo",
+        "heavy showers"
+      ],
+      "energy": "wait"
+    },
+    "58": {
+      "name": "Snails climb the dripping garden walls",
+      "notice": "Look at stems and pots on wet mornings for snails still out feeding.",
+      "phenomena": [
+        "wet nights",
+        "soft growth"
+      ],
+      "fauna": [
+        "garden snail"
+      ],
+      "energy": "rest"
+    },
+    "59": {
+      "name": "Breaks of blue widen after noon",
+      "notice": "Notice the first afternoon this week that stays dry until dark.",
+      "phenomena": [
+        "lengthening sun",
+        "lighter showers"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Hydrangeas nod heavy with rain",
+      "notice": "Look in front gardens for blue and pink heads bent low after a shower.",
+      "phenomena": [
+        "hydrangea bloom",
+        "lingering showers"
+      ],
+      "flora": [
+        "hydrangea"
+      ],
+      "energy": "build"
+    },
+    "61": {
+      "name": "Swallows sweep over the drying lawns",
+      "notice": "Watch low over the grass for small dark swallows with pale bellies turning tightly.",
+      "phenomena": [
+        "insect hatch",
+        "mild sun"
+      ],
+      "fauna": [
+        "blue and white swallow"
+      ],
+      "energy": "build"
+    },
+    "62": {
+      "name": "Morning fog lifts by breakfast",
+      "notice": "Look toward the airport side at sunrise, when fog covers the plain and hides the runway.",
+      "phenomena": [
+        "ground fog",
+        "clearing skies"
+      ],
+      "energy": "turn"
+    },
+    "63": {
+      "name": "Red berries crowd the holly hedges",
+      "notice": "Look for the small glossy holly liso, thick with berries, and thrushes gorging on it.",
+      "phenomena": [
+        "ripe berries",
+        "warm noon"
+      ],
+      "flora": [
+        "holly liso"
+      ],
+      "fauna": [
+        "great thrush"
+      ],
+      "energy": "harvest"
+    },
+    "64": {
+      "name": "Peaches and pears join the plums",
+      "notice": "Look for small highland peaches with rough skins, fragrant though they are never large.",
+      "phenomena": [
+        "stone fruit harvest",
+        "sunny spells"
+      ],
+      "flora": [
+        "peach",
+        "pear",
+        "plum"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "Quiet streets give birdsong back",
+      "notice": "Listen at seven in the morning, when little traffic means you can hear doves and sparrows.",
+      "phenomena": [
+        "thin traffic",
+        "mild showers"
+      ],
+      "fauna": [
+        "eared dove",
+        "rufous collared sparrow"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Far volcanoes appear at first light",
+      "notice": "From a high window at dawn, look west for the pale cone of Tolima.",
+      "phenomena": [
+        "clear dawns",
+        "long views"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Cloud and strong sun trade places",
+      "notice": "Cross from a sunny pavement to a shaded one, and feel how quickly the warmth goes.",
+      "phenomena": [
+        "broken cloud",
+        "cool nights"
+      ],
+      "energy": "wait"
+    },
+    "68": {
+      "name": "Bees crowd the white clover",
+      "notice": "Look down in any park lawn for pale round flower heads and the bees on them.",
+      "phenomena": [
+        "clover bloom",
+        "midday sun"
+      ],
+      "flora": [
+        "white clover"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "69": {
+      "name": "Cold clear nights chill the savanna",
+      "notice": "Step out before sunrise under a clear sky, in the coldest dawns of the year.",
+      "phenomena": [
+        "cold dawns",
+        "blue skies"
+      ],
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Sun scorches at noon, chills by dusk",
+      "notice": "Notice the brown, brittle grass at the park edges and the wool scarves by six.",
+      "phenomena": [
+        "strong sun",
+        "cold evenings"
+      ],
+      "energy": "wait"
+    },
+    "71": {
+      "name": "Smoke smell drifts from the dry hills",
+      "notice": "Look along the eastern hills on hot afternoons for haze or a thin line of smoke.",
+      "phenomena": [
+        "dry vegetation",
+        "haze"
+      ],
+      "energy": "wait"
+    },
+    "72": {
+      "name": "Orange evenings close the bright afternoons",
+      "notice": "Look west just after six, when haze over the savanna deepens the sunset.",
+      "phenomena": [
+        "coloured sunsets",
+        "scattered showers"
+      ],
+      "energy": "turn"
+    }
+  }
+}

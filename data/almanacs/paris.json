@@ -1,0 +1,865 @@
+{
+  "id": "paris",
+  "name": "Paris",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:45:58.218Z",
+  "seasons": {
+    "1": {
+      "name": "The Seine runs brown and high",
+      "notice": "From a bridge, look for quays under water and branches spinning past the piers.",
+      "phenomena": [
+        "high river",
+        "grey light"
+      ],
+      "fauna": [
+        "black headed gull"
+      ],
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Mimosa brightens the winter flower stalls",
+      "notice": "Smell honey and powder from yellow sprays brought north by the armful.",
+      "phenomena": [
+        "frequent rain",
+        "flower markets"
+      ],
+      "flora": [
+        "mimosa"
+      ],
+      "energy": "turn"
+    },
+    "3": {
+      "name": "Blackbirds sing before the shutters open",
+      "notice": "Wake before the traffic and listen for slow, fluted phrases from a courtyard.",
+      "phenomena": [
+        "dawn song",
+        "light frost"
+      ],
+      "fauna": [
+        "blackbird"
+      ],
+      "energy": "build"
+    },
+    "4": {
+      "name": "Hellebores hang their heads in shade",
+      "notice": "In a small square, tip up a nodding flower and look at the freckles inside.",
+      "phenomena": [
+        "shaded bloom",
+        "mild air"
+      ],
+      "flora": [
+        "hellebore"
+      ],
+      "energy": "turn"
+    },
+    "5": {
+      "name": "Plum trees pinken along the squares",
+      "notice": "Look for the first small blossoms on dark twigs, open before most buds stir.",
+      "phenomena": [
+        "early blossom",
+        "passing showers"
+      ],
+      "flora": [
+        "cherry plum"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Violets hide in the cemetery grass",
+      "notice": "At Père Lachaise, look low between old stones for purple flowers, and kneel to smell.",
+      "phenomena": [
+        "sweet scent",
+        "cold mornings"
+      ],
+      "flora": [
+        "sweet violet"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Café chairs turn toward the sun",
+      "notice": "Watch which side of the street fills first, and feel warm stone behind you.",
+      "phenomena": [
+        "first warmth",
+        "dry light"
+      ],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Rain polishes the greening chestnut buds",
+      "notice": "Look for fat, varnished tips on horse chestnuts and touch one for its glue.",
+      "phenomena": [
+        "cold rain",
+        "swelling buds"
+      ],
+      "flora": [
+        "horse chestnut"
+      ],
+      "energy": "wait"
+    },
+    "9": {
+      "name": "Black redstarts rasp from the rooftops",
+      "notice": "Listen near chimneys and cranes for a short song ending like crumpled paper.",
+      "phenomena": [
+        "returning birds",
+        "soft sun"
+      ],
+      "fauna": [
+        "black redstart"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Magnolias crown the Palais Royal gardens",
+      "notice": "Stand beneath pink cups against pale stone, before wind bruises the petals.",
+      "phenomena": [
+        "garden bloom",
+        "equal day and night"
+      ],
+      "flora": [
+        "magnolia"
+      ],
+      "energy": "build"
+    },
+    "11": {
+      "name": "Weeping willows trail green into the river",
+      "notice": "At the tip of the Île de la Cité, look for new yellow green threads.",
+      "phenomena": [
+        "new leaves",
+        "chill breeze"
+      ],
+      "flora": [
+        "weeping willow"
+      ],
+      "energy": "build"
+    },
+    "12": {
+      "name": "White cherry spreads over the botanical lawns",
+      "notice": "In the Jardin des Plantes, look beneath the low, wide branches of the great white cherry.",
+      "phenomena": [
+        "spring blossom",
+        "light showers"
+      ],
+      "flora": [
+        "Japanese cherry"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Lawns fill with daisies at noon",
+      "notice": "Look at the same grass in the evening and find every white flower closed.",
+      "phenomena": [
+        "warm noon",
+        "opening flowers"
+      ],
+      "flora": [
+        "common daisy",
+        "dandelion"
+      ],
+      "energy": "rest"
+    },
+    "14": {
+      "name": "Judas trees blossom from bare bark",
+      "notice": "Look for bright pink flowers growing directly from old trunks and branches.",
+      "phenomena": [
+        "pink bark",
+        "mild breeze"
+      ],
+      "flora": [
+        "Judas tree"
+      ],
+      "energy": "build"
+    },
+    "15": {
+      "name": "Chestnut candles stand along the avenues",
+      "notice": "Find a white blossom with yellow spots, then another where they have turned red.",
+      "phenomena": [
+        "tree candles",
+        "light rain"
+      ],
+      "flora": [
+        "horse chestnut"
+      ],
+      "fauna": [
+        "bumblebee"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Lilac perfumes the cool park corners",
+      "notice": "After a shower, lean into a purple cluster and feel cold water on your face.",
+      "phenomena": [
+        "cool showers",
+        "heavy scent"
+      ],
+      "flora": [
+        "lilac"
+      ],
+      "energy": "rest"
+    },
+    "17": {
+      "name": "Paulownias open mauve on leafless branches",
+      "notice": "Look up for upright clusters of bells, then find one fallen and smell it.",
+      "phenomena": [
+        "mauve bloom",
+        "warming days"
+      ],
+      "flora": [
+        "paulownia"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Lily of the valley scents the streets",
+      "notice": "Smell a small bunch held close, and look for the one bell still closed.",
+      "phenomena": [
+        "sweet scent",
+        "thundery warmth"
+      ],
+      "flora": [
+        "lily of the valley"
+      ],
+      "energy": "rest"
+    },
+    "19": {
+      "name": "Swifts race above the zinc roofs",
+      "notice": "From an open window at sunset, listen for shrill flocks turning over the chimneys.",
+      "phenomena": [
+        "returning birds",
+        "cool evenings"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "build"
+    },
+    "20": {
+      "name": "White asparagus fills the market crates",
+      "notice": "Look for fresh, damp cut ends and listen for spears squeaking together.",
+      "phenomena": [
+        "spring harvest",
+        "frequent showers"
+      ],
+      "flora": [
+        "asparagus"
+      ],
+      "energy": "harvest"
+    },
+    "21": {
+      "name": "Robinias drop white blossom on railings",
+      "notice": "Smell orange flower in the air and find pale petals along the canal locks.",
+      "phenomena": [
+        "sweet scent",
+        "soft rain"
+      ],
+      "flora": [
+        "black locust"
+      ],
+      "energy": "build"
+    },
+    "22": {
+      "name": "Roses open at Bagatelle after rain",
+      "notice": "Compare one wet bloom and one dry, and notice which gives more scent.",
+      "phenomena": [
+        "rose bloom",
+        "fresh showers"
+      ],
+      "flora": [
+        "rose"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Cherries darken on the market stalls",
+      "notice": "Look for green, bending stems and shiny skins on fruit from nearby orchards.",
+      "phenomena": [
+        "fruit harvest",
+        "warm afternoons"
+      ],
+      "flora": [
+        "cherry"
+      ],
+      "energy": "harvest"
+    },
+    "24": {
+      "name": "House martins gather mud beside the water",
+      "notice": "Look for white rumps at a puddle's edge, then follow them up to the eaves.",
+      "phenomena": [
+        "nest building",
+        "damp banks"
+      ],
+      "fauna": [
+        "house martin"
+      ],
+      "energy": "build"
+    },
+    "25": {
+      "name": "Young kestrels test the cathedral ledges",
+      "notice": "Look high on old stone towers for brown wings flapping hard without leaving.",
+      "phenomena": [
+        "fledging",
+        "changeable sky"
+      ],
+      "fauna": [
+        "common kestrel"
+      ],
+      "energy": "build"
+    },
+    "26": {
+      "name": "Poppies flare beside the railway tracks",
+      "notice": "From the train, look for loose red petals along gravel and unmown banks.",
+      "phenomena": [
+        "trackside bloom",
+        "mixed skies"
+      ],
+      "flora": [
+        "common poppy"
+      ],
+      "energy": "build"
+    },
+    "27": {
+      "name": "Linden flower drifts through open windows",
+      "notice": "Walk beneath the trees after sunset and notice the scent grow stronger.",
+      "phenomena": [
+        "evening scent",
+        "sultry air"
+      ],
+      "flora": [
+        "linden"
+      ],
+      "fauna": [
+        "honey bee"
+      ],
+      "energy": "rest"
+    },
+    "28": {
+      "name": "Zinc roofs hold the longest heat",
+      "notice": "From a top floor window, feel warm air rise from grey metal after ten.",
+      "phenomena": [
+        "longest days",
+        "hot roofs"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Bats hunt over the canal lamps",
+      "notice": "At nightfall along the Canal Saint Martin, watch small wings flicker through the light.",
+      "phenomena": [
+        "late dusk",
+        "warm nights"
+      ],
+      "fauna": [
+        "common pipistrelle"
+      ],
+      "energy": "rest"
+    },
+    "30": {
+      "name": "Golden rain trees flower in squares",
+      "notice": "Look for tall yellow sprays above feathery leaves and gold specks on the gravel.",
+      "phenomena": [
+        "yellow bloom",
+        "light warmth"
+      ],
+      "flora": [
+        "golden rain tree"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Apricots soften in the noon market",
+      "notice": "Smell the crates and choose the freckled fruit that yields beneath your thumb.",
+      "phenomena": [
+        "fruit harvest",
+        "dry heat"
+      ],
+      "flora": [
+        "apricot"
+      ],
+      "energy": "harvest"
+    },
+    "32": {
+      "name": "Storms break over the hot boulevards",
+      "notice": "Watch plane leaves show their pale undersides just before the first heavy drops.",
+      "phenomena": [
+        "thunderstorms",
+        "gusts"
+      ],
+      "flora": [
+        "London plane"
+      ],
+      "energy": "turn"
+    },
+    "33": {
+      "name": "Hollyhocks climb the sunny village lanes",
+      "notice": "In Montmartre or Butte aux Cailles, look for tall flowers rooted in pavement cracks.",
+      "phenomena": [
+        "pavement bloom",
+        "summer light"
+      ],
+      "flora": [
+        "hollyhock"
+      ],
+      "energy": "build"
+    },
+    "34": {
+      "name": "Swift flocks thin above the chimneys",
+      "notice": "Count the evening screamers tonight, then count again before the week ends.",
+      "phenomena": [
+        "departing birds",
+        "lighter evenings"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "turn"
+    },
+    "35": {
+      "name": "Pagoda trees cream the summer pavements",
+      "notice": "Look for small pale flowers underfoot in late July, when other trees have finished.",
+      "phenomena": [
+        "falling blossom",
+        "humid warmth"
+      ],
+      "flora": [
+        "Japanese pagoda tree"
+      ],
+      "fauna": [
+        "honey bee"
+      ],
+      "energy": "turn"
+    },
+    "36": {
+      "name": "Quiet settles over the shuttered streets",
+      "notice": "Listen for pigeons, cutlery and footsteps where traffic usually covers them.",
+      "phenomena": [
+        "summer hush",
+        "warm stone"
+      ],
+      "fauna": [
+        "wood pigeon"
+      ],
+      "energy": "rest"
+    },
+    "37": {
+      "name": "Lawns turn yellow around the statues",
+      "notice": "Look for green rings beneath trees where the grass has kept its shade.",
+      "phenomena": [
+        "dry grass",
+        "strong sun"
+      ],
+      "energy": "wait"
+    },
+    "38": {
+      "name": "Heat shimmers over the river quays",
+      "notice": "Stand by the water at midday and find where the plane shade begins.",
+      "phenomena": [
+        "high heat",
+        "river glare"
+      ],
+      "flora": [
+        "London plane"
+      ],
+      "energy": "rest"
+    },
+    "39": {
+      "name": "Mirabelles roll gold into paper bags",
+      "notice": "Look for freckled yellow plums and smell them warming in your hand.",
+      "phenomena": [
+        "plum harvest",
+        "fresher nights"
+      ],
+      "flora": [
+        "mirabelle plum"
+      ],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "Chestnut leaves crisp before their time",
+      "notice": "Look for rusty blotches on horse chestnuts, made by tiny moth larvae inside.",
+      "phenomena": [
+        "early browning",
+        "warm days"
+      ],
+      "flora": [
+        "horse chestnut"
+      ],
+      "fauna": [
+        "leaf miner moth"
+      ],
+      "energy": "turn"
+    },
+    "41": {
+      "name": "Rain cools the late summer dust",
+      "notice": "Smell wet gravel in the garden paths when the first shower crosses the city.",
+      "phenomena": [
+        "cool rain",
+        "wet gravel"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Figs ripen against south facing walls",
+      "notice": "In old gardens, look for purple fruit under wide leaves and smell green coconut.",
+      "phenomena": [
+        "fig harvest",
+        "gentle warmth"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "Cyclamen rise beneath the bare soil",
+      "notice": "Look under park trees for small pink flowers standing before their leaves appear.",
+      "phenomena": [
+        "autumn bloom",
+        "cooler nights"
+      ],
+      "flora": [
+        "ivy leaved cyclamen"
+      ],
+      "energy": "turn"
+    },
+    "44": {
+      "name": "Horse chestnuts bounce across the gravel",
+      "notice": "In the Luxembourg Garden, listen for hard knocks and look for polished brown seeds.",
+      "phenomena": [
+        "falling seed",
+        "clear mornings"
+      ],
+      "flora": [
+        "horse chestnut"
+      ],
+      "energy": "harvest"
+    },
+    "45": {
+      "name": "Chasselas grapes glow in the crates",
+      "notice": "Hold a bunch to the light and look for seeds inside the amber skin.",
+      "phenomena": [
+        "grape harvest",
+        "mellow sun"
+      ],
+      "flora": [
+        "Chasselas grape"
+      ],
+      "energy": "harvest"
+    },
+    "46": {
+      "name": "Ceps scent the wet market mornings",
+      "notice": "Smell forest floor beside the mushroom baskets and look for soil on thick stems.",
+      "phenomena": [
+        "mushroom harvest",
+        "steady showers"
+      ],
+      "flora": [
+        "cep",
+        "oak"
+      ],
+      "energy": "harvest"
+    },
+    "47": {
+      "name": "Dahlias flare against the cooling light",
+      "notice": "In a public garden, look into one large flower and follow its spiral inward.",
+      "phenomena": [
+        "late bloom",
+        "slanting sun"
+      ],
+      "flora": [
+        "dahlia"
+      ],
+      "energy": "build"
+    },
+    "48": {
+      "name": "Stags bellow in the outer forests",
+      "notice": "At Rambouillet or Fontainebleau near dusk, listen from the path for a deep roar.",
+      "phenomena": [
+        "deer rut",
+        "forest mist"
+      ],
+      "fauna": [
+        "red deer"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Boston ivy flames on courtyard walls",
+      "notice": "Look through an open carriage door for a whole facade turned crimson.",
+      "phenomena": [
+        "red walls",
+        "brisk mornings"
+      ],
+      "flora": [
+        "Boston ivy"
+      ],
+      "energy": "turn"
+    },
+    "50": {
+      "name": "Pears and walnuts share the stalls",
+      "notice": "Crack a fresh walnut and peel its damp skin to find the sweet white nut.",
+      "phenomena": [
+        "nut harvest",
+        "gentle days"
+      ],
+      "flora": [
+        "pear",
+        "walnut"
+      ],
+      "energy": "harvest"
+    },
+    "51": {
+      "name": "Wet plane bark shows its colours",
+      "notice": "After rain, look for olive, cream and grey patches shining on tall trunks.",
+      "phenomena": [
+        "washed bark",
+        "regular rain"
+      ],
+      "flora": [
+        "London plane"
+      ],
+      "energy": "turn"
+    },
+    "52": {
+      "name": "Leaves float down the slow canals",
+      "notice": "From a footbridge, watch yellow leaves collect against the closed lock gates.",
+      "phenomena": [
+        "leaf fall",
+        "damp air"
+      ],
+      "flora": [
+        "poplar",
+        "London plane"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Beech woods glow at Fontainebleau",
+      "notice": "Walk with the low sun ahead of you and look up through copper leaves.",
+      "phenomena": [
+        "peak colour",
+        "clear light"
+      ],
+      "flora": [
+        "beech"
+      ],
+      "energy": "turn"
+    },
+    "54": {
+      "name": "Ginkgos hold their last yellow fans",
+      "notice": "Pick up one split leaf and look for veins that never cross.",
+      "phenomena": [
+        "golden leaves",
+        "crisp air"
+      ],
+      "flora": [
+        "ginkgo"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Mist hides the top of the tower",
+      "notice": "Look along the river in the morning for iron legs climbing into nothing.",
+      "phenomena": [
+        "morning mist",
+        "calm air"
+      ],
+      "energy": "wait"
+    },
+    "56": {
+      "name": "Cormorants dry wings beside the Seine",
+      "notice": "Look on buoys and bare island trees for a dark bird held open like laundry.",
+      "phenomena": [
+        "winter birds",
+        "cool damp"
+      ],
+      "fauna": [
+        "great cormorant"
+      ],
+      "energy": "rest"
+    },
+    "57": {
+      "name": "First frost edges the garden parterres",
+      "notice": "Early in the Tuileries, look for white rims on clipped box and fallen leaves.",
+      "phenomena": [
+        "first frost",
+        "short days"
+      ],
+      "flora": [
+        "box"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Cold rain empties the garden chairs",
+      "notice": "Look at green metal chairs left facing each other around the round basins.",
+      "phenomena": [
+        "cold rain",
+        "bare trees"
+      ],
+      "energy": "rest"
+    },
+    "59": {
+      "name": "Strawberry trees bear fruit and flower",
+      "notice": "Look for rough red balls and white bells hanging together on one evergreen shrub.",
+      "phenomena": [
+        "winter fruit",
+        "clear cold"
+      ],
+      "flora": [
+        "strawberry tree"
+      ],
+      "energy": "wait"
+    },
+    "60": {
+      "name": "Clementines arrive with their leaves attached",
+      "notice": "Snap a green leaf and smell its oil before you begin on the fruit.",
+      "phenomena": [
+        "citrus scent",
+        "early nights"
+      ],
+      "flora": [
+        "clementine"
+      ],
+      "energy": "harvest"
+    },
+    "61": {
+      "name": "The earliest sunsets redden limestone",
+      "notice": "Just before five, watch the last light climb the upper floors and go out.",
+      "phenomena": [
+        "earliest sunsets",
+        "pale stone"
+      ],
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Magpie nests stand out in planes",
+      "notice": "Look for a dark, roofed ball of sticks high above a busy avenue.",
+      "phenomena": [
+        "bare branches",
+        "dry cold"
+      ],
+      "flora": [
+        "London plane"
+      ],
+      "fauna": [
+        "magpie"
+      ],
+      "energy": "rest"
+    },
+    "63": {
+      "name": "Low grey sky meets grey roofs",
+      "notice": "Try to find the line where zinc ends and cloud begins.",
+      "phenomena": [
+        "low cloud",
+        "drizzle"
+      ],
+      "energy": "wait"
+    },
+    "64": {
+      "name": "Oysters smell of tide on corners",
+      "notice": "Pass a seafood stand and breathe in seaweed, lemon and crushed ice.",
+      "phenomena": [
+        "sea scent",
+        "winter chill"
+      ],
+      "flora": [
+        "bladderwrack"
+      ],
+      "fauna": [
+        "oyster"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "Wintersweet perfumes the frozen botanical paths",
+      "notice": "In the Jardin des Plantes, follow spice and honey to waxy yellow flowers.",
+      "phenomena": [
+        "winter scent",
+        "morning frost"
+      ],
+      "flora": [
+        "wintersweet"
+      ],
+      "energy": "turn"
+    },
+    "66": {
+      "name": "Dawn waits until nearly nine",
+      "notice": "Watch bakery windows shine on the pavement while the sky is still dark blue.",
+      "phenomena": [
+        "late dawn",
+        "night frost"
+      ],
+      "energy": "wait"
+    },
+    "67": {
+      "name": "Snowflakes vanish on the river surface",
+      "notice": "Look from a bridge into falling snow and follow one flake down to the water.",
+      "phenomena": [
+        "brief snowfall",
+        "dark water"
+      ],
+      "energy": "rest"
+    },
+    "68": {
+      "name": "Fountains grow beards of clear ice",
+      "notice": "Look for frozen drips along stone lips where the water still runs slowly.",
+      "phenomena": [
+        "hard frost",
+        "dry sky"
+      ],
+      "energy": "rest"
+    },
+    "69": {
+      "name": "Robins guard the frosted garden beds",
+      "notice": "Listen for sharp ticking from a hedge, then a thin, silvery song.",
+      "phenomena": [
+        "bright frost",
+        "winter song"
+      ],
+      "fauna": [
+        "robin"
+      ],
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Hazel tassels loosen in the woods",
+      "notice": "In the Bois de Vincennes, tap a yellow catkin and watch its pollen drift.",
+      "phenomena": [
+        "softening air",
+        "tree pollen"
+      ],
+      "flora": [
+        "hazel"
+      ],
+      "energy": "turn"
+    },
+    "71": {
+      "name": "Lamb's lettuce fills the winter crates",
+      "notice": "Look for small dark rosettes with sand at the root, and taste their nuttiness.",
+      "phenomena": [
+        "winter harvest",
+        "cool rain"
+      ],
+      "flora": [
+        "lamb's lettuce"
+      ],
+      "energy": "harvest"
+    },
+    "72": {
+      "name": "Snowdrops pierce the old leaf mould",
+      "notice": "Look beneath bare shrubs for the first white points in brown, wet litter.",
+      "phenomena": [
+        "first bulbs",
+        "lengthening days"
+      ],
+      "flora": [
+        "snowdrop"
+      ],
+      "energy": "turn"
+    }
+  }
+}

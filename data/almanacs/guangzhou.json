@@ -1,0 +1,900 @@
+{
+  "id": "guangzhou",
+  "name": "Guangzhou",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:49:16.360Z",
+  "seasons": {
+    "1": {
+      "name": "Taiwan cherries redden the park slopes",
+      "notice": "Look for deep pink bells hanging from bare twigs, with small birds probing them.",
+      "phenomena": [
+        "cherry blossom",
+        "mild grey days"
+      ],
+      "flora": [
+        "Taiwan cherry"
+      ],
+      "fauna": [
+        "Japanese white eye"
+      ],
+      "energy": "turn"
+    },
+    "2": {
+      "name": "Magpie robins sing before the traffic",
+      "notice": "Listen at first light for a clear, varied whistle from a rooftop aerial.",
+      "phenomena": [
+        "dawn song",
+        "cool mornings"
+      ],
+      "fauna": [
+        "oriental magpie robin"
+      ],
+      "energy": "build"
+    },
+    "3": {
+      "name": "Sun warms the arcade pillars",
+      "notice": "Walk the old arcades at noon and feel stored warmth in the painted columns.",
+      "phenomena": [
+        "dry sunshine",
+        "warm afternoons"
+      ],
+      "energy": "rest"
+    },
+    "4": {
+      "name": "Orchid trees open along the avenues",
+      "notice": "Look for pink petals streaked with magenta on trees whose leaves are thinning.",
+      "phenomena": [
+        "street blossom",
+        "soft light"
+      ],
+      "flora": [
+        "orchid tree"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "5": {
+      "name": "Kapok buds swell on bare branches",
+      "notice": "Search leafless kapok crowns for fat dark buds splitting to show red.",
+      "phenomena": [
+        "bud swell",
+        "cool spell"
+      ],
+      "flora": [
+        "kapok"
+      ],
+      "energy": "wait"
+    },
+    "6": {
+      "name": "Drizzle blurs the Pearl River bridges",
+      "notice": "Stand on the embankment and see how far down the river the bridges vanish.",
+      "phenomena": [
+        "fine drizzle",
+        "low cloud"
+      ],
+      "energy": "wait"
+    },
+    "7": {
+      "name": "Kapok flowers thud onto pavements",
+      "notice": "Listen under tall kapoks for heavy red blossoms landing whole on the ground.",
+      "phenomena": [
+        "falling blossom",
+        "damp air"
+      ],
+      "flora": [
+        "kapok"
+      ],
+      "fauna": [
+        "red whiskered bulbul"
+      ],
+      "energy": "turn"
+    },
+    "8": {
+      "name": "Yellow trumpet trees blaze without leaves",
+      "notice": "Find a leafless tree so full of yellow blooms that its branches disappear.",
+      "phenomena": [
+        "yellow blossom",
+        "mild days"
+      ],
+      "flora": [
+        "yellow trumpet tree"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Lychee trees foam with tiny flowers",
+      "notice": "Smell the honeyed air near an old village lychee and listen for bees.",
+      "phenomena": [
+        "orchard bloom",
+        "bee hum"
+      ],
+      "flora": [
+        "lychee"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "10": {
+      "name": "Big leaved figs drop everything at once",
+      "notice": "Look for yellow leaves raining from one street fig while its neighbour stays green.",
+      "phenomena": [
+        "spring leaf fall",
+        "warm wind"
+      ],
+      "flora": [
+        "big leaved fig"
+      ],
+      "energy": "turn"
+    },
+    "11": {
+      "name": "Tiled walls sweat in southern air",
+      "notice": "Touch a stairwell tile and feel beads of water left by warm sea air.",
+      "phenomena": [
+        "condensation",
+        "humid southerlies"
+      ],
+      "energy": "wait"
+    },
+    "12": {
+      "name": "New fig leaves unfurl pale green",
+      "notice": "Look up at street figs, where papery bud scales fall as fresh leaves open.",
+      "phenomena": [
+        "new leaves",
+        "frequent showers"
+      ],
+      "flora": [
+        "big leaved fig"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Koels call through the wet dark",
+      "notice": "Listen before dawn for a rising two note whistle, louder with each repeat.",
+      "phenomena": [
+        "night rain",
+        "rising calls"
+      ],
+      "fauna": [
+        "Asian koel"
+      ],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Camphor blossom scents the side streets",
+      "notice": "Breathe in beneath glossy camphor crowns; the flowers are tiny but the smell carries.",
+      "phenomena": [
+        "sweet scent",
+        "warm sun"
+      ],
+      "flora": [
+        "camphor"
+      ],
+      "energy": "build"
+    },
+    "15": {
+      "name": "Village mulberries stain fingers purple",
+      "notice": "Check the ground beneath mulberry trees for dark, squashed fruit and busy bulbuls.",
+      "phenomena": [
+        "ripe berries",
+        "first real heat"
+      ],
+      "flora": [
+        "white mulberry"
+      ],
+      "fauna": [
+        "light vented bulbul"
+      ],
+      "energy": "harvest"
+    },
+    "16": {
+      "name": "Winged termites swarm the street lamps",
+      "notice": "After evening rain, watch lamps fill with fluttering insects that soon shed their wings.",
+      "phenomena": [
+        "termite swarms",
+        "warm rain"
+      ],
+      "fauna": [
+        "termite",
+        "house gecko"
+      ],
+      "energy": "turn"
+    },
+    "17": {
+      "name": "Rain frogs bellow from flooded beds",
+      "notice": "Follow the deep moaning chorus to a puddled flower bed after a heavy shower.",
+      "phenomena": [
+        "frog chorus",
+        "thundery showers"
+      ],
+      "fauna": [
+        "banded bullfrog"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Kapok fluff drifts over the lanes",
+      "notice": "Look for white tufts collecting along kerbs where red flowers lay in March.",
+      "phenomena": [
+        "floating seed fluff",
+        "humid breeze"
+      ],
+      "flora": [
+        "kapok"
+      ],
+      "energy": "turn"
+    },
+    "19": {
+      "name": "Thunder rolls down off Baiyun Mountain",
+      "notice": "Watch the ridge north of town darken before the first fat drops arrive.",
+      "phenomena": [
+        "thunderstorms",
+        "dark ridges"
+      ],
+      "energy": "turn"
+    },
+    "20": {
+      "name": "White champaca buds perfume the markets",
+      "notice": "Smell for slender ivory buds, sold in small bunches or hidden high in leaves.",
+      "phenomena": [
+        "flower scent",
+        "warm evenings"
+      ],
+      "flora": [
+        "white champaca"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Flame trees catch along the river",
+      "notice": "Look for flat green crowns with scarlet flowers opening above the embankment.",
+      "phenomena": [
+        "scarlet blossom",
+        "steamy days"
+      ],
+      "flora": [
+        "flame tree"
+      ],
+      "energy": "build"
+    },
+    "22": {
+      "name": "Brown floodwater lifts the Pearl River",
+      "notice": "Notice the river's colour and the rafts of floating plants sliding past the piers.",
+      "phenomena": [
+        "high river",
+        "long rain"
+      ],
+      "flora": [
+        "water hyacinth"
+      ],
+      "energy": "turn"
+    },
+    "23": {
+      "name": "Cicadas start up in the camphors",
+      "notice": "Listen for a single thin buzz at midday, then a whole street answering.",
+      "phenomena": [
+        "cicada song",
+        "muggy heat"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "24": {
+      "name": "The first green red lychees arrive",
+      "notice": "Look for market lychees still half green, juicy and slightly tart.",
+      "phenomena": [
+        "early lychees",
+        "daily showers"
+      ],
+      "flora": [
+        "lychee"
+      ],
+      "energy": "harvest"
+    },
+    "25": {
+      "name": "Queen crape myrtles flower mauve",
+      "notice": "Look above wet pavements for upright clusters of crinkled purple and pink petals.",
+      "phenomena": [
+        "purple blossom",
+        "rainy skies"
+      ],
+      "flora": [
+        "queen crape myrtle"
+      ],
+      "energy": "build"
+    },
+    "26": {
+      "name": "Snails climb the dripping courtyard walls",
+      "notice": "After rain, search mossy brick for large brown snails and their shining tracks.",
+      "phenomena": [
+        "wet walls",
+        "moss"
+      ],
+      "flora": [
+        "moss"
+      ],
+      "fauna": [
+        "giant African snail"
+      ],
+      "energy": "wait"
+    },
+    "27": {
+      "name": "Swollen canals brim in Liwan",
+      "notice": "Look over an old canal parapet and see how little stone shows above water.",
+      "phenomena": [
+        "full canals",
+        "persistent rain"
+      ],
+      "energy": "wait"
+    },
+    "28": {
+      "name": "Zengcheng lychees redden and fall",
+      "notice": "Crack a rough red shell and smell the floral juice before you taste it.",
+      "phenomena": [
+        "lychee harvest",
+        "hot sun between showers"
+      ],
+      "flora": [
+        "lychee"
+      ],
+      "fauna": [
+        "lychee stink bug"
+      ],
+      "energy": "harvest"
+    },
+    "29": {
+      "name": "Lotus fills Liwan Lake with pink",
+      "notice": "Go early, while flowers stand open and rain rolls like mercury on the leaves.",
+      "phenomena": [
+        "lotus bloom",
+        "rain beads"
+      ],
+      "flora": [
+        "sacred lotus"
+      ],
+      "fauna": [
+        "dragonfly"
+      ],
+      "energy": "build"
+    },
+    "30": {
+      "name": "Scarlet pods split on lance sterculia",
+      "notice": "Look for red star shaped pods opening to show glossy black seeds.",
+      "phenomena": [
+        "bright seed pods",
+        "hot rain"
+      ],
+      "flora": [
+        "lance leaved sterculia"
+      ],
+      "fauna": [
+        "red whiskered bulbul"
+      ],
+      "energy": "turn"
+    },
+    "31": {
+      "name": "Wampees hang in tawny bunches",
+      "notice": "Bite one with its skin on and notice sourness, resin and then sweetness.",
+      "phenomena": [
+        "ripe wampees",
+        "sultry nights"
+      ],
+      "flora": [
+        "wampee"
+      ],
+      "energy": "harvest"
+    },
+    "32": {
+      "name": "Early rice turns gold in Conghua",
+      "notice": "Look north of the suburbs for pale gold paddies waiting for a break in the rain.",
+      "phenomena": [
+        "ripening rice",
+        "steamy heat"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "egret"
+      ],
+      "energy": "harvest"
+    },
+    "33": {
+      "name": "Afternoon cloudbursts drum on arcade roofs",
+      "notice": "Shelter under an arcade and listen to rain move along the street.",
+      "phenomena": [
+        "sudden cloudbursts",
+        "running gutters"
+      ],
+      "energy": "wait"
+    },
+    "34": {
+      "name": "Night herons cross the neon river",
+      "notice": "At dusk, look for stocky pale birds flapping out over the water, croaking.",
+      "phenomena": [
+        "hot dusk",
+        "evening flight"
+      ],
+      "fauna": [
+        "black crowned night heron"
+      ],
+      "energy": "build"
+    },
+    "35": {
+      "name": "Fresh paddies mirror the storm clouds",
+      "notice": "Look for thin green rows of late rice newly set in brown water.",
+      "phenomena": [
+        "transplanting",
+        "monsoon rain"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "egret"
+      ],
+      "energy": "build"
+    },
+    "36": {
+      "name": "Longans weigh down the village trees",
+      "notice": "Look for sandy brown clusters among dark leaves, and bats circling them after dark.",
+      "phenomena": [
+        "ripe longans",
+        "thick heat"
+      ],
+      "flora": [
+        "longan"
+      ],
+      "fauna": [
+        "short nosed fruit bat"
+      ],
+      "energy": "harvest"
+    },
+    "37": {
+      "name": "Still air bakes the river islands",
+      "notice": "Notice how leaves on Ersha Island hang motionless while clouds tower far inland.",
+      "phenomena": [
+        "stifling heat",
+        "high clouds"
+      ],
+      "energy": "wait"
+    },
+    "38": {
+      "name": "Outer typhoon rain sweeps the embankment",
+      "notice": "Watch rain come in bands, with bright gaps and restless gusts between them.",
+      "phenomena": [
+        "rain bands",
+        "gusty wind"
+      ],
+      "energy": "turn"
+    },
+    "39": {
+      "name": "Lotus seed heads tilt over ponds",
+      "notice": "Look for green cones among tattered leaves, each hole holding a loose seed.",
+      "phenomena": [
+        "seed heads",
+        "heavy rain"
+      ],
+      "flora": [
+        "sacred lotus"
+      ],
+      "fauna": [
+        "dragonfly"
+      ],
+      "energy": "harvest"
+    },
+    "40": {
+      "name": "Ferns sprout from old brick walls",
+      "notice": "Search damp mortar for brake ferns and young figs rooted above head height.",
+      "phenomena": [
+        "lush walls",
+        "constant damp"
+      ],
+      "flora": [
+        "brake fern",
+        "fig"
+      ],
+      "energy": "build"
+    },
+    "41": {
+      "name": "Swallows gather on suburban wires",
+      "notice": "Count small dark birds lined up along cables near the farm villages.",
+      "phenomena": [
+        "gathering birds",
+        "showers"
+      ],
+      "fauna": [
+        "barn swallow"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Water caltrops appear beside market taro",
+      "notice": "Look for black two horned nuts beside hairy taro on the vegetable stalls.",
+      "phenomena": [
+        "autumn produce",
+        "lingering heat"
+      ],
+      "flora": [
+        "water caltrop",
+        "taro"
+      ],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "Egrets stalk the Haizhu orchard ditches",
+      "notice": "Watch for white birds waiting motionless between the fruit dykes of the wetland.",
+      "phenomena": [
+        "wet orchards",
+        "grey light"
+      ],
+      "flora": [
+        "carambola"
+      ],
+      "fauna": [
+        "little egret"
+      ],
+      "energy": "wait"
+    },
+    "44": {
+      "name": "Evening crickets take over the lawns",
+      "notice": "After sunset, notice steady ground level trills where cicadas ruled the day.",
+      "phenomena": [
+        "cricket song",
+        "warm nights"
+      ],
+      "fauna": [
+        "cricket"
+      ],
+      "energy": "turn"
+    },
+    "45": {
+      "name": "Black olives ripen in Zengcheng",
+      "notice": "Look for bruise dark fruit on tall trees, or steeped and soft at market.",
+      "phenomena": [
+        "olive harvest",
+        "hot afternoons"
+      ],
+      "flora": [
+        "Chinese black olive"
+      ],
+      "energy": "harvest"
+    },
+    "46": {
+      "name": "Last thunderstorms grumble over the delta",
+      "notice": "Look south after dark for lightning too distant to hear.",
+      "phenomena": [
+        "distant lightning",
+        "late storms"
+      ],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Persimmons glow on the fruit stalls",
+      "notice": "Look for squat orange fruit with papery collars, from firm to nearly bursting.",
+      "phenomena": [
+        "ripe persimmons",
+        "late heat"
+      ],
+      "flora": [
+        "persimmon"
+      ],
+      "energy": "harvest"
+    },
+    "48": {
+      "name": "North air clears Canton Tower",
+      "notice": "Look along the river and notice edges sharpen as the summer haze thins.",
+      "phenomena": [
+        "clearer air",
+        "first northerlies"
+      ],
+      "energy": "turn"
+    },
+    "49": {
+      "name": "Osmanthus sweetens the temple lanes",
+      "notice": "Follow an apricot scent to specks of cream flower hidden against the stems.",
+      "phenomena": [
+        "osmanthus scent",
+        "drier air"
+      ],
+      "flora": [
+        "osmanthus"
+      ],
+      "energy": "rest"
+    },
+    "50": {
+      "name": "Floss silk trees open pink stars",
+      "notice": "Look for five petalled pink flowers above swollen trunks covered in thorns.",
+      "phenomena": [
+        "pink blossom",
+        "bright afternoons"
+      ],
+      "flora": [
+        "floss silk tree"
+      ],
+      "energy": "build"
+    },
+    "51": {
+      "name": "Carambolas yellow in the river orchards",
+      "notice": "Slice one across to find the star, and smell its sharp, clean juice.",
+      "phenomena": [
+        "ripe carambolas",
+        "milder days"
+      ],
+      "flora": [
+        "carambola"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Dry air crisps the banyan litter",
+      "notice": "Listen for fallen leaves scraping over paving as the afternoon wind rises.",
+      "phenomena": [
+        "dry wind",
+        "blue sky"
+      ],
+      "flora": [
+        "banyan"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Late rice nods heavy and yellow",
+      "notice": "Look at the paddy edges for bowed heads and leaves fading from green to straw.",
+      "phenomena": [
+        "ripening grain",
+        "mellow sun"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "munia"
+      ],
+      "energy": "wait"
+    },
+    "54": {
+      "name": "Harvesters open the paddies to egrets",
+      "notice": "Watch white birds follow the cutting machines, snatching insects from the fresh stubble.",
+      "phenomena": [
+        "rice harvest",
+        "straw scent"
+      ],
+      "flora": [
+        "rice"
+      ],
+      "fauna": [
+        "egret"
+      ],
+      "energy": "harvest"
+    },
+    "55": {
+      "name": "Hong Kong orchid trees resume flowering",
+      "notice": "Look for broad purple blooms among leaves shaped like a camel's footprint.",
+      "phenomena": [
+        "purple blossom",
+        "cool evenings"
+      ],
+      "flora": [
+        "Hong Kong orchid tree"
+      ],
+      "fauna": [
+        "fork tailed sunbird"
+      ],
+      "energy": "build"
+    },
+    "56": {
+      "name": "Chrysanthemums crowd the park beds",
+      "notice": "Bend close to massed yellow heads and smell their cool, bitter edge.",
+      "phenomena": [
+        "chrysanthemum bloom",
+        "mild sun"
+      ],
+      "flora": [
+        "chrysanthemum"
+      ],
+      "energy": "build"
+    },
+    "57": {
+      "name": "First northerly brings out thin jackets",
+      "notice": "Feel how quickly the evening cools once the wind funnels between the towers.",
+      "phenomena": [
+        "cool front",
+        "sharp evenings"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Cured sausages hang in dry wind",
+      "notice": "Smell soy, wine and fat where sausages sway from balconies and shop rails.",
+      "phenomena": [
+        "drying weather",
+        "north breeze"
+      ],
+      "energy": "harvest"
+    },
+    "59": {
+      "name": "Sweetgums redden in Shimen forest",
+      "notice": "Look on the northern hills for star shaped leaves turning orange, then wine red.",
+      "phenomena": [
+        "autumn colour",
+        "clear skies"
+      ],
+      "flora": [
+        "Chinese sweetgum"
+      ],
+      "energy": "turn"
+    },
+    "60": {
+      "name": "Ducks settle on the Nansha channels",
+      "notice": "Scan the wetland channels for low dark rafts of ducks among the reeds.",
+      "phenomena": [
+        "winter arrivals",
+        "river light"
+      ],
+      "flora": [
+        "reed"
+      ],
+      "fauna": [
+        "Eurasian teal"
+      ],
+      "energy": "rest"
+    },
+    "61": {
+      "name": "Leaf warblers flick through street figs",
+      "notice": "Listen for a thin rising call, then find a tiny restless bird overhead.",
+      "phenomena": [
+        "winter birds",
+        "soft sunshine"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "fauna": [
+        "yellow browed warbler"
+      ],
+      "energy": "rest"
+    },
+    "62": {
+      "name": "Clay pots crackle on evening stoves",
+      "notice": "Listen outside small kitchens for rice toasting to a crust against hot clay.",
+      "phenomena": [
+        "cool nights",
+        "charcoal scent"
+      ],
+      "energy": "rest"
+    },
+    "63": {
+      "name": "Pond cypresses rust at the lake",
+      "notice": "In the botanical garden, look for copper needles reflected in still dark water.",
+      "phenomena": [
+        "russet needles",
+        "cold front"
+      ],
+      "flora": [
+        "pond cypress"
+      ],
+      "energy": "turn"
+    },
+    "64": {
+      "name": "Late choy sum thickens in Zengcheng",
+      "notice": "Look for flowering greens tall as a child, with stems that snap wetly.",
+      "phenomena": [
+        "sweet greens",
+        "chilly dawns"
+      ],
+      "flora": [
+        "choy sum"
+      ],
+      "energy": "harvest"
+    },
+    "65": {
+      "name": "Winter sun fills the river benches",
+      "notice": "Notice which side of the embankment draws people, and feel warmth through your coat.",
+      "phenomena": [
+        "low sun",
+        "dry air"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Plum blossom whitens the Luogang hills",
+      "notice": "Climb between old plums and look for white petals on dark, leafless twigs.",
+      "phenomena": [
+        "plum blossom",
+        "cool dry days"
+      ],
+      "flora": [
+        "Japanese apricot"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "67": {
+      "name": "Black sugarcane leans by market doors",
+      "notice": "Watch purple black canes being peeled, and hear their crisp snap.",
+      "phenomena": [
+        "sugarcane season",
+        "pale sun"
+      ],
+      "flora": [
+        "sugarcane"
+      ],
+      "energy": "harvest"
+    },
+    "68": {
+      "name": "A mild spell wakes the bulbuls",
+      "notice": "Listen for chattering bulbuls when a mild, grey afternoon interrupts the winter dryness.",
+      "phenomena": [
+        "softer air",
+        "light rain"
+      ],
+      "fauna": [
+        "light vented bulbul"
+      ],
+      "energy": "turn"
+    },
+    "69": {
+      "name": "Kumquats shine on potted trees",
+      "notice": "Look for dense round orange fruit lined up in flower nurseries and doorways.",
+      "phenomena": [
+        "orange fruit",
+        "dry sunshine"
+      ],
+      "flora": [
+        "kumquat"
+      ],
+      "energy": "harvest"
+    },
+    "70": {
+      "name": "Damp cold settles inside the houses",
+      "notice": "Notice when a room feels colder than the street, and sunny balconies fill.",
+      "phenomena": [
+        "indoor chill",
+        "grey skies"
+      ],
+      "energy": "rest"
+    },
+    "71": {
+      "name": "Peach branches come in tight bud",
+      "notice": "Look for cut branches at flower stalls, their pink buds still closed against cold.",
+      "phenomena": [
+        "swelling buds",
+        "coldest nights"
+      ],
+      "flora": [
+        "peach"
+      ],
+      "energy": "wait"
+    },
+    "72": {
+      "name": "Warm wind loosens the cherry buds",
+      "notice": "Watch thin twigs for hanging pink buds as the chill gives way.",
+      "phenomena": [
+        "warming wind",
+        "early buds"
+      ],
+      "flora": [
+        "Taiwan cherry"
+      ],
+      "fauna": [
+        "Japanese white eye"
+      ],
+      "energy": "turn"
+    }
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "id": "istanbul",
+  "name": "Istanbul",
+  "hemisphere": "north",
+  "version": 1,
+  "generator": "claude-opus-5-6",
+  "reviewed": false,
+  "promptVersion": 1,
+  "generatedAt": "2026-12-24T17:46:14.822Z",
+  "seasons": {
+    "1": {
+      "name": "Shearwaters skim the grey Bosphorus",
+      "notice": "From any ferry, watch long lines of small dark birds racing low over the strait.",
+      "phenomena": [
+        "grey swell",
+        "showers",
+        "occasional snow"
+      ],
+      "fauna": [
+        "Yelkouan shearwater",
+        "black-headed gull"
+      ],
+      "energy": "wait"
+    },
+    "2": {
+      "name": "Mimosa turns yellow on the islands",
+      "notice": "Take a ferry to Büyükada, or look for cut sprays at flower stalls.",
+      "phenomena": [
+        "yellow bloom",
+        "cold rain"
+      ],
+      "flora": [
+        "mimosa"
+      ],
+      "energy": "turn"
+    },
+    "3": {
+      "name": "Blackbirds sing before the rain stops",
+      "notice": "Listen at first light from courtyards, cemeteries and wet garden walls.",
+      "phenomena": [
+        "dawn song",
+        "steady rain"
+      ],
+      "fauna": [
+        "blackbird"
+      ],
+      "energy": "turn"
+    },
+    "4": {
+      "name": "A last snow dusts the domes",
+      "notice": "Look early at the domes and the ferry decks, since it seldom lasts past noon.",
+      "phenomena": [
+        "late cold spell",
+        "brief snow"
+      ],
+      "fauna": [
+        "hooded crow",
+        "yellow-legged gull"
+      ],
+      "energy": "wait"
+    },
+    "5": {
+      "name": "Pink cyclamen open in Belgrad Forest",
+      "notice": "Search the leaf litter under bare oaks for low magenta flowers and round leaves.",
+      "phenomena": [
+        "bare woods",
+        "frosty mornings"
+      ],
+      "flora": [
+        "eastern cyclamen",
+        "oak"
+      ],
+      "energy": "turn"
+    },
+    "6": {
+      "name": "Almond and plum blossom break",
+      "notice": "Check empty lots and old gardens for white flowers on leafless twigs.",
+      "phenomena": [
+        "first blossom",
+        "drier days"
+      ],
+      "flora": [
+        "almond",
+        "cherry plum"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "7": {
+      "name": "Hyacinths scent the flower stalls",
+      "notice": "Pause beside the buckets and pots at a ferry square and breathe in.",
+      "phenomena": [
+        "sweet scent",
+        "cold hands"
+      ],
+      "flora": [
+        "hyacinth"
+      ],
+      "energy": "build"
+    },
+    "8": {
+      "name": "Magnolias open on bare branches",
+      "notice": "Look over garden walls along the Bosphorus for large cups before any leaves.",
+      "phenomena": [
+        "large pale blooms",
+        "first mild afternoons"
+      ],
+      "flora": [
+        "saucer magnolia"
+      ],
+      "energy": "build"
+    },
+    "9": {
+      "name": "Fog silences the ferries",
+      "notice": "Listen for foghorns while the far shore disappears and passengers wait at the pier.",
+      "phenomena": [
+        "sea fog",
+        "foghorns"
+      ],
+      "fauna": [
+        "yellow-legged gull"
+      ],
+      "energy": "wait"
+    },
+    "10": {
+      "name": "Cold north wind returns in blossom",
+      "notice": "Feel the poyraz push petals along the pavement and send people back for coats.",
+      "phenomena": [
+        "poyraz wind",
+        "scattered petals",
+        "chill"
+      ],
+      "flora": [
+        "plum"
+      ],
+      "energy": "wait"
+    },
+    "11": {
+      "name": "Storks circle north over the strait",
+      "notice": "On a clear warm noon, look up for wide spirals of black and white wings.",
+      "phenomena": [
+        "rising warm air",
+        "migration"
+      ],
+      "fauna": [
+        "white stork"
+      ],
+      "energy": "turn"
+    },
+    "12": {
+      "name": "Tulips open between spring showers",
+      "notice": "Walk through Emirgan or Gülhane and see which beds have coloured since last week.",
+      "phenomena": [
+        "spring rain",
+        "filling flower beds"
+      ],
+      "flora": [
+        "tulip"
+      ],
+      "energy": "build"
+    },
+    "13": {
+      "name": "Plane trees unfold small furred leaves",
+      "notice": "Look up along Dolmabahçe Avenue, where bare branches are fogging over with green.",
+      "phenomena": [
+        "new leaves",
+        "drifting plane hairs"
+      ],
+      "flora": [
+        "oriental plane"
+      ],
+      "energy": "build"
+    },
+    "14": {
+      "name": "Rooftop gulls settle on their nests",
+      "notice": "Look down from a high window for gulls sitting tight beside chimneys and tiles.",
+      "phenomena": [
+        "nesting",
+        "cool wind"
+      ],
+      "fauna": [
+        "yellow-legged gull"
+      ],
+      "energy": "build"
+    },
+    "15": {
+      "name": "Judas trees redden the Bosphorus slopes",
+      "notice": "Ride a ferry north and count the magenta patches between the dark pines.",
+      "phenomena": [
+        "magenta slopes",
+        "clear dry days"
+      ],
+      "flora": [
+        "Judas tree",
+        "stone pine"
+      ],
+      "energy": "build"
+    },
+    "16": {
+      "name": "Wisteria hangs over wooden houses",
+      "notice": "Follow the scent to mauve clusters on old balconies, fences and tea garden trellises.",
+      "phenomena": [
+        "mauve clusters",
+        "sweet air"
+      ],
+      "flora": [
+        "wisteria"
+      ],
+      "fauna": [
+        "carpenter bee"
+      ],
+      "energy": "build"
+    },
+    "17": {
+      "name": "Nightingales sing through the groves",
+      "notice": "Stand near a dense Bosphorus grove after dark and wait for loud, broken phrases.",
+      "phenomena": [
+        "night song",
+        "full green leaf"
+      ],
+      "fauna": [
+        "nightingale"
+      ],
+      "energy": "build"
+    },
+    "18": {
+      "name": "Judas petals wash into the gutters",
+      "notice": "After rain, look for magenta drifts against kerbs, steps and parked cars.",
+      "phenomena": [
+        "cool rain",
+        "fallen petals"
+      ],
+      "flora": [
+        "Judas tree"
+      ],
+      "energy": "turn"
+    },
+    "19": {
+      "name": "Swifts scream between the minarets",
+      "notice": "Look up toward evening for sickle wings chasing between minarets and apartment blocks.",
+      "phenomena": [
+        "warm evenings",
+        "aerial chases"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "build"
+    },
+    "20": {
+      "name": "Horse chestnuts hold up white candles",
+      "notice": "Find the upright flower spikes in old parks, then look for pink spots inside.",
+      "phenomena": [
+        "white flower spikes",
+        "passing showers"
+      ],
+      "flora": [
+        "horse chestnut"
+      ],
+      "fauna": [
+        "bumblebee"
+      ],
+      "energy": "build"
+    },
+    "21": {
+      "name": "Sour green plums crunch with salt",
+      "notice": "Look for glossy heaps of erik on street carts, sold with a twist of salt.",
+      "phenomena": [
+        "street carts",
+        "tart fruit"
+      ],
+      "flora": [
+        "green plum"
+      ],
+      "energy": "harvest"
+    },
+    "22": {
+      "name": "False acacia sweetens the back streets",
+      "notice": "Smell the white hanging flowers along railway cuttings and steep neighbourhood lanes.",
+      "phenomena": [
+        "white blossom",
+        "humid air"
+      ],
+      "flora": [
+        "black locust"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "build"
+    },
+    "23": {
+      "name": "Yellow broom covers the island hills",
+      "notice": "Walk the upper paths of Heybeliada among bright flowers and the smell of warm pine.",
+      "phenomena": [
+        "yellow hillsides",
+        "pine scent"
+      ],
+      "flora": [
+        "Spanish broom",
+        "Turkish pine"
+      ],
+      "energy": "build"
+    },
+    "24": {
+      "name": "Mulberries stain the pavements",
+      "notice": "Watch for purple footprints and starlings feeding noisily in the branches overhead.",
+      "phenomena": [
+        "ripe fruit",
+        "first real heat"
+      ],
+      "flora": [
+        "mulberry"
+      ],
+      "fauna": [
+        "common starling"
+      ],
+      "energy": "harvest"
+    },
+    "25": {
+      "name": "Linden blossom scents the evening",
+      "notice": "Walk after sunset and find the tree by smell before you see it.",
+      "phenomena": [
+        "honeyed scent",
+        "dry evenings"
+      ],
+      "flora": [
+        "linden"
+      ],
+      "fauna": [
+        "honeybee"
+      ],
+      "energy": "turn"
+    },
+    "26": {
+      "name": "Grey gull chicks walk the tiles",
+      "notice": "Listen for thin begging whistles and look for speckled young pacing near chimneys.",
+      "phenomena": [
+        "begging calls",
+        "warm roofs"
+      ],
+      "fauna": [
+        "yellow-legged gull"
+      ],
+      "energy": "build"
+    },
+    "27": {
+      "name": "Cherries pile high at the markets",
+      "notice": "Compare the dark sweet cherries with the bright sour ones kept for juice and jam.",
+      "phenomena": [
+        "market heaps",
+        "dry heat"
+      ],
+      "flora": [
+        "cherry",
+        "sour cherry"
+      ],
+      "energy": "harvest"
+    },
+    "28": {
+      "name": "Late dusk lingers behind the minarets",
+      "notice": "Face west over the Golden Horn and see how long the orange light stays.",
+      "phenomena": [
+        "longest days",
+        "slow dusk"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "rest"
+    },
+    "29": {
+      "name": "Cicadas start up in the pines",
+      "notice": "Listen on the islands and Bosphorus slopes as the sound rises with the sun.",
+      "phenomena": [
+        "insect chorus",
+        "resin scent"
+      ],
+      "flora": [
+        "Turkish pine",
+        "stone pine"
+      ],
+      "fauna": [
+        "cicada"
+      ],
+      "energy": "build"
+    },
+    "30": {
+      "name": "Oleanders bloom along the hot roads",
+      "notice": "Look for pink and white flowers holding their colour beside motorways and sea walls.",
+      "phenomena": [
+        "roadside bloom",
+        "brief showers"
+      ],
+      "flora": [
+        "oleander"
+      ],
+      "energy": "build"
+    },
+    "31": {
+      "name": "Poyraz cools the afternoon ferries",
+      "notice": "Stand on the open deck and feel the northeast breeze lift the heat off your skin.",
+      "phenomena": [
+        "northeast breeze",
+        "whitecaps"
+      ],
+      "fauna": [
+        "yellow-legged gull"
+      ],
+      "energy": "rest"
+    },
+    "32": {
+      "name": "Moon jellies drift past the quays",
+      "notice": "Look straight down beside a pier for pale discs pulsing in the green water.",
+      "phenomena": [
+        "warming sea",
+        "clear shallows"
+      ],
+      "fauna": [
+        "moon jellyfish"
+      ],
+      "energy": "rest"
+    },
+    "33": {
+      "name": "Lawns bleach to straw",
+      "notice": "Notice the yellow grass on park slopes, with green only under trees and sprinklers.",
+      "phenomena": [
+        "peak heat",
+        "bleached grass"
+      ],
+      "energy": "rest"
+    },
+    "34": {
+      "name": "Crape myrtles flower in the heat",
+      "notice": "Look for crinkled pink heads on small street trees with smooth, peeling trunks.",
+      "phenomena": [
+        "pink bloom",
+        "sudden storm"
+      ],
+      "flora": [
+        "crape myrtle"
+      ],
+      "energy": "build"
+    },
+    "35": {
+      "name": "Roasting corn smokes along the shore",
+      "notice": "Follow the charcoal smell to the carts, where cobs blacken over the coals.",
+      "phenomena": [
+        "charcoal smoke",
+        "humid evenings"
+      ],
+      "flora": [
+        "maize"
+      ],
+      "energy": "harvest"
+    },
+    "36": {
+      "name": "Evening skies empty of swifts",
+      "notice": "Listen at dusk for the screaming that filled June and notice the quiet.",
+      "phenomena": [
+        "quiet dusk",
+        "sticky nights"
+      ],
+      "fauna": [
+        "common swift"
+      ],
+      "energy": "turn"
+    },
+    "37": {
+      "name": "Figs split on back garden trees",
+      "notice": "Smell warm fig leaves over old walls and look for soft fruit pecked open.",
+      "phenomena": [
+        "ripe figs",
+        "milky sap"
+      ],
+      "flora": [
+        "fig"
+      ],
+      "fauna": [
+        "common starling"
+      ],
+      "energy": "harvest"
+    },
+    "38": {
+      "name": "Cats sleep in strips of shade",
+      "notice": "Look under parked cars, café chairs and marble steps at the hottest hour.",
+      "phenomena": [
+        "heavy heat",
+        "still noon"
+      ],
+      "fauna": [
+        "street cat"
+      ],
+      "energy": "rest"
+    },
+    "39": {
+      "name": "Great stork flocks turn south",
+      "notice": "Watch the sky from Çamlıca Hill for slow wheels of birds crossing into Asia.",
+      "phenomena": [
+        "southbound migration",
+        "thermals"
+      ],
+      "fauna": [
+        "white stork"
+      ],
+      "energy": "turn"
+    },
+    "40": {
+      "name": "Grapes sweeten on courtyard vines",
+      "notice": "Look up through a leafy arbour for hanging bunches and the wasps they attract.",
+      "phenomena": [
+        "ripe grapes",
+        "pergola shade"
+      ],
+      "flora": [
+        "grapevine"
+      ],
+      "fauna": [
+        "wasp"
+      ],
+      "energy": "harvest"
+    },
+    "41": {
+      "name": "A first downpour washes the hills",
+      "notice": "Smell wet dust and stone, then watch brown water run down the stepped streets.",
+      "phenomena": [
+        "sudden rain",
+        "wet stone scent"
+      ],
+      "energy": "turn"
+    },
+    "42": {
+      "name": "Bonito fill the fish stalls",
+      "notice": "Look for striped, steel blue fish and red gills turned out on round trays.",
+      "phenomena": [
+        "new fishing season",
+        "crowded stalls"
+      ],
+      "fauna": [
+        "bonito"
+      ],
+      "energy": "harvest"
+    },
+    "43": {
+      "name": "Anglers crowd the Galata Bridge rails",
+      "notice": "Stand among the rods and watch strings of small silver fish swing up.",
+      "phenomena": [
+        "evening fishing",
+        "softer light"
+      ],
+      "fauna": [
+        "horse mackerel"
+      ],
+      "energy": "harvest"
+    },
+    "44": {
+      "name": "Sultry nights loosen their hold",
+      "notice": "Open a window before bed and feel air that finally has an edge.",
+      "phenomena": [
+        "cooler nights",
+        "lower sun"
+      ],
+      "energy": "turn"
+    },
+    "45": {
+      "name": "Ivy blossom hums with late insects",
+      "notice": "Listen at old walls where the round green flower heads draw bees, wasps and flies.",
+      "phenomena": [
+        "late nectar",
+        "mild showers"
+      ],
+      "flora": [
+        "common ivy"
+      ],
+      "fauna": [
+        "honeybee",
+        "wasp",
+        "hoverfly"
+      ],
+      "energy": "harvest"
+    },
+    "46": {
+      "name": "Eagles stream south over the Bosphorus",
+      "notice": "After a rainy spell clears, scan the ridge tops for broad brown wings.",
+      "phenomena": [
+        "raptor passage",
+        "clearing skies"
+      ],
+      "fauna": [
+        "lesser spotted eagle"
+      ],
+      "energy": "turn"
+    },
+    "47": {
+      "name": "Autumn rain drums on ferry windows",
+      "notice": "Sit inside with tea and watch the two shores blur through running water.",
+      "phenomena": [
+        "steady rain",
+        "steamed glass"
+      ],
+      "energy": "turn"
+    },
+    "48": {
+      "name": "Horse chestnuts drop their shiny nuts",
+      "notice": "Search beneath park trees for split spiny cases and polished brown seeds.",
+      "phenomena": [
+        "falling nuts",
+        "damp leaves"
+      ],
+      "flora": [
+        "horse chestnut"
+      ],
+      "energy": "harvest"
+    },
+    "49": {
+      "name": "Pomegranates redden on the juice carts",
+      "notice": "Look for split fruit on the stands and garnet stains around the presses.",
+      "phenomena": [
+        "fresh juice",
+        "clear afternoons"
+      ],
+      "flora": [
+        "pomegranate"
+      ],
+      "energy": "harvest"
+    },
+    "50": {
+      "name": "Bluefish run through the strait",
+      "notice": "Look for small boats gathered at dusk and lüfer laid out at the fish market.",
+      "phenomena": [
+        "autumn fish run",
+        "cooler water"
+      ],
+      "fauna": [
+        "bluefish"
+      ],
+      "energy": "harvest"
+    },
+    "51": {
+      "name": "Chestnuts crackle on street braziers",
+      "notice": "Warm your hands near a cart and smell the scorched, sweet shells.",
+      "phenomena": [
+        "charcoal scent",
+        "chilly evenings"
+      ],
+      "flora": [
+        "sweet chestnut"
+      ],
+      "energy": "harvest"
+    },
+    "52": {
+      "name": "Virginia creeper burns on old walls",
+      "notice": "Look for scarlet sheets over stone embankments and wooden houses beside the water.",
+      "phenomena": [
+        "scarlet leaves",
+        "low sun"
+      ],
+      "flora": [
+        "Virginia creeper"
+      ],
+      "energy": "turn"
+    },
+    "53": {
+      "name": "Quinces glow yellow on market stalls",
+      "notice": "Lift one to your nose and feel the grey fluff on its skin.",
+      "phenomena": [
+        "quince scent",
+        "soft rain"
+      ],
+      "flora": [
+        "quince"
+      ],
+      "energy": "harvest"
+    },
+    "54": {
+      "name": "Plane leaves clatter down the avenues",
+      "notice": "Shuffle through the wide brown leaves and hear how dry and loud they are.",
+      "phenomena": [
+        "falling leaves",
+        "brown drifts"
+      ],
+      "flora": [
+        "oriental plane"
+      ],
+      "energy": "turn"
+    },
+    "55": {
+      "name": "Belgrad Forest turns copper and gold",
+      "notice": "Walk an aqueduct path and look through thinning oak, beech and hornbeam.",
+      "phenomena": [
+        "copper canopy",
+        "leaf litter"
+      ],
+      "flora": [
+        "oak",
+        "oriental beech",
+        "hornbeam"
+      ],
+      "energy": "turn"
+    },
+    "56": {
+      "name": "Strawberry trees carry fruit and flowers",
+      "notice": "On scrubby slopes, find red bumpy fruit hanging beside small white bells.",
+      "phenomena": [
+        "red fruit",
+        "white bells"
+      ],
+      "flora": [
+        "strawberry tree"
+      ],
+      "energy": "harvest"
+    },
+    "57": {
+      "name": "Warm lodos churns the Marmara",
+      "notice": "Feel the mild south wind and watch waves leap the wall at Kadıköy or Yenikapı.",
+      "phenomena": [
+        "lodos wind",
+        "breaking waves",
+        "mild air"
+      ],
+      "fauna": [
+        "yellow-legged gull"
+      ],
+      "energy": "turn"
+    },
+    "58": {
+      "name": "Black-headed gulls crowd the ferry wakes",
+      "notice": "Pick out the small gulls with a dark smudge behind the eye.",
+      "phenomena": [
+        "colder air",
+        "winter arrivals"
+      ],
+      "fauna": [
+        "black-headed gull"
+      ],
+      "energy": "turn"
+    },
+    "59": {
+      "name": "Anchovies silver the fish counters",
+      "notice": "Look for heaps of small bright hamsi and smell them frying in cornmeal.",
+      "phenomena": [
+        "winter fish",
+        "frying smells"
+      ],
+      "fauna": [
+        "anchovy"
+      ],
+      "energy": "harvest"
+    },
+    "60": {
+      "name": "Bare trees reveal the water",
+      "notice": "Look downhill where summer leaves hid the view and find new slices of the strait.",
+      "phenomena": [
+        "open views",
+        "early dark"
+      ],
+      "energy": "rest"
+    },
+    "61": {
+      "name": "Rain falls day after day",
+      "notice": "Watch cats claim doorways while water threads down the cobbled hills.",
+      "phenomena": [
+        "persistent rain",
+        "short days"
+      ],
+      "fauna": [
+        "street cat"
+      ],
+      "energy": "wait"
+    },
+    "62": {
+      "name": "Cormorants dry their wings on buoys",
+      "notice": "Look along the breakwaters for black birds standing with wings held open.",
+      "phenomena": [
+        "cold bright spells",
+        "calm water"
+      ],
+      "fauna": [
+        "great cormorant"
+      ],
+      "energy": "rest"
+    },
+    "63": {
+      "name": "Low sun gilds the Golden Horn",
+      "notice": "Cross a bridge in midafternoon, when the light already lies flat on the water.",
+      "phenomena": [
+        "shortest days",
+        "golden light"
+      ],
+      "energy": "rest"
+    },
+    "64": {
+      "name": "Laurustinus flowers in the wet hedges",
+      "notice": "Look for pink buds and small white flower clusters among dark evergreen leaves.",
+      "phenomena": [
+        "winter bloom",
+        "frequent rain"
+      ],
+      "flora": [
+        "laurustinus"
+      ],
+      "energy": "rest"
+    },
+    "65": {
+      "name": "Salep steams at the ferry piers",
+      "notice": "Smell cinnamon rising from the cups as passengers wait out the wind.",
+      "phenomena": [
+        "cinnamon steam",
+        "raw wind"
+      ],
+      "energy": "rest"
+    },
+    "66": {
+      "name": "Robins sing thinly in bare parks",
+      "notice": "Listen for a small sad song from low branches when the traffic pauses.",
+      "phenomena": [
+        "winter song",
+        "chilly mornings"
+      ],
+      "fauna": [
+        "European robin"
+      ],
+      "energy": "rest"
+    },
+    "67": {
+      "name": "Narcissus bunches scent the corners",
+      "notice": "Look for white petals and yellow cups in the flower sellers' buckets.",
+      "phenomena": [
+        "sharp sweet scent",
+        "mild interval"
+      ],
+      "flora": [
+        "narcissus"
+      ],
+      "energy": "wait"
+    },
+    "68": {
+      "name": "Snowflakes blow across the Bosphorus",
+      "notice": "Watch flakes slant past the ferry lamps and vanish into dark water.",
+      "phenomena": [
+        "north wind",
+        "passing snow",
+        "hard cold"
+      ],
+      "fauna": [
+        "yellow-legged gull"
+      ],
+      "energy": "rest"
+    },
+    "69": {
+      "name": "Starlings swirl over the evening roofs",
+      "notice": "Look up near sunset for tight flocks twisting before they drop to roost.",
+      "phenomena": [
+        "dusk flocks",
+        "sleet or rain"
+      ],
+      "fauna": [
+        "common starling"
+      ],
+      "energy": "rest"
+    },
+    "70": {
+      "name": "Grebes dive beside the breakwaters",
+      "notice": "Pick a long white neck on the water and count seconds until it returns.",
+      "phenomena": [
+        "cold clear water",
+        "winter visitors"
+      ],
+      "fauna": [
+        "great crested grebe"
+      ],
+      "energy": "wait"
+    },
+    "71": {
+      "name": "Snowdrops push through wet oak leaves",
+      "notice": "Walk quietly in Belgrad Forest and look for nodding white flowers near the streams.",
+      "phenomena": [
+        "sodden woods",
+        "first wildflowers"
+      ],
+      "flora": [
+        "snowdrop",
+        "oak"
+      ],
+      "energy": "wait"
+    },
+    "72": {
+      "name": "Hazel catkins loosen in the woods",
+      "notice": "Tap a hanging yellow tassel and see whether it gives off a puff of pollen.",
+      "phenomena": [
+        "loose pollen",
+        "lengthening light"
+      ],
+      "flora": [
+        "hazel"
+      ],
+      "energy": "turn"
+    }
+  }
+}
